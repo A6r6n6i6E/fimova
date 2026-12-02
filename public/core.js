@@ -9,6 +9,13 @@
   const GRADES = [4, 5, 6, 7, 8];
   const APP = "fimova";
   const MAX_WORDS = 5000;
+  const BADGES = Object.freeze([
+    { id: "star10", threshold: 10, icon: "⭐", label: "Pierwsza gwiazdka", copy: "Opanowano 10 słówek." },
+    { id: "medal25", threshold: 25, icon: "🏅", label: "Medal FiMova", copy: "Opanowano 25 słówek." },
+    { id: "cup50", threshold: 50, icon: "🏆", label: "Puchar FiMova", copy: "Opanowano 50 słówek." },
+    { id: "master100", threshold: 100, icon: "👑", label: "Mistrz FiMova", copy: "Opanowano 100 słówek." }
+  ]);
+  const BADGE_IDS = new Set(BADGES.map(b => b.id));
   const naturalSort = (a, b) => a.localeCompare(b, "pl", { numeric: true });
 
   function normalize(value) {
@@ -84,21 +91,38 @@
     return words.filter(w => w.grade === grade && (chapter === "*" || w.chapter === chapter));
   }
   function learned(state, id) { return !!state.progress[id]?.learned; }
+  function learnedTotal(state) { return Object.values(state.progress).filter(v => v?.learned).length; }
+  function awards(state) {
+    const owned = new Set(Array.isArray(state.awards) ? state.awards : []);
+    return BADGES.filter(b => owned.has(b.id));
+  }
+  function nextBadge(state) {
+    const owned = new Set(Array.isArray(state.awards) ? state.awards : []);
+    return BADGES.find(b => !owned.has(b.id)) || null;
+  }
   function stats(words, state) {
     const done = words.filter(w => learned(state, w.id)).length;
     return { total: words.length, done, remaining: words.length - done };
   }
   function initialState() {
-    return { app: APP, schema: 1, grade: 4, selected: {}, progress: {}, extraTXT: "" };
+    return { app: APP, schema: 1, grade: 4, selected: {}, progress: {}, extraTXT: "", awards: [] };
+  }
+  function normalizeAwards(state) {
+    const claimed = new Set(Array.isArray(state.awards) ? state.awards.filter(id => BADGE_IDS.has(id)) : []);
+    const total = learnedTotal(state);
+    BADGES.forEach(badge => { if (total >= badge.threshold) claimed.add(badge.id); });
+    return [...claimed];
   }
   function record(state, word, result, now = new Date().toISOString()) {
     if (!["correct", "wrong", "skip"].includes(result)) throw Error("Nieznany wynik.");
     if (learned(state, word.id)) return state;
     const before = state.progress[word.id] || { learned: false, attempts: 0, mistakes: 0, updated: null };
-    return { ...state, progress: { ...state.progress, [word.id]: {
+    const nextState = { ...state, progress: { ...state.progress, [word.id]: {
       learned: result === "correct", attempts: before.attempts + 1,
       mistakes: before.mistakes + (result === "correct" ? 0 : 1), updated: now
     } } };
+    nextState.awards = normalizeAwards(nextState);
+    return nextState;
   }
   function reset(state, words) {
     const progress = { ...state.progress };
@@ -165,6 +189,8 @@
       if (typeof input.extraTXT !== "string") throw Error("Nieprawidłowe dodatkowe słówka.");
       state.extraTXT = toTXT(parseTXT(input.extraTXT).words);
     }
+    if (Array.isArray(input.awards)) state.awards = input.awards.filter(id => BADGE_IDS.has(id));
+    state.awards = normalizeAwards(state);
     return state;
   }
   function readBackup(text) {
@@ -173,6 +199,7 @@
     try { input = JSON.parse(text); } catch { throw Error("Nie udało się odczytać pliku JSON."); }
     return validateState(input);
   }
-  return Object.freeze({ APP, GRADES, MAX_WORDS, normalize, correct, key, parseTXT, toTXT,
-    chapters, scoped, learned, stats, initialState, record, reset, shuffle, Queue, validateState, readBackup });
+  return Object.freeze({ APP, GRADES, MAX_WORDS, BADGES, normalize, correct, key, parseTXT, toTXT,
+    chapters, scoped, learned, learnedTotal, awards, nextBadge, stats, initialState, record, reset,
+    shuffle, Queue, validateState, readBackup });
 });

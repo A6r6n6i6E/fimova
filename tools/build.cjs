@@ -13,7 +13,7 @@ const swTemplate = fs.readFileSync(path.join(root, "tools/sw.template.js"), "utf
 const hash = crypto.createHash("sha256").update(txt).update(rawHTML).update(swTemplate).update(fs.readFileSync(__filename));
 ["core.js", "app.js", "styles.css", "assets/fimova-logo.png", "assets/finova-school.png"].forEach(name => hash.update(fs.readFileSync(path.join(pub, name))));
 const build = hash.digest("hex").slice(0, 16);
-const data = { app: "fimova", version: "1.0", build, sample: true, words };
+const data = { app: "fimova", version: "1.1", build, sample: true, words };
 const serialized = JSON.stringify(data).replace(/</g, "\\u003c").replace(/\u2028/g, "\\u2028").replace(/\u2029/g, "\\u2029");
 const vocabulary = "/* Generated from data/slowka.txt. Do not edit. */\nglobalThis.FIMOVA_DATA = " + serialized + ";\n";
 fs.writeFileSync(path.join(pub, "vocabulary.js"), vocabulary);
@@ -41,7 +41,7 @@ const counts = C.GRADES.map(grade => ({
   klasa: grade, slowka: words.filter(w => w.grade === grade).length, rozdzialy: C.chapters(words, grade).length
 }));
 const metadata = {
-  aplikacja: "FiMova", wersja: "1.0", build, liczbaFiszek: words.length,
+  aplikacja: "FiMova", wersja: "1.1", build, liczbaFiszek: words.length,
   liczbaKlas: counts.filter(c => c.slowka).length,
   liczbaRozdzialow: counts.reduce((n, c) => n + c.rozdzialy, 0), klasy: counts,
   zrodlo: "data/slowka.txt", commit: process.env.CF_PAGES_COMMIT_SHA || null
@@ -59,6 +59,6 @@ const inlineScripts = [...demo.matchAll(/<script defer-data>[\s\S]*?<\/script>/g
 demo = demo.replace(/<script defer-data>[\s\S]*?<\/script>/g, "").replace("</body>", inlineScripts + "\n</body>");
 demo = demo.replace(/"\.\/assets\/([^"]+\.png)"/g, (_, name) => '"data:image/png;base64,' + fs.readFileSync(path.join(pub, "assets", name)).toString("base64") + '"');
 fs.writeFileSync(path.join(root, "fimova-demo.html"), demo);
-console.log(`FIMOVA-1.0 | ${words.length} slowek | ${metadata.liczbaKlas} klas | ${metadata.liczbaRozdzialow} rozdzialow | build ${build}`);
+console.log(`FIMOVA-1.1 | ${words.length} slowek | ${metadata.liczbaKlas} klas | ${metadata.liczbaRozdzialow} rozdzialow | build ${build}`);
 console.log("Dane kontrolne: /wersja.json");
 if (duplicates) console.log(`Scalono powtorzone wiersze TXT: ${duplicates}`);

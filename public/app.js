@@ -39,7 +39,7 @@
       storageOK = false;
     }
     $("storage-status").hidden = storageOK;
-    $("storage-status").textContent = "Pamięć przeglądarki jest niedostępna lub zapis był uszkodzony. Zapisz postępy do pliku przed zamknięciem strony.";
+    $("storage-status").textContent = "Pamięć przeglądarki jest niedostępna lub zapis był uszkodzony. Zapisz kopię postępów przed zamknięciem aplikacji.";
   }
   function buildWords() {
     const map = new Map(data.words.map(w => [w.id, w]));
@@ -68,6 +68,70 @@
     $("chapter").value = chosen;
     state.selected[state.grade] = chosen;
   }
+
+  function mountRewardUI() {
+    if (!document.getElementById("reward-panel")) {
+      const panel = document.createElement("div");
+      panel.className = "reward-panel";
+      panel.id = "reward-panel";
+      panel.setAttribute("aria-label", "Nagrody i motywacja");
+      panel.innerHTML = `
+        <div class="reward-summary">
+          <div class="reward-icon" id="reward-next-icon" aria-hidden="true">⭐</div>
+          <div class="reward-copy-wrap">
+            <p class="reward-title">Nagrody FiMova</p>
+            <p class="reward-copy" id="reward-copy">Ucz się, aby zdobywać odznaki.</p>
+          </div>
+        </div>
+        <div class="reward-badges" id="reward-badges" aria-live="polite"></div>`;
+      document.querySelector(".progress-strip").append(panel);
+    }
+    if (!document.getElementById("celebration")) {
+      const celebration = document.createElement("div");
+      celebration.className = "celebration";
+      celebration.id = "celebration";
+      celebration.hidden = true;
+      celebration.innerHTML = `
+        <div class="celebration-icon" id="celebration-icon" aria-hidden="true">⭐</div>
+        <div>
+          <p class="celebration-kicker">Nowa nagroda!</p>
+          <p class="celebration-title" id="celebration-title">Pierwsza gwiazdka</p>
+          <p class="celebration-copy" id="celebration-copy">Opanowano 10 słówek.</p>
+        </div>`;
+      $("feedback").append(celebration);
+    }
+  }
+
+  function updateRewards() {
+    const owned = new Set((state.awards || []));
+    const total = C.learnedTotal(state);
+    const earned = C.BADGES.filter(b => owned.has(b.id));
+    const next = C.BADGES.find(b => !owned.has(b.id)) || null;
+    $("reward-next-icon").textContent = next?.icon || "🎉";
+    $("reward-copy").textContent = next
+      ? `Jeszcze ${Math.max(0, next.threshold - total)} słówek do nagrody: ${next.label}.`
+      : "Masz komplet nagród. Brawo!";
+    const fragment = document.createDocumentFragment();
+    C.BADGES.forEach(badge => {
+      const pill = document.createElement("span");
+      pill.className = `reward-pill${owned.has(badge.id) ? " earned" : " locked"}`;
+      pill.title = `${badge.label} · ${badge.copy}`;
+      pill.innerHTML = `<span class="reward-pill-icon" aria-hidden="true">${badge.icon}</span><span>${badge.threshold}</span>`;
+      fragment.append(pill);
+    });
+    $("reward-badges").replaceChildren(fragment);
+    $("reward-panel").dataset.earned = String(earned.length);
+  }
+
+  function showCelebration(badge) {
+    if (!badge) return;
+    $("celebration-icon").textContent = badge.icon;
+    $("celebration-title").textContent = badge.label;
+    $("celebration-copy").textContent = badge.copy;
+    $("celebration").hidden = false;
+    notify(`Brawo! Zdobyto nagrodę: ${badge.icon} ${badge.label}`, 6500);
+  }
+
   function updateProgress() {
     const s = C.stats(scope, state);
     $("learned-count").textContent = `${s.done} z ${s.total}`;
@@ -76,6 +140,7 @@
     $("progress").setAttribute("aria-valuetext", `${s.done} z ${s.total} słówek opanowanych`);
     $("scope-label").textContent = scopeTitle();
     $("reset-scope").disabled = !s.done && !scope.some(w => state.progress[w.id]);
+    updateRewards();
   }
   function newScope() {
     scope = C.scoped(words, state.grade, chapter());
@@ -86,6 +151,7 @@
     current = queue.next(state);
     $("study-card").className = "study-card";
     $("feedback").hidden = $("finished").hidden = true;
+    if (document.getElementById("celebration")) $("celebration").hidden = true;
     $("input-error").hidden = true;
     $("answer").removeAttribute("aria-invalid");
     $("answer").value = "";
@@ -98,11 +164,13 @@
       $("question").hidden = $("answer-zone").hidden = $("skip").hidden = true;
       $("finished").hidden = false;
       if (scope.length) {
+        mode = "complete";
         $("study-card").classList.add("good");
         $("finish-title").textContent = "Brawo! Wszystko umiesz.";
         $("finish-copy").textContent = `Opanowane: ${scope.length} z ${scope.length}. Wybierz kolejny rozdział i ucz się dalej.`;
         $("primary-label").textContent = "Wybierz kolejny rozdział";
       } else {
+        mode = "empty";
         $("finish-title").textContent = "Tu jeszcze nie ma słówek";
         $("finish-copy").textContent = "Wybierz inną klasę lub dodaj listę w Opcjach.";
         $("primary-label").textContent = "Wybierz klasę";
@@ -128,7 +196,9 @@
       return;
     }
     const ok = !skip && C.correct(current, value);
+    const previousAwards = new Set(state.awards || []);
     state = C.record(state, current, ok ? "correct" : skip ? "skip" : "wrong");
+    const newAward = C.BADGES.find(b => (state.awards || []).includes(b.id) && !previousAwards.has(b.id)) || null;
     if (!ok) queue.retry(current);
     persist(); updateProgress();
     mode = "feedback"; feedbackAt = performance.now();
@@ -140,6 +210,10 @@
     $("feedback-title").textContent = ok ? "Świetnie! Już umiesz." : "Zapamiętaj:";
     $("correct-answer").textContent = ok ? value.trim().replace(/\s+/g, " ") : current.en;
     $("feedback-note").textContent = ok ? "To słówko nie wróci do tej puli." : "To słówko wróci do powtórki.";
+    if (newAward) {
+      $("feedback-note").textContent += ` Zdobywasz ${newAward.icon} ${newAward.label}!`;
+      showCelebration(newAward);
+    }
     $("primary-label").textContent = "Następne słówko";
     $("study-card").querySelector(".card-content").scrollTop = 0;
     if (matchMedia("(pointer:fine)").matches) $("primary").focus({ preventScroll: true });
@@ -211,24 +285,18 @@
     if (isComposing) return;
     if (mode === "question") submit();
     else if (mode === "feedback" && performance.now() - feedbackAt >= 280) nextQuestion(true);
-    else if (mode === "complete") {
-      const available = C.chapters(words, state.grade);
-      const next = available.find(name => C.stats(C.scoped(words, state.grade, name), state).remaining > 0);
-      if (next) {
-        state.selected[state.grade] = next; controls(); persist(); newScope();
-        $("prompt").focus({ preventScroll: true });
-      } else {
-        $("grade").focus({ preventScroll: true });
-        notify("Ta klasa jest opanowana. Wybierz inną klasę lub zacznij od nowa w Opcjach.");
-      }
-    } else if (mode === "empty") $("grade").focus({ preventScroll: true });
+    else if (mode === "complete") { $("open-options").click(); openDialog("options-dialog"); }
+    else if (mode === "empty") $("grade").focus();
+  });
+  $("primary").addEventListener("pointerdown", e => {
+    if (document.activeElement === $("answer") && mode === "question") e.preventDefault();
   });
   $("skip").addEventListener("click", () => submit(true));
-  $("answer").addEventListener("compositionstart", () => { isComposing = true; });
-  $("answer").addEventListener("compositionend", () => { isComposing = false; });
   $("answer").addEventListener("input", () => {
     $("input-error").hidden = true; $("answer").removeAttribute("aria-invalid");
   });
+  $("answer").addEventListener("compositionstart", () => { isComposing = true; });
+  $("answer").addEventListener("compositionend", () => { isComposing = false; });
   $("grade").addEventListener("change", () => {
     state.grade = Number($("grade").value); controls(); persist(); newScope();
   });
@@ -236,7 +304,6 @@
     state.selected[state.grade] = chapter(); persist(); newScope();
   });
   $("open-options").addEventListener("click", () => {
-    updateProgress();
     $("storage-status").hidden = storageOK;
     if (!storageOK) $("storage-status").textContent = "Pamięć przeglądarki jest niedostępna lub zapis był uszkodzony. Zapisz kopię postępów przed zamknięciem aplikacji.";
     openDialog("options-dialog");
@@ -293,7 +360,7 @@
   });
   $("reset-scope").addEventListener("click", () => {
     const affected = [...scope];
-    confirmChange("Zacząć od nowa?", `${scopeTitle()}: ${affected.length} słówek wróci do nauki. Pozostałe wyniki zostaną zachowane.`, "Zacznij od nowa", () => {
+    confirmChange("Zacząć od nowa?", `${scopeTitle()}: ${affected.length} słówek wróci do nauki. Pozostałe wyniki i zdobyte nagrody zostaną zachowane.`, "Zacznij od nowa", () => {
       state = C.reset(state, affected); persist(); newScope(); $("options-dialog").close(); notify("Ten zakres znów jest gotowy do nauki.");
     });
   });
@@ -367,6 +434,7 @@
   });
 
   $("build-label").textContent = `Wydanie ${data.build || "lokalne"}`;
+  mountRewardUI();
   buildWords(); controls(); newScope(); viewport();
   if (!storageOK) notify("Nie udało się odczytać pamięci. Postępy możesz zapisać w Opcjach.", 8000);
   prepareOffline();
