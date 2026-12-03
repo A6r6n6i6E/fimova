@@ -47,6 +47,8 @@ progress::-moz-progress-bar{background:#70b99b;border-radius:8px}
 .question{text-align:center;display:flex;flex-direction:column;justify-content:center;flex:1;min-height:min-content;gap:14px;padding:14px 0}
 .instruction{font-size:18px;color:var(--muted);font-weight:600;margin:0}
 #prompt{font-size:clamp(34px,4vw,60px);font-weight:750;letter-spacing:-1.6px;line-height:1.13;margin:0;overflow-wrap:anywhere}
+/* Only the non-interactive, programmatically focused Polish prompt: hide the mobile focus frame. */
+#prompt:focus,#prompt:focus-visible{outline:none;box-shadow:none}
 #prompt.long{font-size:clamp(30px,3.6vw,46px);letter-spacing:-1px}
 .answer-zone{margin-top:22px;flex-shrink:0}
 .answer-zone label,.field-label{display:block;font-size:17px;font-weight:650;margin-bottom:10px}
