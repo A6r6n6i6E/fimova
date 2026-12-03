@@ -1,0 +1,23 @@
+FiMova 1.2 — aktualizacja z nagrodami 25/50/75/100% i poprawką dotyku.
+Logo poprzedniej wersji pozostaje bez zmian.
+
+Gdy chcesz zaktualizować działającą FiMova, użyj paczki aktualizacji BEZ BAZY.
+Nie kasuj repozytorium i nie zmieniaj projektu Cloudflare.
+
+Wgraj zawartość ZIP do katalogu repozytorium zawierającego public/, tools/,
+package.json i data/slowka.txt, zachowując istniejący data/slowka.txt.
+Zatwierdź zmianę na dotychczasowej gałęzi produkcyjnej i sprawdź, czy
+Cloudflare Pages zakończyło nowe wdrożenie pomyślnie.
+
+Build command: node tools/build.cjs
+Build output directory: public
+Root directory: tak jak w dotychczasowym projekcie.
+
+Po publikacji sprawdź /wersja.json — pole wersja musi wynosić 1.2.
+W Opcje i pomoc zobaczysz FiMova 1.2.
+
+Pełny ZIP zawiera również przykładową bazę 250 słówek.
+Zanim go użyjesz, zachowaj własny data/slowka.txt, jeśli go edytowałeś.
+
+Pamięć postępów ucznia zostaje w tej samej przeglądarce.
+Dla bezpieczeństwa przed wdrożeniem wybierz Opcje → Zapisz postępy (JSON).

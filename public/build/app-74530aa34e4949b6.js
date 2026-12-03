@@ -69,67 +69,33 @@
     state.selected[state.grade] = chosen;
   }
 
-  function mountRewardUI() {
-    if (!document.getElementById("reward-panel")) {
-      const panel = document.createElement("div");
-      panel.className = "reward-panel";
-      panel.id = "reward-panel";
-      panel.setAttribute("aria-label", "Nagrody i motywacja");
-      panel.innerHTML = `
-        <div class="reward-summary">
-          <div class="reward-icon" id="reward-next-icon" aria-hidden="true">⭐</div>
-          <div class="reward-copy-wrap">
-            <p class="reward-title">Nagrody FiMova</p>
-            <p class="reward-copy" id="reward-copy">Ucz się, aby zdobywać odznaki.</p>
-          </div>
-        </div>
-        <div class="reward-badges" id="reward-badges" aria-live="polite"></div>`;
-      document.querySelector(".progress-strip").append(panel);
-    }
-    if (!document.getElementById("celebration")) {
-      const celebration = document.createElement("div");
-      celebration.className = "celebration";
-      celebration.id = "celebration";
-      celebration.hidden = true;
-      celebration.innerHTML = `
-        <div class="celebration-icon" id="celebration-icon" aria-hidden="true">⭐</div>
-        <div>
-          <p class="celebration-kicker">Nowa nagroda!</p>
-          <p class="celebration-title" id="celebration-title">Pierwsza gwiazdka</p>
-          <p class="celebration-copy" id="celebration-copy">Opanowano 10 słówek.</p>
-        </div>`;
-      $("feedback").append(celebration);
+  // Milestones refer to the current grade/chapter selection rather than a global word count.
+  const MILESTONE_INFO = [
+    { pct: 25, icon: "⭐", label: "Gwiazdka" },
+    { pct: 50, icon: "🏅", label: "Medal" },
+    { pct: 75, icon: "🏆", label: "Puchar" },
+    { pct: 100, icon: "👑", label: "Korona" }
+  ];
+  function updateMilestones() {
+    const done = C.stats(scope, state).done;
+    for (const badge of MILESTONE_INFO) {
+      const marker = $(`milestone-${badge.pct}`);
+      if (!marker) continue;
+      const earned = scope.length > 0 && done * 100 >= badge.pct * scope.length;
+      marker.classList.toggle("earned", earned);
+      const minimum = Math.ceil(scope.length * badge.pct / 100);
+      marker.setAttribute("aria-label", `${badge.label}: ${badge.pct}% — ${earned ? "zdobyta" : `jeszcze niezdobyta (od ${minimum} opanowanych słówek)`}`);
+      marker.title = `${badge.label} · ${badge.pct}% ${earned ? "✓" : ""}`;
     }
   }
-
-  function updateRewards() {
-    const owned = new Set((state.awards || []));
-    const total = C.learnedTotal(state);
-    const earned = C.BADGES.filter(b => owned.has(b.id));
-    const next = C.BADGES.find(b => !owned.has(b.id)) || null;
-    $("reward-next-icon").textContent = next?.icon || "🎉";
-    $("reward-copy").textContent = next
-      ? `Jeszcze ${Math.max(0, next.threshold - total)} słówek do nagrody: ${next.label}.`
-      : "Masz komplet nagród. Brawo!";
-    const fragment = document.createDocumentFragment();
-    C.BADGES.forEach(badge => {
-      const pill = document.createElement("span");
-      pill.className = `reward-pill${owned.has(badge.id) ? " earned" : " locked"}`;
-      pill.title = `${badge.label} · ${badge.copy}`;
-      pill.innerHTML = `<span class="reward-pill-icon" aria-hidden="true">${badge.icon}</span><span>${badge.threshold}</span>`;
-      fragment.append(pill);
-    });
-    $("reward-badges").replaceChildren(fragment);
-    $("reward-panel").dataset.earned = String(earned.length);
-  }
-
-  function showCelebration(badge) {
-    if (!badge) return;
-    $("celebration-icon").textContent = badge.icon;
-    $("celebration-title").textContent = badge.label;
-    $("celebration-copy").textContent = badge.copy;
-    $("celebration").hidden = false;
-    notify(`Brawo! Zdobyto nagrodę: ${badge.icon} ${badge.label}`, 6500);
+  function milestoneAnnouncement(before, after) {
+    const earned = MILESTONE_INFO.filter(b =>
+      scope.length > 0 && before * 100 < b.pct * scope.length && after * 100 >= b.pct * scope.length);
+    if (!earned.length) return "";
+    const final = earned.at(-1);
+    const message = `Opanowano ${final.pct}% słówek w tym zakresie. Brawo!` +
+      (earned.length > 1 ? ` Zdobywasz też ${earned.length - 1} wcześniejsze nagrody.` : "");
+    return { badge: final, message };
   }
 
   function updateProgress() {
@@ -140,7 +106,7 @@
     $("progress").setAttribute("aria-valuetext", `${s.done} z ${s.total} słówek opanowanych`);
     $("scope-label").textContent = scopeTitle();
     $("reset-scope").disabled = !s.done && !scope.some(w => state.progress[w.id]);
-    updateRewards();
+    updateMilestones();
   }
   function newScope() {
     scope = C.scoped(words, state.grade, chapter());
@@ -151,7 +117,6 @@
     current = queue.next(state);
     $("study-card").className = "study-card";
     $("feedback").hidden = $("finished").hidden = true;
-    if (document.getElementById("celebration")) $("celebration").hidden = true;
     $("input-error").hidden = true;
     $("answer").removeAttribute("aria-invalid");
     $("answer").value = "";
@@ -196,23 +161,28 @@
       return;
     }
     const ok = !skip && C.correct(current, value);
-    const previousAwards = new Set(state.awards || []);
+    const before = C.stats(scope, state).done;
     state = C.record(state, current, ok ? "correct" : skip ? "skip" : "wrong");
-    const newAward = C.BADGES.find(b => (state.awards || []).includes(b.id) && !previousAwards.has(b.id)) || null;
+    const after = C.stats(scope, state).done;
     if (!ok) queue.retry(current);
     persist(); updateProgress();
     mode = "feedback"; feedbackAt = performance.now();
     $("answer").blur();
     $("answer-zone").hidden = $("skip").hidden = true;
     $("feedback").hidden = false;
+    $("feedback").classList.remove("reward-reached");
     $("study-card").classList.add("answered", ok ? "good" : "retry");
     $("feedback-mark").textContent = ok ? "✓" : "↻";
     $("feedback-title").textContent = ok ? "Świetnie! Już umiesz." : "Zapamiętaj:";
     $("correct-answer").textContent = ok ? value.trim().replace(/\s+/g, " ") : current.en;
     $("feedback-note").textContent = ok ? "To słówko nie wróci do tej puli." : "To słówko wróci do powtórki.";
-    if (newAward) {
-      $("feedback-note").textContent += ` Zdobywasz ${newAward.icon} ${newAward.label}!`;
-      showCelebration(newAward);
+    if (ok) {
+      const milestone = milestoneAnnouncement(before, after);
+      if (milestone) {
+        $("feedback").classList.add("reward-reached");
+        $("feedback-title").textContent = `${milestone.badge.icon} ${milestone.badge.label}!`;
+        $("feedback-note").textContent = milestone.message;
+      }
     }
     $("primary-label").textContent = "Następne słówko";
     $("study-card").querySelector(".card-content").scrollTop = 0;
@@ -280,17 +250,61 @@
     }
   }
 
-  $("study-form").addEventListener("submit", e => {
-    e.preventDefault();
-    if (isComposing) return;
+  function activatePrimary(fromTouch = false) {
+    if (isComposing && !fromTouch) return;
     if (mode === "question") submit();
     else if (mode === "feedback" && performance.now() - feedbackAt >= 280) nextQuestion(true);
-    else if (mode === "complete") { $("open-options").click(); openDialog("options-dialog"); }
-    else if (mode === "empty") $("grade").focus();
+    else if (mode === "complete") {
+      // Suggest the next chapter without changing the student's saved progress.
+      const chapters = C.chapters(words, state.grade);
+      const next = chapters.find(name => C.stats(C.scoped(words, state.grade, name), state).remaining > 0);
+      if (next) {
+        state.selected[state.grade] = next; controls(); persist(); newScope();
+      } else $("grade").focus();
+    } else if (mode === "empty") $("grade").focus();
+  }
+  $("study-form").addEventListener("submit", e => {
+    e.preventDefault();
+    activatePrimary(); // keyboard Enter and regular click
   });
+
+  // On mobile the software keyboard changes viewport size during focus transfer.
+  // The native click can be lost when the button moves under the finger.
+  // Keep the input focused on touch DOWN, run the action on touch UP and consume
+  // the synthetic click. Mouse users and keyboard submission stay native.
+  let touchPress = null;
+  let suppressSyntheticClick = false;
+  let suppressTimer = null;
   $("primary").addEventListener("pointerdown", e => {
-    if (document.activeElement === $("answer") && mode === "question") e.preventDefault();
-  });
+    if (!e.isPrimary || (e.pointerType !== "touch" && e.pointerType !== "pen")) return;
+    if (e.button !== 0) return;
+    touchPress = { id: e.pointerId, x: e.clientX, y: e.clientY };
+    e.preventDefault(); // do not blur input and collapse the keyboard before pointerup
+    try { $("primary").setPointerCapture(e.pointerId); } catch { /* capture optional */ }
+  }, { passive: false });
+  $("primary").addEventListener("pointerup", e => {
+    if (!touchPress || e.pointerId !== touchPress.id) return;
+    const start = touchPress; touchPress = null;
+    e.preventDefault();
+    const rect = $("primary").getBoundingClientRect();
+    const nearby = Math.hypot(e.clientX - start.x, e.clientY - start.y) <= 25 &&
+      e.clientX >= rect.left - 10 && e.clientX <= rect.right + 10 &&
+      e.clientY >= rect.top - 10 && e.clientY <= rect.bottom + 10;
+    if (!nearby) return;
+    suppressSyntheticClick = true;
+    clearTimeout(suppressTimer);
+    suppressTimer = setTimeout(() => { suppressSyntheticClick = false; }, 900);
+    activatePrimary(true);
+  }, { passive: false });
+  $("primary").addEventListener("pointercancel", () => { touchPress = null; });
+  $("primary").addEventListener("click", e => {
+    if (!suppressSyntheticClick) return;
+    suppressSyntheticClick = false;
+    clearTimeout(suppressTimer);
+    e.preventDefault();
+    e.stopImmediatePropagation();
+  }, true);
+
   $("skip").addEventListener("click", () => submit(true));
   $("answer").addEventListener("input", () => {
     $("input-error").hidden = true; $("answer").removeAttribute("aria-invalid");
@@ -434,7 +448,6 @@
   });
 
   $("build-label").textContent = `Wydanie ${data.build || "lokalne"}`;
-  mountRewardUI();
   buildWords(); controls(); newScope(); viewport();
   if (!storageOK) notify("Nie udało się odczytać pamięci. Postępy możesz zapisać w Opcjach.", 8000);
   prepareOffline();

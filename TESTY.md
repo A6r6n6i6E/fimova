@@ -1,4 +1,4 @@
-# FiMova 1.0 — weryfikacja paczki
+# FiMova 1.2 — weryfikacja paczki
 
 ## Wykonane
 
@@ -65,3 +65,17 @@ Identyfikator tej paczki: `a2015518a8133a67`.
 Podział demonstracyjny: 250 fiszek, 5 klas, 25 rozdziałów.
 Po własnej zmianie danych testy kontrolujące dokładny skład przykładowej
 bazy wymagają dostosowania oczekiwanych liczb.
+
+## Nowe testy dla wydania 1.2
+
+- 77 testów Node: `npm test`
+- 30 scenariuszy UI z wersji 1.0: `python tests/browser_test.py`
+- 11 scenariuszy dotyku i nagród: `python tests/mobile_milestones_test.py`
+- Test widoczności przycisku i czterech progów na ekranach 320×568,
+  360×640 i 390×740: `python tests/compact_milestones_test.py`
+- Kontrola integralności logo: identyczne bajty jak w poprzednim wydaniu.
+
+Testy dotyku korzystają z izolowanego Chromium ze zdarzeniami dotykowymi
+oraz symulacją zmniejszenia widocznej wysokości. **Nie są testem fizycznej
+klawiatury Androida/Samsunga/iOS**; na urządzeniu trzeba sprawdzić
+jedno dotknięcie po publikacji.

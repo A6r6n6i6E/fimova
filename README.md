@@ -1,4 +1,4 @@
-# FiMova 1.0 — angielski dla klas 4–8
+# FiMova 1.2 — angielski dla klas 4–8
 
 Kompletna, niezależna aplikacja webowa. Nie wymaga wcześniejszych paczek „Słówko”,
 bibliotek npm, serwera aplikacyjnego ani kont uczniów.
@@ -14,6 +14,14 @@ bibliotek npm, serwera aplikacyjnego ani kont uczniów.
 - Duże litery, dodatkowe spacje i typograficzne apostrofy nie zmieniają wyniku.
   Literówki nie są automatycznie zaliczane. Akceptowane są warianty zapisane w TXT.
 - Postępy zapisują się lokalnie. Zmiana klasy/rozdziału ich nie zeruje.
+- Na pasku postępu znajdują się cztery nagrody: 25% gwiazdka, 50% medal,
+  75% puchar i 100% korona. Progi dotyczą **aktualnie wybranej klasy/rozdziału**.
+  Dla rozdziału z 10 słówkami oznacza to odpowiednio 3, 5, 8 i 10 opanowanych
+  słówek. Po osiągnięciu progu pojawia się gratulacja w karcie odpowiedzi.
+  Błędne odpowiedzi i kliknięcie „Nie wiem” nie zwiększają postępu.
+- Przycisk „Sprawdź” obsługuje dotknięcie na telefonie jeszcze przed
+  zamknięciem klawiatury; nie wymaga dodatkowego kliknięcia w tło.
+  Klawisz Enter i zwykłe kliknięcie myszą pozostają aktywne.
 - „Opcje”: słownik, prywatny import TXT, eksport TXT, kopia JSON, reset zakresu.
 - Oryginalne logo szkoły FiNova w informacjach; znak FiMova w nagłówku.
 - Manifest i tryb offline. Brak reklam, zewnętrznych fontów, analityki i kont.
@@ -75,12 +83,12 @@ Kopie JSON tych dwóch aplikacji nie są zamienne.
 
 ### Kontrola właściwego wdrożenia
 
-W logu budowania startowej paczki:
-`FIMOVA-1.0 | 250 slowek | 5 klas | 25 rozdzialow | build …`
+W logu budowania nowej paczki:
+`FIMOVA-1.2 | 250 slowek | 5 klas | 25 rozdzialow | build …`
 
 Pod adresem swojej aplikacji dodaj `/wersja.json`.
 Powinno być: `"aplikacja": "FiMova"`, `"liczbaFiszek": 250`, `"liczbaKlas": 5`.
-Identyfikator obecnej paczki: `a2015518a8133a67`.
+Identyfikator budowania zależy od zawartości plików. W polu `wersja` powinno być `1.2`.
 Po zmianie bazy liczby i identyfikator mogą się zmienić.
 
 Jeżeli widzisz starą aplikację, najpierw sprawdź, czy nowy commit naprawdę
@@ -190,3 +198,24 @@ Szczegóły i ograniczenia testów są w `TESTY.md`.
   https://support.apple.com/guide/iphone/iphea86e5236/ios
 
 Źródła opisują platformy. FiMova i przykładowa baza są częścią tej paczki.
+
+## Aktualizacja z FiMova 1.0 / 1.1 do 1.2
+
+Dla osób, które mają już repozytorium i nowe słówka w `data/slowka.txt`,
+przygotowano osobną paczkę **FiMova-1.2-aktualizacja-bez-bazy.zip**.
+Zawiera jedynie pliki programu, nie zawiera `data/slowka.txt`, dzięki czemu
+nie nadpisze własnego słownictwa. Nadpisz dostarczone pliki w repozytorium
+podpiętym do istniejącego projektu Cloudflare Pages.
+
+Jeżeli korzystasz z pełnego ZIP-a, przed jego wgraniem zachowaj własny
+`data/slowka.txt`. W pełnej paczce jest demonstracyjna baza 250 fiszek.
+
+Po zapisaniu zmian na gałęzi produkcyjnej sprawdź nowy build w Cloudflare:
+`node tools/build.cjs` / katalog `public`. Otwórz `https://TWOJA-STRONA.pages.dev/wersja.json`
+i sprawdź pole `"wersja": "1.2"`.
+Jeżeli Cloudflare pokazuje 1.2, a telefon dalej 1.1, zamknij wszystkie karty,
+otwórz stronę online i wykonaj odświeżenie. Nie usuwaj danych witryny —
+stracisz wyniki zapisane lokalnie.
+
+Logo FiMova w tej wersji **nie jest zmieniane**; pozostaje ten sam plik PNG.
+Import TXT, klasy i rozdziały działają tak samo jak dotychczas.

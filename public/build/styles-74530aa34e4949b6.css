@@ -251,39 +251,27 @@ body.keyboard .button{min-height:45px;font-size:17px;padding:10px 13px}
   .feedback-note{font-size:13px;margin-top:7px;max-width:none}
 }
 
-/* FiMova 1.1 — rewards and motivation */
-.reward-panel{margin-top:14px;padding:12px 14px;border:1px solid #d8e3ed;border-radius:18px;background:#f7fbff;display:flex;flex-direction:column;gap:12px}
-.reward-summary{display:flex;align-items:center;gap:12px}
-.reward-icon{width:44px;height:44px;flex:0 0 44px;border-radius:14px;background:#e8f4ff;display:flex;align-items:center;justify-content:center;font-size:24px}
-.reward-title{margin:0;font-size:15px;font-weight:750;color:#173d60}
-.reward-copy{margin:2px 0 0;font-size:14px;color:#4f657a;line-height:1.35}
-.reward-copy-wrap{min-width:0}
-.reward-badges{display:flex;flex-wrap:wrap;gap:8px}
-.reward-pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:7px 10px;font-size:14px;font-weight:750;border:1px solid #d5e2ee;background:#fff;color:#37526d}
-.reward-pill.earned{background:#eef8f0;border-color:#cde7d4;color:#1f6a39}
-.reward-pill.locked{opacity:.76}
-.reward-pill-icon{font-size:16px;line-height:1}
-.celebration{margin-top:14px;padding:14px 16px;border-radius:18px;background:linear-gradient(135deg,#fff8dc,#eef8ff);border:1px solid #eddc95;display:flex;gap:14px;align-items:flex-start}
-.celebration-icon{width:48px;height:48px;border-radius:16px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:28px;flex:0 0 48px;box-shadow:0 6px 16px rgba(18,52,84,.08)}
-.celebration-kicker{margin:0 0 4px;font-size:13px;font-weight:750;color:#7a5a00;text-transform:uppercase;letter-spacing:.04em}
-.celebration-title{margin:0;font-size:20px;font-weight:800;color:#173d60}
-.celebration-copy{margin:4px 0 0;font-size:15px;color:#52687e}
+/* FiMova 1.2 — badges integrated into the progress bar (no separate panel) */
+.milestone-track{position:relative;margin:1px 0 2px;padding:11px 14px;min-height:31px}
+.milestone-track progress{width:100%;margin:0;height:9px}
+.milestone-marker{position:absolute;top:50%;left:50%;
+  transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;
+  border:2px solid #cbd9e5;background:#f8fbfd;filter:grayscale(1);opacity:.63;
+  border-radius:50%;width:29px;height:29px;font-size:17px;line-height:1;
+  box-shadow:0 2px 6px #173a5912;pointer-events:none}
+.milestone-marker.earned{background:#fffaf0;border-color:#efc966;filter:none;opacity:1}
 @media (max-width:750px){
-  .reward-panel{margin-top:10px;padding:10px 12px;border-radius:16px}
-  .reward-icon{width:40px;height:40px;font-size:22px;border-radius:12px}
-  .reward-title{font-size:14px}
-  .reward-copy{font-size:13px}
-  .reward-pill{padding:6px 9px;font-size:13px}
-  .celebration{gap:10px;padding:12px 13px;border-radius:16px}
-  .celebration-icon{width:42px;height:42px;font-size:24px;border-radius:14px}
-  .celebration-title{font-size:18px}
-  .celebration-copy{font-size:14px}
+  .milestone-track{padding:10px 12px;min-height:30px}
+  .milestone-marker{width:28px;height:28px;font-size:16px}
 }
-body.keyboard .reward-panel{margin-top:8px;padding:8px 10px;gap:8px}
-body.keyboard .reward-summary{gap:9px}
-body.keyboard .reward-icon{width:34px;height:34px;font-size:18px;border-radius:10px}
-body.keyboard .reward-title{font-size:12px}
-body.keyboard .reward-copy{font-size:12px}
-body.keyboard .reward-pill{padding:4px 8px;font-size:12px}
-body.keyboard .celebration{padding:10px 11px;gap:8px}
-body.keyboard .celebration-icon{width:36px;height:36px;font-size:20px}
+body.keyboard .milestone-track{padding-block:7px;min-height:23px}
+body.keyboard .milestone-marker{width:22px;height:22px;font-size:13px;border-width:1px}
+
+#milestone-25{left:calc(25% + 7px)}
+#milestone-50{left:50%}
+#milestone-75{left:calc(75% - 7px)}
+#milestone-100{left:calc(100% - 14px)}
+
+.feedback.reward-reached .feedback-title{font-size:clamp(20px,3vw,26px);font-weight:800;color:#1b6b53}
+.feedback.reward-reached .feedback-note{border-radius:11px;padding:8px 11px;background:#edf8f1;color:#216249;font-weight:700;max-width:340px}
+@media (max-height:620px){.feedback.reward-reached .feedback-note{padding:5px 8px;font-size:13px}}

@@ -2,10 +2,10 @@
 /* FiMova offline cache: network-first navigation; immutable, versioned JS/CSS.
    Never reads or deletes localStorage (learning progress).
    Canonical navigation responses are reconstructed to remove redirect metadata. */
-const BUILD = "7880ad126525059c";
+const BUILD = "74530aa34e4949b6";
 const PREFIX = "fimova:" + self.registration.scope + ":";
 const CACHE = PREFIX + BUILD;
-const ASSETS = ["./","./build/core-7880ad126525059c.js","./build/vocabulary-7880ad126525059c.js","./build/app-7880ad126525059c.js","./build/styles-7880ad126525059c.css","./build/fimova-logo-7880ad126525059c.png","./build/finova-school-7880ad126525059c.png","./manifest.webmanifest","./assets/icon-192.png","./assets/icon-512.png","./assets/icon-180.png"];
+const ASSETS = ["./","./build/core-74530aa34e4949b6.js","./build/vocabulary-74530aa34e4949b6.js","./build/app-74530aa34e4949b6.js","./build/styles-74530aa34e4949b6.css","./build/fimova-logo-74530aa34e4949b6.png","./build/finova-school-74530aa34e4949b6.png","./manifest.webmanifest","./assets/icon-192.png","./assets/icon-512.png","./assets/icon-180.png"];
 const urlOf = path => new URL(path, self.registration.scope).href;
 const ROOT = urlOf("./");
 const KNOWN = new Set(ASSETS.map(urlOf));

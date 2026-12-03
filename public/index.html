@@ -11,12 +11,12 @@
   <link rel="icon" type="image/png" href="./assets/icon-192.png">
   <link rel="apple-touch-icon" href="./assets/icon-180.png">
   <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="stylesheet" href="./build/styles-7880ad126525059c.css">
-  <script src="./build/core-7880ad126525059c.js" defer></script>
-  <script src="./build/vocabulary-7880ad126525059c.js" defer></script>
-  <script src="./build/app-7880ad126525059c.js" defer></script>
+  <link rel="stylesheet" href="./build/styles-74530aa34e4949b6.css">
+  <script src="./build/core-74530aa34e4949b6.js" defer></script>
+  <script src="./build/vocabulary-74530aa34e4949b6.js" defer></script>
+  <script src="./build/app-74530aa34e4949b6.js" defer></script>
 </head>
-<body data-build="7880ad126525059c">
+<body data-build="74530aa34e4949b6">
   <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
@@ -32,7 +32,7 @@
   <div class="app-shell">
     <header class="app-header">
       <div class="brand">
-        <img src="./build/fimova-logo-7880ad126525059c.png" width="2128" height="396" alt="FiMova">
+        <img src="./build/fimova-logo-74530aa34e4949b6.png" width="2128" height="396" alt="FiMova">
         <span class="brand-caption">Angielski w Twoim tempie</span>
       </div>
       <button class="menu-button" id="open-options" type="button" aria-label="Otwórz opcje i pomoc">
@@ -46,7 +46,13 @@
           <span><span class="progress-check" aria-hidden="true">✓</span> Umiem <strong id="learned-count">0 z 10</strong></span>
           <span class="remaining">Zostało <strong id="remaining-count">10</strong></span>
         </div>
-        <progress id="progress" max="10" value="0" aria-label="Opanowane słówka"></progress>
+        <div class="milestone-track" aria-label="Nagrody za postęp w wybranym zakresie">
+          <progress id="progress" max="10" value="0" aria-label="Opanowane słówka"></progress>
+          <span class="milestone-marker" id="milestone-25" aria-label="Gwiazdka za 25 procent">⭐</span>
+          <span class="milestone-marker" id="milestone-50" aria-label="Medal za 50 procent">🏅</span>
+          <span class="milestone-marker" id="milestone-75" aria-label="Puchar za 75 procent">🏆</span>
+          <span class="milestone-marker" id="milestone-100" aria-label="Korona za 100 procent">👑</span>
+        </div>
       </section>
 
       <section class="study-card" id="study-card" aria-label="Ćwiczenie pisowni">
@@ -109,7 +115,7 @@
       <button class="icon-button" data-close type="button" aria-label="Zamknij opcje"><svg class="icon"><use href="#i-close"/></svg></button>
     </div>
     <div class="dialog-body">
-      <p class="help-intro">Wpisz słówko po angielsku. Dobra odpowiedź odkłada je do opanowanych. Po błędzie zobaczysz poprawną pisownię, a słówko wróci do nauki. Za kolejne opanowane słówka zdobywasz nagrody.</p>
+      <p class="help-intro">Wpisz słówko po angielsku. Dobra odpowiedź odkłada je do opanowanych. Po błędzie zobaczysz poprawną pisownię, a słówko wróci do nauki. Nagrody na pasku postępu zdobywasz po 25%, 50%, 75% i 100% opanowanych słówek wybranego zakresu.</p>
       <h3>Słówka i postępy</h3>
       <div class="options-grid">
         <button id="open-library" class="option-button" type="button"><svg class="icon"><use href="#i-book"/></svg> Zobacz słówka</button>
@@ -134,8 +140,8 @@
       </details>
 
       <div class="school-about">
-        <img src="./build/finova-school-7880ad126525059c.png" width="2048" height="396" alt="FiNova — logo szkoły">
-        <p>FiMova <strong>1.1</strong> · <span id="dataset-count">250</span> słówek<br><span id="build-label"></span></p>
+        <img src="./build/finova-school-74530aa34e4949b6.png" width="2048" height="396" alt="FiNova — logo szkoły">
+        <p>FiMova <strong>1.2</strong> · <span id="dataset-count">250</span> słówek<br><span id="build-label"></span></p>
       </div>
       <p id="connection-status" class="small muted"></p>
       <button id="check-update" class="text-button" type="button">Sprawdź aktualizację</button>
