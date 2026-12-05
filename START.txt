@@ -1,23 +1,19 @@
-FiMova 1.2 — aktualizacja z nagrodami 25/50/75/100% i poprawką dotyku.
-Logo poprzedniej wersji pozostaje bez zmian.
+FiMova 1.3 — klasy 1–8
 
-Gdy chcesz zaktualizować działającą FiMova, użyj paczki aktualizacji BEZ BAZY.
-Nie kasuj repozytorium i nie zmieniaj projektu Cloudflare.
+GOTOWY PLIK ZE SŁÓWKAMI: data/slowka.txt
+838 fiszek, 8 klas, 42 rozdziały.
 
-Wgraj zawartość ZIP do katalogu repozytorium zawierającego public/, tools/,
-package.json i data/slowka.txt, zachowując istniejący data/slowka.txt.
-Zatwierdź zmianę na dotychczasowej gałęzi produkcyjnej i sprawdź, czy
-Cloudflare Pages zakończyło nowe wdrożenie pomyślnie.
+Aby udostępnić uczniom klasy 1–3, trzeba wgrać nie tylko TXT,
+ale także aktualny kod aplikacji (m.in. public/core.js i tools/index.template.html).
 
+GitHub -> Cloudflare Pages:
 Build command: node tools/build.cjs
 Build output directory: public
-Root directory: tak jak w dotychczasowym projekcie.
+Root directory: katalog zawierający data/, public/ i tools/
 
-Po publikacji sprawdź /wersja.json — pole wersja musi wynosić 1.2.
-W Opcje i pomoc zobaczysz FiMova 1.2.
+Sprawdzenie po wdrożeniu:
+https://TWOJA-STRONA.pages.dev/wersja.json
+Wersja 1.3, liczbaFiszek 838, liczbaKlas 8.
 
-Pełny ZIP zawiera również przykładową bazę 250 słówek.
-Zanim go użyjesz, zachowaj własny data/slowka.txt, jeśli go edytowałeś.
-
-Pamięć postępów ucznia zostaje w tej samej przeglądarce.
-Dla bezpieczeństwa przed wdrożeniem wybierz Opcje → Zapisz postępy (JSON).
+Dane 1–3 i 5–8: demonstracyjne. Klasa 4: autorskie zestawy tematyczne wg
+#English 1 (nieoficjalna lista słów, do weryfikacji z podręcznikiem).

@@ -1,81 +1,38 @@
-# FiMova 1.2 — weryfikacja paczki
+# FiMova 1.3 — sprawdzenia i ograniczenia
 
-## Wykonane
+## Baza i zgodność
 
-**77 testów Node — 77 zaliczonych.**
+Zestaw oparto na istniejących danych FiMova i autorskich przykładach dla klas 1–3:
 
-Uruchomienie: `node --test tests/*.test.cjs`
+| Klasa | Fiszki | Rozdziały | Pochodzenie |
+|---|---:|---:|---|
+| 1 | 50 | 5 | Nowe autorskie przykłady |
+| 2 | 50 | 5 | Nowe autorskie przykłady |
+| 3 | 50 | 5 | Nowe autorskie przykłady |
+| 4 | 488 | 7 | Wcześniejszy autorski podział tematyczny wg *#English 1*, **nie oficjalny Word List** |
+| 5 | 50 | 5 | Poprzedni zestaw demonstracyjny FiMova, bez zmian |
+| 6 | 50 | 5 | Poprzedni zestaw demonstracyjny FiMova, bez zmian |
+| 7 | 50 | 5 | Poprzedni zestaw demonstracyjny FiMova, bez zmian |
+| 8 | 50 | 5 | Poprzedni zestaw demonstracyjny FiMova, bez zmian |
 
-Obejmują m.in. parser TXT, klasy i rozdziały, rozpoznawanie odpowiedzi,
-warianty, kolejkę powtórek, postępy, reset zakresu, walidację kopii,
-powtarzalne budowanie oraz 15 testów modułu offline.
+**Łącznie: 838 fiszek w 42 rozdziałach.**
 
-Testy modułu offline korzystają z symulowanych zdarzeń service workera,
-pamięci CacheStorage i awarii sieci. Osobny test wykonuje rzeczywiste
-lokalne przekierowanie HTTP (308) przez Node fetch i sprawdza odbudowanie
-odpowiedzi, bez metadanych przekierowania.
+Bezpośrednie porównanie wierszy danych potwierdza zgodność zawartości klasy 4 (488/488) z `FiMova-English1-klasa4-moduly.txt` oraz wszystkich wierszy klas 5–8 (200/200) z oryginalnym `FiMova-slowka.txt`.
 
-**30 scenariuszy izolowanego interfejsu Chromium — 30 zaliczonych.**
+## Testy automatyczne
 
-Uruchomienie: `python tests/browser_test.py`
-Dodatkowe wymagania testowe: Python, Playwright, Chromium.
-W tym środowisku Chromium: `/usr/bin/chromium`.
-Ścieżkę można ustawić przez `CHROMIUM_PATH`.
+- `node tools/build.cjs` — generuje 838 fiszek / 8 klas / 42 rozdziały.
+- `npm test` — 78 testów Node, wszystkie zakończone powodzeniem.
+- `python tests/browser_test.py` — sprawdza klasę i rozdziały 1–8 oraz poprawne działanie pojedynczego tapnięcia w symulacji Chromium.
+- `python tests/mobile_milestones_test.py` — 11 testów nagród i dotyku (na 10-fiszkowym rozdziale klasy 1).
+- `python tests/compact_milestones_test.py` — sprawdza nagrody i widoczność przycisku na trzech rozmiarach małego ekranu.
+- `python tests/focus_frame_test.py` — sprawdza brak obramowania nagłówka i zachowanie fokusu pola odpowiedzi.
 
-Scenariusze obejmują:
-- pięć klas, wszystkie rozdziały i zakres „Cała klasa”;
-- prawidłowe odpowiedzi, warianty, literówki, pusty wpis i „Nie wiem”;
-- powroty błędnych fiszek i zakończenie rozdziału;
-- zmianę zakresu i odtworzenie stanu po ponownym utworzeniu dokumentu;
-- wybór pliku TXT, tekst wklejony, UTF-8, duplikaty i błędne wiersze;
-- prywatne słówka, pobranie JSON i jego ponowne wczytanie;
-- potwierdzany reset i listę słówek;
-- układy 320×568, 360×640, 390×740, 412×780, 768×700 i 1440×900;
-- sprawdzenie wszystkich 250 przykładów w panelu wyniku przy tych rozmiarach;
-- symulację zmniejszonego obszaru widoku przy wpisywaniu;
-- brak nieobsłużonych błędów JavaScript.
+Przeglądarka testowa Chromium działa w środowisku izolowanym; nie sprawdzano rzeczywistej klawiatury Androida/iPhone'a, kont użytkowników ani produkcyjnego wdrożenia Cloudflare.
 
-Zrzuty ekranu pochodzą z rzeczywistego HTML/CSS/JS paczki, nie z makiety.
+## Utrzymanie postępów
 
-## Ograniczenia
-
-Przeglądarka w środowisku testowym odrzucała nawigację do lokalnego serwera
-komunikatem `ERR_BLOCKED_BY_ADMINISTRATOR`.
-Dlatego scenariusze UI uruchomiono przez wstrzyknięcie samodzielnego HTML
-i zastępczą pamięć Storage w RAM. Nie jest to test natywnej trwałości
-localStorage ani pełnej instalacji service workera w przeglądarce.
-
-Nie wykonano wdrożenia na koncie użytkownika, testu na fizycznym telefonie,
-testu w Safari/WebKit, rzeczywistej klawiatury telefonu, ani pełnego
-przeglądarkowego cyklu online → offline → aktualizacja.
-Nie należy traktować symulacji zmiany wysokości jako testu klawiatury iOS.
-
-## Kontrola po publikacji
-
-1. Sprawdź udany nowy commit w Cloudflare oraz `/wersja.json`.
-2. Otwórz i zamknij aplikację kilka razy w zwykłej sesji przeglądarki.
-3. Odpowiedz poprawnie, odśwież i sprawdź, czy postęp został.
-4. Odpowiedz błędnie; potwierdź widoczność pisowni i przycisku „Następne słówko”.
-5. Zmień klasę, wróć i sprawdź wyniki.
-6. Zapisz i wczytaj JSON.
-7. Dopiero po „Gotowe offline” przetestuj tryb samolotowy.
-8. Sprawdź aktualizację po zmianie TXT na GitHubie.
-
-Identyfikator tej paczki: `a2015518a8133a67`.
-Podział demonstracyjny: 250 fiszek, 5 klas, 25 rozdziałów.
-Po własnej zmianie danych testy kontrolujące dokładny skład przykładowej
-bazy wymagają dostosowania oczekiwanych liczb.
-
-## Nowe testy dla wydania 1.2
-
-- 77 testów Node: `npm test`
-- 30 scenariuszy UI z wersji 1.0: `python tests/browser_test.py`
-- 11 scenariuszy dotyku i nagród: `python tests/mobile_milestones_test.py`
-- Test widoczności przycisku i czterech progów na ekranach 320×568,
-  360×640 i 390×740: `python tests/compact_milestones_test.py`
-- Kontrola integralności logo: identyczne bajty jak w poprzednim wydaniu.
-
-Testy dotyku korzystają z izolowanego Chromium ze zdarzeniami dotykowymi
-oraz symulacją zmniejszenia widocznej wysokości. **Nie są testem fizycznej
-klawiatury Androida/Samsunga/iOS**; na urządzeniu trzeba sprawdzić
-jedno dotknięcie po publikacji.
+- Zachowano `fimova:1:` i schemat zapisów; kopie JSON nadal się wczytują.
+- Wyniki klas 5–8 zachowują zgodne identyfikatory.
+- Wymiana demonstracyjnego materiału klasy 4 na 488 fiszek może spowodować, że część wcześniejszych wyników klasy 4 nie odnajdzie odpowiadających im identyfikatorów (to spodziewana konsekwencja zmiany materiału).
+- Przed wdrożeniem warto wykonać eksport JSON w Opcjach.

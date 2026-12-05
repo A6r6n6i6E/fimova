@@ -1,71 +1,683 @@
-# FiMova 1.0 — baza przykładowa dla klas 4–8 (UTF-8)
-# Format: polskie hasło;angielska odpowiedź | alternatywa;klasa;rozdział
-# To zestaw demonstracyjny, a nie lista z konkretnego podręcznika.
-# Poziomy klas są orientacyjne. Nauczyciel może dowolnie zmienić przypisanie.
-# Jedna linia = jedna fiszka. Klasa: 4, 5, 6, 7 lub 8. Rozdział: dowolna nazwa.
-# Po edycji uruchom node tools/build.cjs. Plik zastępuje bazę projektu.
+# FiMova - wspolna baza dla klas 1-8 (UTF-8)
+# Format: polski;angielski | alternatywa;klasa;rozdzial
+# Klasy 1-3: DEMONSTRACYJNE zestawy autorskie; nie odpowiadaja konkretnemu podrecznikowi.
+# Klasa 4: 488 AUTORSKICH fiszek tematycznych (Starter + szesc modulow) wg zakresu #English 1.
+# Klasa 4 NIE jest oficjalna lista Word List wydawnictwa Express Publishing.
+# Klasy 5-8: oryginalne demonstracyjne fiszki FiMova, bez zmian.
+# Razem: 838 fiszek = 150 (kl. 1-3) + 488 (kl. 4) + 200 (kl. 5-8).
+# Zachowaj kodowanie UTF-8 i sredniki jako separator.
 
-# Klasa 4 / 1. W szkole
-plecak;schoolbag | backpack;4;1. W szkole
-książka;book;4;1. W szkole
-zeszyt;notebook | exercise book;4;1. W szkole
-długopis;pen;4;1. W szkole
-ołówek;pencil;4;1. W szkole
-gumka do ścierania;rubber | eraser;4;1. W szkole
-linijka;ruler;4;1. W szkole
-piórnik;pencil case;4;1. W szkole
-biurko;desk;4;1. W szkole
-nauczyciel;teacher;4;1. W szkole
+# Klasa 1 / 1. Powitania i zwroty
+cześć;hello | hi;1;1. Powitania i zwroty
+dzień dobry;good morning;1;1. Powitania i zwroty
+do widzenia;goodbye | bye;1;1. Powitania i zwroty
+dobranoc;good night;1;1. Powitania i zwroty
+proszę;please;1;1. Powitania i zwroty
+dziękuję;thank you | thanks;1;1. Powitania i zwroty
+przepraszam;sorry;1;1. Powitania i zwroty
+tak;yes;1;1. Powitania i zwroty
+nie;no;1;1. Powitania i zwroty
+jak masz na imię?;what's your name?;1;1. Powitania i zwroty
 
-# Klasa 4 / 2. Rodzina i przyjaciele
-mama;mother | mum | mom;4;2. Rodzina i przyjaciele
-tata;father | dad;4;2. Rodzina i przyjaciele
-siostra;sister;4;2. Rodzina i przyjaciele
-brat;brother;4;2. Rodzina i przyjaciele
-babcia;grandmother | grandma;4;2. Rodzina i przyjaciele
-dziadek;grandfather | grandpa;4;2. Rodzina i przyjaciele
-kuzyn lub kuzynka;cousin;4;2. Rodzina i przyjaciele
-ciocia;aunt;4;2. Rodzina i przyjaciele
-wujek;uncle;4;2. Rodzina i przyjaciele
-przyjaciel;friend;4;2. Rodzina i przyjaciele
+# Klasa 1 / 2. Kolory i liczby
+czerwony;red;1;2. Kolory i liczby
+niebieski;blue;1;2. Kolory i liczby
+zielony;green;1;2. Kolory i liczby
+żółty;yellow;1;2. Kolory i liczby
+pomarańczowy;orange;1;2. Kolory i liczby
+różowy;pink;1;2. Kolory i liczby
+czarny;black;1;2. Kolory i liczby
+biały;white;1;2. Kolory i liczby
+jeden;one;1;2. Kolory i liczby
+dwa;two;1;2. Kolory i liczby
 
-# Klasa 4 / 3. Kolory i ubrania
-czerwony;red;4;3. Kolory i ubrania
-niebieski;blue;4;3. Kolory i ubrania
-zielony;green;4;3. Kolory i ubrania
-żółty;yellow;4;3. Kolory i ubrania
-biały;white;4;3. Kolory i ubrania
-czarny;black;4;3. Kolory i ubrania
-koszulka;T-shirt | t shirt | tee shirt;4;3. Kolory i ubrania
-buty;shoes;4;3. Kolory i ubrania
-spodnie;trousers | pants;4;3. Kolory i ubrania
-sukienka;dress;4;3. Kolory i ubrania
+# Klasa 1 / 3. Rodzina
+mama;mum | mom | mother;1;3. Rodzina
+tata;dad | father;1;3. Rodzina
+siostra;sister;1;3. Rodzina
+brat;brother;1;3. Rodzina
+babcia;grandma | grandmother;1;3. Rodzina
+dziadek;grandpa | grandfather;1;3. Rodzina
+rodzina;family;1;3. Rodzina
+dziecko;child;1;3. Rodzina
+dziewczynka;girl;1;3. Rodzina
+chłopiec;boy;1;3. Rodzina
 
-# Klasa 4 / 4. Zwierzęta
-pies;dog;4;4. Zwierzęta
-kot;cat;4;4. Zwierzęta
-królik;rabbit;4;4. Zwierzęta
-chomik;hamster;4;4. Zwierzęta
-koń;horse;4;4. Zwierzęta
-krowa;cow;4;4. Zwierzęta
-owca;sheep;4;4. Zwierzęta
-ptak;bird;4;4. Zwierzęta
-ryba;fish;4;4. Zwierzęta
-żółw;turtle | tortoise;4;4. Zwierzęta
+# Klasa 1 / 4. Zwierzęta
+pies;dog;1;4. Zwierzęta
+kot;cat;1;4. Zwierzęta
+ryba;fish;1;4. Zwierzęta
+ptak;bird;1;4. Zwierzęta
+krowa;cow;1;4. Zwierzęta
+świnia;pig;1;4. Zwierzęta
+koń;horse;1;4. Zwierzęta
+owca;sheep;1;4. Zwierzęta
+mysz;mouse;1;4. Zwierzęta
+żaba;frog;1;4. Zwierzęta
 
-# Klasa 4 / 5. Jedzenie
-jabłko;apple;4;5. Jedzenie
-banan;banana;4;5. Jedzenie
-chleb;bread;4;5. Jedzenie
-masło;butter;4;5. Jedzenie
-ser;cheese;4;5. Jedzenie
-jajko;egg;4;5. Jedzenie
-mleko;milk;4;5. Jedzenie
-woda;water;4;5. Jedzenie
-sok;juice;4;5. Jedzenie
-kanapka;sandwich;4;5. Jedzenie
+# Klasa 1 / 5. Szkoła i zabawki
+książka;book;1;5. Szkoła i zabawki
+długopis;pen;1;5. Szkoła i zabawki
+ołówek;pencil;1;5. Szkoła i zabawki
+gumka;rubber | eraser;1;5. Szkoła i zabawki
+linijka;ruler;1;5. Szkoła i zabawki
+plecak;schoolbag | backpack;1;5. Szkoła i zabawki
+krzesło;chair;1;5. Szkoła i zabawki
+stół;table;1;5. Szkoła i zabawki
+piłka;ball;1;5. Szkoła i zabawki
+lalka;doll;1;5. Szkoła i zabawki
 
-# Klasa 5 / 1. Mój dzień
+# Klasa 2 / 1. W klasie
+nauczyciel;teacher;2;1. W klasie
+uczeń;pupil | student;2;1. W klasie
+zeszyt;notebook | exercise book;2;1. W klasie
+tablica;board;2;1. W klasie
+nożyczki;scissors;2;1. W klasie
+klej;glue;2;1. W klasie
+piórnik;pencil case;2;1. W klasie
+ławka szkolna;desk;2;1. W klasie
+komputer;computer;2;1. W klasie
+lekcja;lesson;2;1. W klasie
+
+# Klasa 2 / 2. Jedzenie
+jabłko;apple;2;2. Jedzenie
+banan;banana;2;2. Jedzenie
+gruszka;pear;2;2. Jedzenie
+kanapka;sandwich;2;2. Jedzenie
+chleb;bread;2;2. Jedzenie
+mleko;milk;2;2. Jedzenie
+woda;water;2;2. Jedzenie
+sok;juice;2;2. Jedzenie
+ser;cheese;2;2. Jedzenie
+lody;ice cream;2;2. Jedzenie
+
+# Klasa 2 / 3. Ciało i zdrowie
+głowa;head;2;3. Ciało i zdrowie
+ręka;hand | arm;2;3. Ciało i zdrowie
+noga;leg;2;3. Ciało i zdrowie
+oko;eye;2;3. Ciało i zdrowie
+nos;nose;2;3. Ciało i zdrowie
+ucho;ear;2;3. Ciało i zdrowie
+usta;mouth;2;3. Ciało i zdrowie
+ząb;tooth;2;3. Ciało i zdrowie
+włosy;hair;2;3. Ciało i zdrowie
+brzuch;tummy | stomach;2;3. Ciało i zdrowie
+
+# Klasa 2 / 4. Ubrania
+koszulka;T-shirt | tee shirt;2;4. Ubrania
+spodnie;trousers | pants;2;4. Ubrania
+sukienka;dress;2;4. Ubrania
+spódnica;skirt;2;4. Ubrania
+buty;shoes;2;4. Ubrania
+skarpetki;socks;2;4. Ubrania
+kurtka;jacket;2;4. Ubrania
+czapka;hat | cap;2;4. Ubrania
+sweter;jumper | sweater;2;4. Ubrania
+szalik;scarf;2;4. Ubrania
+
+# Klasa 2 / 5. Dom
+dom;house;2;5. Dom
+pokój;room;2;5. Dom
+kuchnia;kitchen;2;5. Dom
+łazienka;bathroom;2;5. Dom
+sypialnia;bedroom;2;5. Dom
+ogród;garden;2;5. Dom
+drzwi;door;2;5. Dom
+okno;window;2;5. Dom
+łóżko;bed;2;5. Dom
+sofa;sofa | couch;2;5. Dom
+
+# Klasa 3 / 1. Mój dzień
+budzić się;wake up;3;1. Mój dzień
+wstawać;get up;3;1. Mój dzień
+jeść śniadanie;have breakfast | eat breakfast;3;1. Mój dzień
+iść do szkoły;go to school;3;1. Mój dzień
+odrabiać lekcje;do homework;3;1. Mój dzień
+jeść obiad;have lunch | eat lunch;3;1. Mój dzień
+bawić się;play;3;1. Mój dzień
+czytać;read;3;1. Mój dzień
+oglądać telewizję;watch TV | watch television;3;1. Mój dzień
+iść spać;go to bed;3;1. Mój dzień
+
+# Klasa 3 / 2. Pogoda i pory roku
+słońce;sun;3;2. Pogoda i pory roku
+deszcz;rain;3;2. Pogoda i pory roku
+śnieg;snow;3;2. Pogoda i pory roku
+wiatr;wind;3;2. Pogoda i pory roku
+chmura;cloud;3;2. Pogoda i pory roku
+burza;storm;3;2. Pogoda i pory roku
+wiosna;spring;3;2. Pogoda i pory roku
+lato;summer;3;2. Pogoda i pory roku
+jesień;autumn | fall;3;2. Pogoda i pory roku
+zima;winter;3;2. Pogoda i pory roku
+
+# Klasa 3 / 3. Miasto i transport
+ulica;street;3;3. Miasto i transport
+sklep;shop | store;3;3. Miasto i transport
+park;park;3;3. Miasto i transport
+biblioteka;library;3;3. Miasto i transport
+szkoła;school;3;3. Miasto i transport
+autobus;bus;3;3. Miasto i transport
+samochód;car;3;3. Miasto i transport
+rower;bike | bicycle;3;3. Miasto i transport
+pociąg;train;3;3. Miasto i transport
+przystanek autobusowy;bus stop;3;3. Miasto i transport
+
+# Klasa 3 / 4. Przyroda
+drzewo;tree;3;4. Przyroda
+kwiat;flower;3;4. Przyroda
+las;forest;3;4. Przyroda
+rzeka;river;3;4. Przyroda
+jezioro;lake;3;4. Przyroda
+góra;mountain;3;4. Przyroda
+morze;sea;3;4. Przyroda
+łąka;meadow;3;4. Przyroda
+motyl;butterfly;3;4. Przyroda
+pszczoła;bee;3;4. Przyroda
+
+# Klasa 3 / 5. Hobby i uczucia
+rysować;draw;3;5. Hobby i uczucia
+śpiewać;sing;3;5. Hobby i uczucia
+tańczyć;dance;3;5. Hobby i uczucia
+pływać;swim;3;5. Hobby i uczucia
+jeździć na rowerze;ride a bike | cycle;3;5. Hobby i uczucia
+szczęśliwy;happy;3;5. Hobby i uczucia
+smutny;sad;3;5. Hobby i uczucia
+zmęczony;tired;3;5. Hobby i uczucia
+przestraszony;scared | afraid;3;5. Hobby i uczucia
+podekscytowany;excited;3;5. Hobby i uczucia
+
+# Klasa 4 - 488 fiszek / #English 1, AUTORSKIE zestawy tematyczne
+kolor;colour | color;4;00. Starter – Podstawy
+czerwony;red;4;00. Starter – Podstawy
+niebieski;blue;4;00. Starter – Podstawy
+zielony;green;4;00. Starter – Podstawy
+żółty;yellow;4;00. Starter – Podstawy
+czarny;black;4;00. Starter – Podstawy
+biały;white;4;00. Starter – Podstawy
+pomarańczowy;orange;4;00. Starter – Podstawy
+różowy;pink;4;00. Starter – Podstawy
+fioletowy;purple;4;00. Starter – Podstawy
+brązowy;brown;4;00. Starter – Podstawy
+szary;grey | gray;4;00. Starter – Podstawy
+zero;zero;4;00. Starter – Podstawy
+jeden;one;4;00. Starter – Podstawy
+dwa;two;4;00. Starter – Podstawy
+trzy;three;4;00. Starter – Podstawy
+cztery;four;4;00. Starter – Podstawy
+pięć;five;4;00. Starter – Podstawy
+sześć;six;4;00. Starter – Podstawy
+siedem;seven;4;00. Starter – Podstawy
+osiem;eight;4;00. Starter – Podstawy
+dziewięć;nine;4;00. Starter – Podstawy
+dziesięć;ten;4;00. Starter – Podstawy
+jedenaście;eleven;4;00. Starter – Podstawy
+dwanaście;twelve;4;00. Starter – Podstawy
+dwadzieścia;twenty;4;00. Starter – Podstawy
+trzydzieści;thirty;4;00. Starter – Podstawy
+pięćdziesiąt;fifty;4;00. Starter – Podstawy
+sto;one hundred | a hundred;4;00. Starter – Podstawy
+poniedziałek;Monday;4;00. Starter – Podstawy
+wtorek;Tuesday;4;00. Starter – Podstawy
+środa;Wednesday;4;00. Starter – Podstawy
+czwartek;Thursday;4;00. Starter – Podstawy
+piątek;Friday;4;00. Starter – Podstawy
+sobota;Saturday;4;00. Starter – Podstawy
+niedziela;Sunday;4;00. Starter – Podstawy
+styczeń;January;4;00. Starter – Podstawy
+luty;February;4;00. Starter – Podstawy
+marzec;March;4;00. Starter – Podstawy
+kwiecień;April;4;00. Starter – Podstawy
+maj;May;4;00. Starter – Podstawy
+czerwiec;June;4;00. Starter – Podstawy
+lipiec;July;4;00. Starter – Podstawy
+sierpień;August;4;00. Starter – Podstawy
+wrzesień;September;4;00. Starter – Podstawy
+październik;October;4;00. Starter – Podstawy
+listopad;November;4;00. Starter – Podstawy
+grudzień;December;4;00. Starter – Podstawy
+wiosna;spring;4;00. Starter – Podstawy
+lato;summer;4;00. Starter – Podstawy
+jesień;autumn | fall;4;00. Starter – Podstawy
+zima;winter;4;00. Starter – Podstawy
+język angielski;English;4;00. Starter – Podstawy
+matematyka;Maths | Math;4;00. Starter – Podstawy
+muzyka;Music;4;00. Starter – Podstawy
+plastyka;Art;4;00. Starter – Podstawy
+historia;History;4;00. Starter – Podstawy
+geografia;Geography;4;00. Starter – Podstawy
+nauki przyrodnicze;Science;4;00. Starter – Podstawy
+wychowanie fizyczne;PE | Physical Education;4;00. Starter – Podstawy
+książka;book;4;00. Starter – Podstawy
+zeszyt;notebook | exercise book;4;00. Starter – Podstawy
+ołówek;pencil;4;00. Starter – Podstawy
+długopis;pen;4;00. Starter – Podstawy
+piórnik;pencil case;4;00. Starter – Podstawy
+linijka;ruler;4;00. Starter – Podstawy
+plecak;schoolbag | backpack;4;00. Starter – Podstawy
+tablica szkolna;board;4;00. Starter – Podstawy
+otwórz książkę;open your book;4;00. Starter – Podstawy
+zamknij książkę;close your book;4;00. Starter – Podstawy
+posłuchaj;listen;4;00. Starter – Podstawy
+powtórz;repeat;4;00. Starter – Podstawy
+przeczytaj;read;4;00. Starter – Podstawy
+napisz;write;4;00. Starter – Podstawy
+rodzina;family;4;1. Hello! – Rodzina i dom
+matka;mother | mum | mom;4;1. Hello! – Rodzina i dom
+ojciec;father | dad;4;1. Hello! – Rodzina i dom
+brat;brother;4;1. Hello! – Rodzina i dom
+siostra;sister;4;1. Hello! – Rodzina i dom
+babcia;grandmother | grandma;4;1. Hello! – Rodzina i dom
+dziadek;grandfather | grandpa;4;1. Hello! – Rodzina i dom
+ciocia;aunt;4;1. Hello! – Rodzina i dom
+wujek;uncle;4;1. Hello! – Rodzina i dom
+kuzyn lub kuzynka;cousin;4;1. Hello! – Rodzina i dom
+rodzice;parents;4;1. Hello! – Rodzina i dom
+bliźniaki;twins;4;1. Hello! – Rodzina i dom
+córka;daughter;4;1. Hello! – Rodzina i dom
+syn;son;4;1. Hello! – Rodzina i dom
+wysoki;tall;4;1. Hello! – Rodzina i dom
+niski;short;4;1. Hello! – Rodzina i dom
+młody;young;4;1. Hello! – Rodzina i dom
+starszy;old;4;1. Hello! – Rodzina i dom
+szczupły;slim;4;1. Hello! – Rodzina i dom
+długie włosy;long hair;4;1. Hello! – Rodzina i dom
+krótkie włosy;short hair;4;1. Hello! – Rodzina i dom
+kręcone włosy;curly hair;4;1. Hello! – Rodzina i dom
+proste włosy;straight hair;4;1. Hello! – Rodzina i dom
+niebieskie oczy;blue eyes;4;1. Hello! – Rodzina i dom
+miły;kind | nice;4;1. Hello! – Rodzina i dom
+przyjazny;friendly;4;1. Hello! – Rodzina i dom
+nieśmiały;shy;4;1. Hello! – Rodzina i dom
+zabawny;funny;4;1. Hello! – Rodzina i dom
+Polska;Poland;4;1. Hello! – Rodzina i dom
+Wielka Brytania;the UK | the United Kingdom;4;1. Hello! – Rodzina i dom
+Anglia;England;4;1. Hello! – Rodzina i dom
+Stany Zjednoczone;the USA | the United States;4;1. Hello! – Rodzina i dom
+Niemcy;Germany;4;1. Hello! – Rodzina i dom
+Francja;France;4;1. Hello! – Rodzina i dom
+Włochy;Italy;4;1. Hello! – Rodzina i dom
+Hiszpania;Spain;4;1. Hello! – Rodzina i dom
+Grecja;Greece;4;1. Hello! – Rodzina i dom
+polski (narodowość);Polish;4;1. Hello! – Rodzina i dom
+brytyjski;British;4;1. Hello! – Rodzina i dom
+amerykański;American;4;1. Hello! – Rodzina i dom
+narodowość;nationality;4;1. Hello! – Rodzina i dom
+pochodzić z;come from;4;1. Hello! – Rodzina i dom
+dom;house;4;1. Hello! – Rodzina i dom
+mieszkanie;flat | apartment;4;1. Hello! – Rodzina i dom
+pokój;room;4;1. Hello! – Rodzina i dom
+kuchnia;kitchen;4;1. Hello! – Rodzina i dom
+łazienka;bathroom;4;1. Hello! – Rodzina i dom
+salon;living room;4;1. Hello! – Rodzina i dom
+sypialnia;bedroom;4;1. Hello! – Rodzina i dom
+jadalnia;dining room;4;1. Hello! – Rodzina i dom
+przedpokój;hall;4;1. Hello! – Rodzina i dom
+ogród;garden;4;1. Hello! – Rodzina i dom
+garaż;garage;4;1. Hello! – Rodzina i dom
+balkon;balcony;4;1. Hello! – Rodzina i dom
+dach;roof;4;1. Hello! – Rodzina i dom
+schody;stairs;4;1. Hello! – Rodzina i dom
+łóżko;bed;4;1. Hello! – Rodzina i dom
+stół;table;4;1. Hello! – Rodzina i dom
+krzesło;chair;4;1. Hello! – Rodzina i dom
+biurko;desk;4;1. Hello! – Rodzina i dom
+szafa;wardrobe;4;1. Hello! – Rodzina i dom
+kanapa;sofa | couch;4;1. Hello! – Rodzina i dom
+fotel;armchair;4;1. Hello! – Rodzina i dom
+regał na książki;bookcase;4;1. Hello! – Rodzina i dom
+dywan;carpet | rug;4;1. Hello! – Rodzina i dom
+lampa;lamp;4;1. Hello! – Rodzina i dom
+lodówka;fridge | refrigerator;4;1. Hello! – Rodzina i dom
+kuchenka;cooker | stove;4;1. Hello! – Rodzina i dom
+pralka;washing machine;4;1. Hello! – Rodzina i dom
+lustro;mirror;4;1. Hello! – Rodzina i dom
+wstawać;get up;4;2. Round the clock! – Codzienność
+brać prysznic;have a shower | take a shower;4;2. Round the clock! – Codzienność
+myć zęby;brush my teeth;4;2. Round the clock! – Codzienność
+ubierać się;get dressed;4;2. Round the clock! – Codzienność
+jeść śniadanie;have breakfast;4;2. Round the clock! – Codzienność
+chodzić do szkoły;go to school;4;2. Round the clock! – Codzienność
+jeść obiad;have lunch;4;2. Round the clock! – Codzienność
+odrabiać lekcje;do homework;4;2. Round the clock! – Codzienność
+wracać do domu;come home | get home;4;2. Round the clock! – Codzienność
+jeść kolację;have dinner;4;2. Round the clock! – Codzienność
+oglądać telewizję;watch TV;4;2. Round the clock! – Codzienność
+iść spać;go to bed;4;2. Round the clock! – Codzienność
+budzić się;wake up;4;2. Round the clock! – Codzienność
+myć twarz;wash my face;4;2. Round the clock! – Codzienność
+spotykać się z przyjaciółmi;meet friends;4;2. Round the clock! – Codzienność
+słuchać muzyki;listen to music;4;2. Round the clock! – Codzienność
+oglądać filmy;watch films | watch movies;4;2. Round the clock! – Codzienność
+czytać komiksy;read comics;4;2. Round the clock! – Codzienność
+grać w gry komputerowe;play computer games;4;2. Round the clock! – Codzienność
+jeździć na rowerze;ride a bike;4;2. Round the clock! – Codzienność
+spacerować;go for a walk;4;2. Round the clock! – Codzienność
+robić zdjęcia;take photos;4;2. Round the clock! – Codzienność
+rysować;draw;4;2. Round the clock! – Codzienność
+śpiewać;sing;4;2. Round the clock! – Codzienność
+tańczyć;dance;4;2. Round the clock! – Codzienność
+korzystać z internetu;use the internet;4;2. Round the clock! – Codzienność
+godzina;hour;4;2. Round the clock! – Codzienność
+minuta;minute;4;2. Round the clock! – Codzienność
+która godzina?;what time is it?;4;2. Round the clock! – Codzienność
+wpół do ósmej;half past seven;4;2. Round the clock! – Codzienność
+kwadrans po trzeciej;quarter past three;4;2. Round the clock! – Codzienność
+za kwadrans czwarta;quarter to four;4;2. Round the clock! – Codzienność
+rano;in the morning;4;2. Round the clock! – Codzienność
+po południu;in the afternoon;4;2. Round the clock! – Codzienność
+wieczorem;in the evening;4;2. Round the clock! – Codzienność
+w nocy;at night;4;2. Round the clock! – Codzienność
+o ósmej;at eight o'clock;4;2. Round the clock! – Codzienność
+w południe;at noon;4;2. Round the clock! – Codzienność
+wcześnie;early;4;2. Round the clock! – Codzienność
+późno;late;4;2. Round the clock! – Codzienność
+hobby;hobby;4;2. Round the clock! – Codzienność
+kolekcjonować znaczki;collect stamps;4;2. Round the clock! – Codzienność
+robić modele;make models;4;2. Round the clock! – Codzienność
+budować roboty;build robots;4;2. Round the clock! – Codzienność
+fotografia;photography;4;2. Round the clock! – Codzienność
+malowanie;painting;4;2. Round the clock! – Codzienność
+grać na gitarze;play the guitar;4;2. Round the clock! – Codzienność
+grać na pianinie;play the piano;4;2. Round the clock! – Codzienność
+gotować dla przyjemności;cook for fun;4;2. Round the clock! – Codzienność
+łowić ryby;go fishing;4;2. Round the clock! – Codzienność
+uprawiać ogród;do gardening;4;2. Round the clock! – Codzienność
+wykonywać prace ręczne;do crafts;4;2. Round the clock! – Codzienność
+piłka nożna;football | soccer;4;2. Round the clock! – Codzienność
+koszykówka;basketball;4;2. Round the clock! – Codzienność
+siatkówka;volleyball;4;2. Round the clock! – Codzienność
+tenis;tennis;4;2. Round the clock! – Codzienność
+pływanie;swimming;4;2. Round the clock! – Codzienność
+bieganie;running;4;2. Round the clock! – Codzienność
+jazda na nartach;skiing;4;2. Round the clock! – Codzienność
+jazda na łyżwach;ice skating;4;2. Round the clock! – Codzienność
+wspinaczka;climbing;4;2. Round the clock! – Codzienność
+sztuki walki;martial arts;4;2. Round the clock! – Codzienność
+trenować;train;4;2. Round the clock! – Codzienność
+wygrać mecz;win a match;4;2. Round the clock! – Codzienność
+przegrać mecz;lose a match;4;2. Round the clock! – Codzienność
+zawody sportowe;sports competition;4;2. Round the clock! – Codzienność
+miasto;city | town;4;3. All around me! – Świat wokół nas
+ulica;street;4;3. All around me! – Świat wokół nas
+park;park;4;3. All around me! – Świat wokół nas
+biblioteka;library;4;3. All around me! – Świat wokół nas
+szpital;hospital;4;3. All around me! – Świat wokół nas
+poczta;post office;4;3. All around me! – Świat wokół nas
+szkoła;school;4;3. All around me! – Świat wokół nas
+policja;police station;4;3. All around me! – Świat wokół nas
+muzeum;museum;4;3. All around me! – Świat wokół nas
+kino;cinema;4;3. All around me! – Świat wokół nas
+restauracja;restaurant;4;3. All around me! – Świat wokół nas
+plac zabaw;playground;4;3. All around me! – Świat wokół nas
+przystanek autobusowy;bus stop;4;3. All around me! – Świat wokół nas
+centrum miasta;town centre | city centre;4;3. All around me! – Świat wokół nas
+sklep;shop | store;4;3. All around me! – Świat wokół nas
+supermarket;supermarket;4;3. All around me! – Świat wokół nas
+piekarnia;bakery;4;3. All around me! – Świat wokół nas
+księgarnia;bookshop | bookstore;4;3. All around me! – Świat wokół nas
+sklep odzieżowy;clothes shop | clothing store;4;3. All around me! – Świat wokół nas
+sklep obuwniczy;shoe shop;4;3. All around me! – Świat wokół nas
+sklep z zabawkami;toy shop;4;3. All around me! – Świat wokół nas
+apteka;chemist's | pharmacy;4;3. All around me! – Świat wokół nas
+pieniądze;money;4;3. All around me! – Świat wokół nas
+cena;price;4;3. All around me! – Świat wokół nas
+tani;cheap;4;3. All around me! – Świat wokół nas
+drogi (o cenie);expensive;4;3. All around me! – Świat wokół nas
+kupić;buy;4;3. All around me! – Świat wokół nas
+sprzedawać;sell;4;3. All around me! – Świat wokół nas
+samochód;car;4;3. All around me! – Świat wokół nas
+autobus;bus;4;3. All around me! – Świat wokół nas
+pociąg;train;4;3. All around me! – Świat wokół nas
+samolot;plane | aeroplane;4;3. All around me! – Świat wokół nas
+statek;ship;4;3. All around me! – Świat wokół nas
+łódź;boat;4;3. All around me! – Świat wokół nas
+rower;bicycle | bike;4;3. All around me! – Świat wokół nas
+motocykl;motorbike | motorcycle;4;3. All around me! – Świat wokół nas
+taksówka;taxi;4;3. All around me! – Świat wokół nas
+metro;underground | subway;4;3. All around me! – Świat wokół nas
+stacja kolejowa;train station;4;3. All around me! – Świat wokół nas
+lotnisko;airport;4;3. All around me! – Świat wokół nas
+bilet;ticket;4;3. All around me! – Świat wokół nas
+podróżować;travel;4;3. All around me! – Świat wokół nas
+góra;mountain;4;3. All around me! – Świat wokół nas
+rzeka;river;4;3. All around me! – Świat wokół nas
+jezioro;lake;4;3. All around me! – Świat wokół nas
+morze;sea;4;3. All around me! – Świat wokół nas
+ocean;ocean;4;3. All around me! – Świat wokół nas
+wyspa;island;4;3. All around me! – Świat wokół nas
+plaża;beach;4;3. All around me! – Świat wokół nas
+las;forest;4;3. All around me! – Świat wokół nas
+pustynia;desert;4;3. All around me! – Świat wokół nas
+dolina;valley;4;3. All around me! – Świat wokół nas
+wodospad;waterfall;4;3. All around me! – Świat wokół nas
+wzgórze;hill;4;3. All around me! – Świat wokół nas
+skała;rock;4;3. All around me! – Świat wokół nas
+krajobraz;landscape;4;3. All around me! – Świat wokół nas
+basen;swimming pool;4;3. All around me! – Świat wokół nas
+zoo;zoo;4;3. All around me! – Świat wokół nas
+stadion;stadium;4;3. All around me! – Świat wokół nas
+teatr;theatre | theater;4;3. All around me! – Świat wokół nas
+park rozrywki;amusement park;4;3. All around me! – Świat wokół nas
+kręgielnia;bowling alley;4;3. All around me! – Świat wokół nas
+lodowisko;ice rink;4;3. All around me! – Świat wokół nas
+centrum handlowe;shopping centre | shopping mall;4;3. All around me! – Świat wokół nas
+siłownia;gym;4;3. All around me! – Świat wokół nas
+kawiarnia;cafe | café;4;3. All around me! – Świat wokół nas
+boisko;sports field;4;3. All around me! – Świat wokół nas
+park wodny;water park;4;3. All around me! – Świat wokół nas
+wakacje;holidays | vacation;4;4. Rain or shine! – Pogoda i wakacje
+wycieczka;trip;4;4. Rain or shine! – Pogoda i wakacje
+zwiedzać;go sightseeing;4;4. Rain or shine! – Pogoda i wakacje
+odpoczywać;relax;4;4. Rain or shine! – Pogoda i wakacje
+opalać się;sunbathe;4;4. Rain or shine! – Pogoda i wakacje
+pływać w morzu;swim in the sea;4;4. Rain or shine! – Pogoda i wakacje
+nocować w namiocie;camp;4;4. Rain or shine! – Pogoda i wakacje
+robić piknik;have a picnic;4;4. Rain or shine! – Pogoda i wakacje
+spakować walizkę;pack a suitcase;4;4. Rain or shine! – Pogoda i wakacje
+zatrzymać się w hotelu;stay at a hotel;4;4. Rain or shine! – Pogoda i wakacje
+namiot;tent;4;4. Rain or shine! – Pogoda i wakacje
+walizka;suitcase;4;4. Rain or shine! – Pogoda i wakacje
+pamiątka;souvenir;4;4. Rain or shine! – Pogoda i wakacje
+podróż;journey;4;4. Rain or shine! – Pogoda i wakacje
+koszulka;T-shirt;4;4. Rain or shine! – Pogoda i wakacje
+koszula;shirt;4;4. Rain or shine! – Pogoda i wakacje
+sweter;jumper | sweater;4;4. Rain or shine! – Pogoda i wakacje
+bluza z kapturem;hoodie;4;4. Rain or shine! – Pogoda i wakacje
+spodnie;trousers | pants;4;4. Rain or shine! – Pogoda i wakacje
+krótkie spodenki;shorts;4;4. Rain or shine! – Pogoda i wakacje
+spódnica;skirt;4;4. Rain or shine! – Pogoda i wakacje
+sukienka;dress;4;4. Rain or shine! – Pogoda i wakacje
+kurtka;jacket;4;4. Rain or shine! – Pogoda i wakacje
+płaszcz;coat;4;4. Rain or shine! – Pogoda i wakacje
+buty;shoes;4;4. Rain or shine! – Pogoda i wakacje
+czapka;cap;4;4. Rain or shine! – Pogoda i wakacje
+rękawiczki;gloves;4;4. Rain or shine! – Pogoda i wakacje
+szalik;scarf;4;4. Rain or shine! – Pogoda i wakacje
+pogoda;weather;4;4. Rain or shine! – Pogoda i wakacje
+słonecznie;sunny;4;4. Rain or shine! – Pogoda i wakacje
+pochmurno;cloudy;4;4. Rain or shine! – Pogoda i wakacje
+deszczowo;rainy;4;4. Rain or shine! – Pogoda i wakacje
+śnieżnie;snowy;4;4. Rain or shine! – Pogoda i wakacje
+wietrznie;windy;4;4. Rain or shine! – Pogoda i wakacje
+mgliście;foggy;4;4. Rain or shine! – Pogoda i wakacje
+gorąco;hot;4;4. Rain or shine! – Pogoda i wakacje
+zimno;cold;4;4. Rain or shine! – Pogoda i wakacje
+ciepło;warm;4;4. Rain or shine! – Pogoda i wakacje
+burza;storm;4;4. Rain or shine! – Pogoda i wakacje
+padać (o deszczu);rain;4;4. Rain or shine! – Pogoda i wakacje
+padać (o śniegu);snow;4;4. Rain or shine! – Pogoda i wakacje
+prognoza pogody;weather forecast;4;4. Rain or shine! – Pogoda i wakacje
+karuzela;merry-go-round | carousel;4;4. Rain or shine! – Pogoda i wakacje
+kolejka górska;roller coaster;4;4. Rain or shine! – Pogoda i wakacje
+zjeżdżalnia;slide;4;4. Rain or shine! – Pogoda i wakacje
+huśtawka;swing;4;4. Rain or shine! – Pogoda i wakacje
+bilet wstępu;entrance ticket;4;4. Rain or shine! – Pogoda i wakacje
+kolejka ludzi;queue | line;4;4. Rain or shine! – Pogoda i wakacje
+atrakcja;attraction;4;4. Rain or shine! – Pogoda i wakacje
+zabawa;fun;4;4. Rain or shine! – Pogoda i wakacje
+krzyczeć;scream;4;4. Rain or shine! – Pogoda i wakacje
+śmiać się;laugh;4;4. Rain or shine! – Pogoda i wakacje
+być podekscytowanym;be excited;4;4. Rain or shine! – Pogoda i wakacje
+bezpieczny;safe;4;4. Rain or shine! – Pogoda i wakacje
+straszny;scary;4;4. Rain or shine! – Pogoda i wakacje
+bawić się dobrze;have fun;4;4. Rain or shine! – Pogoda i wakacje
+pies;dog;4;4. Rain or shine! – Pogoda i wakacje
+kot;cat;4;4. Rain or shine! – Pogoda i wakacje
+koń;horse;4;4. Rain or shine! – Pogoda i wakacje
+krowa;cow;4;4. Rain or shine! – Pogoda i wakacje
+owca;sheep;4;4. Rain or shine! – Pogoda i wakacje
+świnia;pig;4;4. Rain or shine! – Pogoda i wakacje
+królik;rabbit;4;4. Rain or shine! – Pogoda i wakacje
+lew;lion;4;4. Rain or shine! – Pogoda i wakacje
+tygrys;tiger;4;4. Rain or shine! – Pogoda i wakacje
+słoń;elephant;4;4. Rain or shine! – Pogoda i wakacje
+żyrafa;giraffe;4;4. Rain or shine! – Pogoda i wakacje
+małpa;monkey;4;4. Rain or shine! – Pogoda i wakacje
+delfin;dolphin;4;4. Rain or shine! – Pogoda i wakacje
+niedźwiedź;bear;4;4. Rain or shine! – Pogoda i wakacje
+szczęśliwy;happy;4;5. Special times! – Uczucia i opowieści
+smutny;sad;4;5. Special times! – Uczucia i opowieści
+zły (rozzłoszczony);angry;4;5. Special times! – Uczucia i opowieści
+przestraszony;scared | frightened;4;5. Special times! – Uczucia i opowieści
+zmartwiony;worried;4;5. Special times! – Uczucia i opowieści
+znudzony;bored;4;5. Special times! – Uczucia i opowieści
+zmęczony;tired;4;5. Special times! – Uczucia i opowieści
+zaskoczony;surprised;4;5. Special times! – Uczucia i opowieści
+dumny;proud;4;5. Special times! – Uczucia i opowieści
+spokojny;calm;4;5. Special times! – Uczucia i opowieści
+samotny;lonely;4;5. Special times! – Uczucia i opowieści
+zazdrosny;jealous;4;5. Special times! – Uczucia i opowieści
+wdzięczny;grateful;4;5. Special times! – Uczucia i opowieści
+zdenerwowany;nervous;4;5. Special times! – Uczucia i opowieści
+wczoraj;yesterday;4;5. Special times! – Uczucia i opowieści
+przedwczoraj;the day before yesterday;4;5. Special times! – Uczucia i opowieści
+w zeszłym tygodniu;last week;4;5. Special times! – Uczucia i opowieści
+w zeszłym miesiącu;last month;4;5. Special times! – Uczucia i opowieści
+w zeszłym roku;last year;4;5. Special times! – Uczucia i opowieści
+dawno temu;long ago;4;5. Special times! – Uczucia i opowieści
+kiedyś;in the past;4;5. Special times! – Uczucia i opowieści
+być (czas przeszły);was | were;4;5. Special times! – Uczucia i opowieści
+byłem w domu;I was at home;4;5. Special times! – Uczucia i opowieści
+mieliśmy wolne;we had a day off;4;5. Special times! – Uczucia i opowieści
+widziałem film;I saw a film;4;5. Special times! – Uczucia i opowieści
+pojechałem do miasta;I went to town;4;5. Special times! – Uczucia i opowieści
+odwiedziłem babcię;I visited my grandma;4;5. Special times! – Uczucia i opowieści
+pamiętać;remember;4;5. Special times! – Uczucia i opowieści
+lekarz;doctor;4;5. Special times! – Uczucia i opowieści
+pielęgniarka;nurse;4;5. Special times! – Uczucia i opowieści
+strażak;firefighter;4;5. Special times! – Uczucia i opowieści
+policjant;police officer;4;5. Special times! – Uczucia i opowieści
+kucharz;chef;4;5. Special times! – Uczucia i opowieści
+pilot;pilot;4;5. Special times! – Uczucia i opowieści
+kierowca;driver;4;5. Special times! – Uczucia i opowieści
+sprzedawca;shop assistant;4;5. Special times! – Uczucia i opowieści
+nauczyciel;teacher;4;5. Special times! – Uczucia i opowieści
+weterynarz;vet | veterinarian;4;5. Special times! – Uczucia i opowieści
+mechanik;mechanic;4;5. Special times! – Uczucia i opowieści
+rolnik;farmer;4;5. Special times! – Uczucia i opowieści
+aktor;actor;4;5. Special times! – Uczucia i opowieści
+muzyk;musician;4;5. Special times! – Uczucia i opowieści
+głowa;head;4;5. Special times! – Uczucia i opowieści
+włosy;hair;4;5. Special times! – Uczucia i opowieści
+oko;eye;4;5. Special times! – Uczucia i opowieści
+ucho;ear;4;5. Special times! – Uczucia i opowieści
+nos;nose;4;5. Special times! – Uczucia i opowieści
+usta;mouth;4;5. Special times! – Uczucia i opowieści
+ząb;tooth;4;5. Special times! – Uczucia i opowieści
+szyja;neck;4;5. Special times! – Uczucia i opowieści
+ramię;arm;4;5. Special times! – Uczucia i opowieści
+dłoń;hand;4;5. Special times! – Uczucia i opowieści
+palec u ręki;finger;4;5. Special times! – Uczucia i opowieści
+noga;leg;4;5. Special times! – Uczucia i opowieści
+stopa;foot;4;5. Special times! – Uczucia i opowieści
+kolano;knee;4;5. Special times! – Uczucia i opowieści
+opowieść;story;4;5. Special times! – Uczucia i opowieści
+bajka;fairy tale;4;5. Special times! – Uczucia i opowieści
+bohater;hero;4;5. Special times! – Uczucia i opowieści
+księżniczka;princess;4;5. Special times! – Uczucia i opowieści
+król;king;4;5. Special times! – Uczucia i opowieści
+królowa;queen;4;5. Special times! – Uczucia i opowieści
+zamek;castle;4;5. Special times! – Uczucia i opowieści
+smok;dragon;4;5. Special times! – Uczucia i opowieści
+czarownica;witch;4;5. Special times! – Uczucia i opowieści
+magia;magic;4;5. Special times! – Uczucia i opowieści
+przygoda;adventure;4;5. Special times! – Uczucia i opowieści
+na początku;at the beginning;4;5. Special times! – Uczucia i opowieści
+nagle;suddenly;4;5. Special times! – Uczucia i opowieści
+na końcu;in the end;4;5. Special times! – Uczucia i opowieści
+jedzenie;food;4;6. Food! – Jedzenie
+napój;drink;4;6. Food! – Jedzenie
+chleb;bread;4;6. Food! – Jedzenie
+mleko;milk;4;6. Food! – Jedzenie
+woda;water;4;6. Food! – Jedzenie
+sok;juice;4;6. Food! – Jedzenie
+ser;cheese;4;6. Food! – Jedzenie
+jajko;egg;4;6. Food! – Jedzenie
+ryż;rice;4;6. Food! – Jedzenie
+makaron;pasta;4;6. Food! – Jedzenie
+mięso;meat;4;6. Food! – Jedzenie
+ryba;fish;4;6. Food! – Jedzenie
+zupa;soup;4;6. Food! – Jedzenie
+kanapka;sandwich;4;6. Food! – Jedzenie
+zdrowy;healthy;4;6. Food! – Jedzenie
+niezdrowy;unhealthy;4;6. Food! – Jedzenie
+owoce;fruit;4;6. Food! – Jedzenie
+warzywa;vegetables;4;6. Food! – Jedzenie
+jabłko;apple;4;6. Food! – Jedzenie
+banan;banana;4;6. Food! – Jedzenie
+pomarańcza;orange;4;6. Food! – Jedzenie
+marchewka;carrot;4;6. Food! – Jedzenie
+pomidor;tomato;4;6. Food! – Jedzenie
+ogórek;cucumber;4;6. Food! – Jedzenie
+sałata;lettuce;4;6. Food! – Jedzenie
+cukier;sugar;4;6. Food! – Jedzenie
+słodycze;sweets | candy;4;6. Food! – Jedzenie
+świeży;fresh;4;6. Food! – Jedzenie
+tort urodzinowy;birthday cake;4;6. Food! – Jedzenie
+świeczki urodzinowe;birthday candles;4;6. Food! – Jedzenie
+czekolada;chocolate;4;6. Food! – Jedzenie
+ciastko;biscuit | cookie;4;6. Food! – Jedzenie
+lody;ice cream;4;6. Food! – Jedzenie
+ciasto;cake;4;6. Food! – Jedzenie
+kolacja świąteczna;festive dinner;4;6. Food! – Jedzenie
+świąteczny posiłek;holiday meal;4;6. Food! – Jedzenie
+pyszny;delicious;4;6. Food! – Jedzenie
+smaczny;tasty;4;6. Food! – Jedzenie
+zaproszenie;invitation;4;6. Food! – Jedzenie
+świętować;celebrate;4;6. Food! – Jedzenie
+przyjęcie;party;4;6. Food! – Jedzenie
+dekoracja;decoration;4;6. Food! – Jedzenie
+gotować;cook;4;6. Food! – Jedzenie
+gotować w wodzie;boil;4;6. Food! – Jedzenie
+piec;bake;4;6. Food! – Jedzenie
+smażyć;fry;4;6. Food! – Jedzenie
+kroić;cut | chop;4;6. Food! – Jedzenie
+mieszać;mix | stir;4;6. Food! – Jedzenie
+obierać;peel;4;6. Food! – Jedzenie
+dodawać;add;4;6. Food! – Jedzenie
+myć warzywa;wash vegetables;4;6. Food! – Jedzenie
+przepis kulinarny;recipe;4;6. Food! – Jedzenie
+składnik;ingredient;4;6. Food! – Jedzenie
+patelnia;frying pan;4;6. Food! – Jedzenie
+garnek;pot;4;6. Food! – Jedzenie
+piekarnik;oven;4;6. Food! – Jedzenie
+posiłek;meal;4;6. Food! – Jedzenie
+śniadanie;breakfast;4;6. Food! – Jedzenie
+obiad;lunch;4;6. Food! – Jedzenie
+kolacja;dinner;4;6. Food! – Jedzenie
+talerz;plate;4;6. Food! – Jedzenie
+miska;bowl;4;6. Food! – Jedzenie
+szklanka;glass;4;6. Food! – Jedzenie
+filiżanka;cup;4;6. Food! – Jedzenie
+widelec;fork;4;6. Food! – Jedzenie
+nóż;knife;4;6. Food! – Jedzenie
+łyżka;spoon;4;6. Food! – Jedzenie
+serwetka;napkin;4;6. Food! – Jedzenie
+menu;menu;4;6. Food! – Jedzenie
+zamówić jedzenie;order food;4;6. Food! – Jedzenie
+
+# Klasy 5-8 - oryginalny zestaw demonstracyjny FiMova
 budzić się;wake up;5;1. Mój dzień
 wstawać z łóżka;get up;5;1. Mój dzień
 myć zęby;brush your teeth | brush my teeth | brush teeth;5;1. Mój dzień
@@ -76,8 +688,6 @@ wracać do domu;come home | go home | get home;5;1. Mój dzień
 jeść kolację;have dinner | eat dinner | have supper | eat supper;5;1. Mój dzień
 brać prysznic;have a shower | take a shower;5;1. Mój dzień
 iść spać;go to bed;5;1. Mój dzień
-
-# Klasa 5 / 2. Dom i pokoje
 kuchnia;kitchen;5;2. Dom i pokoje
 sypialnia;bedroom;5;2. Dom i pokoje
 łazienka;bathroom;5;2. Dom i pokoje
@@ -88,8 +698,6 @@ okno;window;5;2. Dom i pokoje
 drzwi;door;5;2. Dom i pokoje
 szafa na ubrania;wardrobe | closet;5;2. Dom i pokoje
 lodówka;fridge | refrigerator;5;2. Dom i pokoje
-
-# Klasa 5 / 3. Sport i hobby
 grać w piłkę nożną;play football | play soccer;5;3. Sport i hobby
 grać w koszykówkę;play basketball;5;3. Sport i hobby
 jeździć na rowerze;ride a bike | ride a bicycle | cycle;5;3. Sport i hobby
@@ -100,8 +708,6 @@ czytać książki;read books;5;3. Sport i hobby
 słuchać muzyki;listen to music;5;3. Sport i hobby
 robić zdjęcia;take photos | take photographs | take pictures;5;3. Sport i hobby
 grać w szachy;play chess;5;3. Sport i hobby
-
-# Klasa 5 / 4. W mieście
 biblioteka;library;5;4. W mieście
 kino;cinema | movie theater | movie theatre;5;4. W mieście
 szpital;hospital;5;4. W mieście
@@ -112,8 +718,6 @@ poczta;post office;5;4. W mieście
 muzeum;museum;5;4. W mieście
 basen;swimming pool;5;4. W mieście
 plac zabaw;playground;5;4. W mieście
-
-# Klasa 5 / 5. Pogoda i pory roku
 słoneczny;sunny;5;5. Pogoda i pory roku
 deszczowy;rainy;5;5. Pogoda i pory roku
 pochmurny;cloudy;5;5. Pogoda i pory roku
@@ -124,8 +728,6 @@ zimny;cold;5;5. Pogoda i pory roku
 wiosna;spring;5;5. Pogoda i pory roku
 lato;summer;5;5. Pogoda i pory roku
 jesień;autumn | fall;5;5. Pogoda i pory roku
-
-# Klasa 6 / 1. Podróże
 lotnisko;airport;6;1. Podróże
 bilet;ticket;6;1. Podróże
 paszport;passport;6;1. Podróże
@@ -136,8 +738,6 @@ mapa;map;6;1. Podróże
 podróż;journey | trip;6;1. Podróże
 zwiedzać;go sightseeing | sightsee;6;1. Podróże
 rezerwować pokój;book a room | reserve a room;6;1. Podróże
-
-# Klasa 6 / 2. Zakupy
 cena;price;6;2. Zakupy
 tani;cheap | inexpensive;6;2. Zakupy
 drogi;expensive;6;2. Zakupy
@@ -148,8 +748,6 @@ płacić kartą;pay by card | pay with a card;6;2. Zakupy
 paragon;receipt;6;2. Zakupy
 klient;customer;6;2. Zakupy
 sprzedawca;shop assistant | sales assistant | salesperson;6;2. Zakupy
-
-# Klasa 6 / 3. Zdrowie
 ból głowy;headache | a headache;6;3. Zdrowie
 ból zęba;toothache | a toothache;6;3. Zdrowie
 ból brzucha;stomach ache | stomachache | a stomach ache;6;3. Zdrowie
@@ -160,8 +758,6 @@ przeziębienie;cold | a cold;6;3. Zdrowie
 lekarz;doctor;6;3. Zdrowie
 dentysta;dentist;6;3. Zdrowie
 odpoczywać;rest | have a rest | take a rest;6;3. Zdrowie
-
-# Klasa 6 / 4. Przyroda
 las;forest | woods;6;4. Przyroda
 rzeka;river;6;4. Przyroda
 jezioro;lake;6;4. Przyroda
@@ -172,8 +768,6 @@ morze;sea;6;4. Przyroda
 wodospad;waterfall;6;4. Przyroda
 pustynia;desert;6;4. Przyroda
 dolina;valley;6;4. Przyroda
-
-# Klasa 6 / 5. Technologia
 ekran;screen;6;5. Technologia
 klawiatura;keyboard;6;5. Technologia
 mysz komputerowa;mouse | computer mouse;6;5. Technologia
@@ -184,8 +778,6 @@ strona internetowa;website | web page | webpage;6;5. Technologia
 wiadomość;message;6;5. Technologia
 pobierać plik;download a file | download;6;5. Technologia
 wyszukiwać w internecie;search online | search the internet | search the web;6;5. Technologia
-
-# Klasa 7 / 1. Charakter i emocje
 uczciwy;honest;7;1. Charakter i emocje
 cierpliwy;patient;7;1. Charakter i emocje
 odpowiedzialny;responsible;7;1. Charakter i emocje
@@ -196,8 +788,6 @@ zazdrosny;jealous;7;1. Charakter i emocje
 dumny;proud;7;1. Charakter i emocje
 zmartwiony;worried;7;1. Charakter i emocje
 rozczarowany;disappointed;7;1. Charakter i emocje
-
-# Klasa 7 / 2. Nauka i plany
 zdać egzamin;pass an exam | pass the exam;7;2. Nauka i plany
 nie zdać egzaminu;fail an exam | fail the exam;7;2. Nauka i plany
 powtarzać materiał do egzaminu;revise for an exam | study for an exam;7;2. Nauka i plany
@@ -208,8 +798,6 @@ podjąć decyzję;make a decision;7;2. Nauka i plany
 poprawić się;improve;7;2. Nauka i plany
 starać się ze wszystkich sił;do your best | do my best;7;2. Nauka i plany
 wybrać;choose;7;2. Nauka i plany
-
-# Klasa 7 / 3. Kultura i media
 powieść;novel;7;3. Kultura i media
 autor;author | writer;7;3. Kultura i media
 bohater opowieści;character;7;3. Kultura i media
@@ -220,8 +808,6 @@ recenzja;review;7;3. Kultura i media
 nagłówek;headline;7;3. Kultura i media
 reklama;advertisement | advert | ad;7;3. Kultura i media
 wiarygodny;reliable | trustworthy;7;3. Kultura i media
-
-# Klasa 7 / 4. Środowisko
 zanieczyszczenie;pollution;7;4. Środowisko
 chronić środowisko;protect the environment;7;4. Środowisko
 oszczędzać wodę;save water;7;4. Środowisko
@@ -232,8 +818,6 @@ zmiana klimatu;climate change;7;4. Środowisko
 energia odnawialna;renewable energy;7;4. Środowisko
 plastikowa torba;plastic bag | a plastic bag;7;4. Środowisko
 sadzić drzewa;plant trees;7;4. Środowisko
-
-# Klasa 7 / 5. Relacje
 dogadywać się z;get on with | get along with;7;5. Relacje
 kłócić się z;argue with;7;5. Relacje
 przepraszać;apologise | apologize | say sorry;7;5. Relacje
@@ -244,8 +828,6 @@ dzielić się;share;7;5. Relacje
 dotrzymać obietnicy;keep a promise | keep your promise;7;5. Relacje
 zapraszać;invite;7;5. Relacje
 czuć się samotnie;feel lonely;7;5. Relacje
-
-# Klasa 8 / 1. Nauka i praca
 ubiegać się o pracę;apply for a job;8;1. Nauka i praca
 rozmowa kwalifikacyjna;job interview | a job interview;8;1. Nauka i praca
 doświadczenie zawodowe;work experience;8;1. Nauka i praca
@@ -256,8 +838,6 @@ praca na część etatu;part-time job | a part-time job;8;1. Nauka i praca
 wolontariusz;volunteer;8;1. Nauka i praca
 pracodawca;employer;8;1. Nauka i praca
 pracownik;employee;8;1. Nauka i praca
-
-# Klasa 8 / 2. Podróże i usługi
 zarezerwować lot;book a flight;8;2. Podróże i usługi
 odwołany lot;cancelled flight | canceled flight | a cancelled flight | a canceled flight;8;2. Podróże i usługi
 opóźnienie;delay;8;2. Podróże i usługi
@@ -268,8 +848,6 @@ złożyć skargę;make a complaint | complain;8;2. Podróże i usługi
 zgubić drogę;get lost | lose your way;8;2. Podróże i usługi
 poprosić o wskazanie drogi;ask for directions;8;2. Podróże i usługi
 ubezpieczenie podróżne;travel insurance;8;2. Podróże i usługi
-
-# Klasa 8 / 3. Świat i społeczeństwo
 prawa człowieka;human rights;8;3. Świat i społeczeństwo
 równość;equality;8;3. Świat i społeczeństwo
 niepodległość;independence;8;3. Świat i społeczeństwo
@@ -280,8 +858,6 @@ bezdomny;homeless;8;3. Świat i społeczeństwo
 społeczność;community;8;3. Świat i społeczeństwo
 szanować;respect;8;3. Świat i społeczeństwo
 brać udział w;take part in | participate in;8;3. Świat i społeczeństwo
-
-# Klasa 8 / 4. Opinie i argumenty
 moim zdaniem;in my opinion;8;4. Opinie i argumenty
 zgadzam się z tobą;I agree with you;8;4. Opinie i argumenty
 nie zgadzam się;I disagree;8;4. Opinie i argumenty
@@ -292,8 +868,6 @@ w rezultacie;as a result;8;4. Opinie i argumenty
 chociaż;although | though | even though;8;4. Opinie i argumenty
 jednak;however;8;4. Opinie i argumenty
 zamiast;instead of;8;4. Opinie i argumenty
-
-# Klasa 8 / 5. Przydatne zwroty
 nie poddawać się;not give up | never give up | keep trying;8;5. Przydatne zwroty
 czekać z niecierpliwością na;look forward to;8;5. Przydatne zwroty
 opiekować się;look after | take care of;8;5. Przydatne zwroty

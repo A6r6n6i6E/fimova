@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f3f7fb">
-  <meta name="description" content="FiMova — prosta nauka angielskich słówek dla klas 4–8. Wybierz klasę i rozdział, a potem ćwicz pisownię.">
+  <meta name="description" content="FiMova — prosta nauka angielskich słówek dla klas 1–8. Wybierz klasę i rozdział, a potem ćwicz pisownię.">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="FiMova">
   <title>FiMova · Angielski w Twoim tempie</title>
@@ -94,7 +94,8 @@
         <label class="select-field grade-field" for="grade">
           <span>Klasa</span>
           <select id="grade" aria-label="Klasa">
-            <option value="4">Klasa 4</option><option value="5">Klasa 5</option>
+            <option value="1">Klasa 1</option><option value="2">Klasa 2</option>
+            <option value="3">Klasa 3</option><option value="4">Klasa 4</option><option value="5">Klasa 5</option>
             <option value="6">Klasa 6</option><option value="7">Klasa 7</option>
             <option value="8">Klasa 8</option>
           </select>
@@ -141,7 +142,7 @@
 
       <div class="school-about">
         <img src="./assets/finova-school.png" width="2048" height="396" alt="FiNova — logo szkoły">
-        <p>FiMova <strong>1.2.1</strong> · <span id="dataset-count">250</span> słówek<br><span id="build-label"></span></p>
+        <p>FiMova <strong>1.3</strong> · <span id="dataset-count">838</span> słówek<br><span id="build-label"></span></p>
       </div>
       <p id="connection-status" class="small muted"></p>
       <button id="check-update" class="text-button" type="button">Sprawdź aktualizację</button>
@@ -172,7 +173,7 @@
       <p>Wybierz plik lub wklej listę. Jeden wiersz to jedno słówko:</p>
       <pre>polski;angielski;klasa;rozdział
 jabłko;apple;4;1. Jedzenie</pre>
-      <p class="small muted">Klasy: 4–8. Warianty odpowiedzi oddzielaj znakiem <code>|</code>. Plik zapisz jako UTF-8. Zmiany dotyczą tylko tego urządzenia.</p>
+      <p class="small muted">Klasy: 1–8. Warianty odpowiedzi oddzielaj znakiem <code>|</code>. Plik zapisz jako UTF-8. Zmiany dotyczą tylko tego urządzenia.</p>
       <label for="txt-file" class="button button-soft file-label">Wybierz plik .txt</label>
       <input id="txt-file" type="file" accept=".txt,text/plain" class="file-input">
       <label for="txt-content" class="field-label">Lista słówek</label>

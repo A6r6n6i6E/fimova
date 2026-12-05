@@ -6,7 +6,7 @@
   else scope.FiMova = api;
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   "use strict";
-  const GRADES = [4, 5, 6, 7, 8];
+  const GRADES = [1, 2, 3, 4, 5, 6, 7, 8];
   const APP = "fimova";
   const MAX_WORDS = 5000;
   const BADGES = Object.freeze([
@@ -57,7 +57,7 @@
       const grade = Number(gradeText.replace(/^klasa\s+/i, ""));
       const answers = [...new Set(en.split("|").map(s => s.trim()).filter(Boolean))];
       if (!GRADES.includes(grade)) {
-        errors.push(`Wiersz ${i + 1}: klasa musi być liczbą od 4 do 8.`); continue;
+        errors.push(`Wiersz ${i + 1}: klasa musi być liczbą od 1 do 8.`); continue;
       }
       if (!pl || !chapter || !answers.length || en.split("|").some(s => !s.trim())) {
         errors.push(`Wiersz ${i + 1}: uzupełnij hasło, odpowiedź i rozdział.`); continue;
