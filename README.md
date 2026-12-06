@@ -1,45 +1,111 @@
-# FiMova 1.3 — nauka słówek dla klas 1–8
+# FiMova 1.4 - osobne pliki slownictwa dla klas 1-8
 
-## Co jest w środku?
+## Najważniejsza zmiana
 
-- **838 fiszek** w `data/slowka.txt`, podzielonych na **8 klas i 42 rozdziały**.
-- Klasy **1–3**: po 50 autorskich, **demonstracyjnych** fiszek (5 rozdziałów po 10 słówek).
-- Klasa **4**: **488 autorskich fiszek** w **7 działach** (Starter + 6 modułów) inspirowanych zakresem tematycznym podręcznika *#English 1* Jenny Dooley, Express Publishing. **To nie jest oficjalna lista Word List** ani dosłowna transkrypcja podręcznika.
-- Klasy **5–8**: po 50 dotychczasowych fiszek demonstracyjnych na klasę; ich tekst i przypisania pozostają bez zmian.
-- Wybór klasy **1–8** i rozdziału na dole ekranu, powtórki błędnych odpowiedzi, pasek nagród i mobilna obsługa przycisku „Sprawdź”.
-- Oryginalny wygląd logo FiMova, bez zmian względem wersji 1.2.1.
+**Każda klasa ma własny plik w folderze `data/`:**
 
-## Aktualizacja obecnej FiMova na GitHub + Cloudflare Pages
-
-1. W menu FiMova wybierz **Opcje → Zapisz postępy** i zachowaj kopię JSON.
-2. Rozpakuj projekt i skopiuj jego **zawartość** do katalogu repozytorium wskazanego przez Cloudflare w **Root directory**. Jeśli projekt już działał, nie zmieniaj tego ustawienia.
-3. Upewnij się, że plik `data/slowka.txt` został zastąpiony kompletną nową bazą.
-4. Zapisz commit i wypchnij na gałąź produkcyjną połączoną z Cloudflare (np. `main`).
-5. W ustawieniach Cloudflare Pages pozostaw: `Build command = node tools/build.cjs`, `Build output directory = public`.
-6. Po udanym wdrożeniu sprawdź adres `/wersja.json`: oczekiwane `wersja = 1.3`, `liczbaFiszek = 838`, `liczbaKlas = 8`, `liczbaRozdzialow = 42`.
-7. Otwórz ponownie aplikację. W **Opcjach** powinno być `FiMova 1.3`.
-
-**Uwaga:** Sama podmiana TXT w wersji 1.2.1 nie wystarczy — poprzedni kod akceptuje tylko klasy 4–8. Zaktualizuj projekt albo zastosuj paczkę łatki z `public/core.js` i `tools/index.template.html`.
-
-## Format bazy
-
-Każda fiszka w osobnym wierszu, kodowanie UTF-8:
-
-```
-polskie hasło;angielska odpowiedź | alternatywa;klasa;rozdział
-jabłko;apple;2;2. Jedzenie
-kot;cat;1;4. Zwierzęta
+```text
+data/
+    klasa-1.txt
+    klasa-2.txt
+    klasa-3.txt
+    klasa-4.txt
+    klasa-5.txt
+    klasa-6.txt
+    klasa-7.txt
+    klasa-8.txt
 ```
 
-Wybór klasy domyślnie pozostaje na 4, aby zachować ustawienia dotychczasowych użytkowników. Wyniki klas 5–8 są kompatybilne z poprzednią bazą. Podmiana klas 4 może zmienić identyfikatory części słówek i ich stare postępy, więc kopia JSON jest zalecana.
+Wersja 1.4 NIE potrzebuje już starego `data/slowka.txt`.
+Po zmianie np. `data/klasa-2.txt` i zapisaniu commita Cloudflare uruchamia skrypt
+`node tools/build.cjs`, który wczytuje wszystkie osiem plików i tworzy jeden spójny
+pakiet fiszek do trybu online i offline. W przeglądarce klasa i rozdział
+są wybierane jak dotychczas. Nie trzeba zmieniać kodu przy kolejnych zmianach słówek.
 
-Wbudowane nagrody opierają się na procencie opanowania aktualnie wybranego zakresu (25%, 50%, 75%, 100%). Postępy są przechowywane lokalnie w przeglądarce; nie ma kont użytkowników ani synchronizacji urządzeń.
+## Zawartość przygotowanego wydania
 
-## Testowanie
+| Klasa | Fiszki | Rozdziały | Pochodzenie |
+| --- | ---: | ---: | --- |
+| 1 | 50 | 5 | demonstracyjne |
+| 2 | 466 | 9 | przygotowane na podstawie oficjalnego słowniczka *iWonder 2* przesłanego przez użytkownika; materiał obejmuje również dodatkowe sekcje i pełne zwroty |
+| 3 | 50 | 5 | demonstracyjne |
+| 4 | 488 | 7 | autorskie zestawy tematyczne inspirowane *#English 1*, **nie oficjalny pełny Word List** |
+| 5 | 50 | 5 | demonstracyjne |
+| 6 | 50 | 5 | demonstracyjne |
+| 7 | 50 | 5 | demonstracyjne |
+| 8 | 50 | 5 | demonstracyjne |
+| **Razem** | **1254** | **46** | |
 
-```bash
-node tools/build.cjs
-npm test
+Samo rozbicie plików nie zmieniło ani jednego wpisu, jego przypisania do
+rozdziału ani identyfikatora. Wyniki nauki w tej samej przeglądarce pozostają
+kompatybilne z poprzednimi wersjami FiMova. Ze względów bezpieczeństwa przed
+aktualizacją pobierz kopię JSON przez **Opcje → Zapisz postępy**.
+
+## Jak poprawić materiał jednej klasy
+
+1. Otwórz odpowiedni plik, np. `data/klasa-2.txt`, w repozytorium GitHub.
+2. Dodaj/zmień/usuń wiersze WYŁĄCZNIE dla tej klasy.
+3. Zapisz commit na gałęzi produkcyjnej, np. `main`.
+4. Poczekaj na udaną publikację w Cloudflare Pages.
+5. Odśwież FiMova; kontrolny adres `https://TWOJA-DOMENA/wersja.json`
+   pokaże numer wersji, ilości fiszek i źródłowy plik dla każdej klasy.
+
+Nie podmieniaj `public/vocabulary.js` - to plik automatycznie generowany
+podczas budowania. Stary `data/slowka.txt` po aktualizacji nie jest używany
+i można go usunąć z repozytorium, aby nie wprowadzał w błąd.
+
+## Format pojedynczego wiersza w każdym pliku
+
+```text
+polskie hasło;angielska odpowiedź | inna poprawna odpowiedź;klasa;rozdział
+jabłko;apple;2;4. A Taste of Food
+uczyć się;learn | study;3;2. Szkoła
 ```
 
-Plik `fimova-demo.html` otwiera się lokalnie na komputerze jako samodzielny podgląd.
+- Kodowanie: UTF-8, jeden wpis na wiersz.
+- Angielskie warianty można rozdzielać `|`.
+- Ostatnie dwie kolumny są obowiązkowe. Numer klasy musi odpowiadać nazwie pliku.
+- Linie zaczynające się od `#` to komentarze.
+- Jeśli choć jeden plik zawiera błąd albo wpis z niewłaściwej klasy, budowanie
+  zakończy się komunikatem wskazującym konkretny plik (zamiast publikować
+  niepełną bazę).
+- Powtórzenia tej samej fiszki wewnątrz pliku są scalane przez parser.
+
+## Wgranie projektu na GitHub i Cloudflare
+
+**Wybierz JEDEN z dwóch sposobów:**
+
+- **Aktualizacja istniejącej FiMova:** użyj paczki `FiMova-1.4-aktualizacja-klasy-osobno.zip`.
+  Jej zawartość wgraj do katalogu repozytorium, w którym są foldery `data`,
+  `public` i `tools`. Podmień dostarczone pliki. **Nie usuwaj pozostałych plików.**
+  Stary `data/slowka.txt` można później skasować, lecz skrypt już go ignoruje.
+- **Pełna instalacja:** użyj paczki `FiMova-1.4-pelny-projekt.zip`.
+  Wypakuj i wgraj zawartość do głównego katalogu projektu. W paczce jest komplet
+  plików źródłowych, osiem plików TXT i wygenerowany `public/`.
+
+Ustawienia Cloudflare Pages pozostają bez zmian:
+
+```text
+Build command:           node tools/build.cjs
+Build output directory:  public
+Root directory:          katalog zawierający data/, tools/ i public/
+Production branch:       dotychczasowa, np. main
+```
+
+**Uwaga:** gdy w Cloudflare `Root directory` jest ustawiony na podfolder (np.
+`slowko-start`), wgraj nową zawartość WŁAŚNIE do tego podfolderu.
+Nie musisz tworzyć nowego projektu Cloudflare.
+
+## Inne funkcje bez zmian
+
+- Klasy 1–8, wybór rozdziału, duże litery dla dzieci.
+- Losowe powtórki po błędnej odpowiedzi, zaliczanie po poprawnej.
+- Dotykowe sprawdzanie odpowiedzi jednym kliknięciem.
+- Nagrody na pasku postępu: 25%, 50%, 75%, 100%.
+- Brak żółtej ramki wokół polskiego słówka.
+- Offline, eksport/import postępów JSON, import TXT lokalny dla danego urządzenia.
+- Dotychczasowe logo bez zmian.
+
+**Ważne:** opcja „Dodaj plik TXT” wewnątrz aplikacji nadal importuje fiszki
+lokalnie do pamięci konkretnej przeglądarki. Aby zmienić wspólny materiał
+dla wszystkich uczniów, edytuj odpowiedni plik `data/klasa-N.txt` na GitHubie.

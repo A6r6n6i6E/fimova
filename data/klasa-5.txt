@@ -1,0 +1,55 @@
+# FiMova - KLASA 5 - 50 fiszek, 5 rozdzialow
+# Format: polski;angielski | alternatywa;klasa;rozdzial
+# Material demonstracyjny. Wymaga dostosowania do podrecznika szkoly.
+# UTF-8. Edytuj tylko ten plik, aby zmienic material wybranej klasy.
+
+budzić się;wake up;5;1. Mój dzień
+wstawać z łóżka;get up;5;1. Mój dzień
+myć zęby;brush your teeth | brush my teeth | brush teeth;5;1. Mój dzień
+jeść śniadanie;have breakfast | eat breakfast;5;1. Mój dzień
+iść do szkoły;go to school;5;1. Mój dzień
+odrabiać pracę domową;do homework | do your homework | do my homework;5;1. Mój dzień
+wracać do domu;come home | go home | get home;5;1. Mój dzień
+jeść kolację;have dinner | eat dinner | have supper | eat supper;5;1. Mój dzień
+brać prysznic;have a shower | take a shower;5;1. Mój dzień
+iść spać;go to bed;5;1. Mój dzień
+kuchnia;kitchen;5;2. Dom i pokoje
+sypialnia;bedroom;5;2. Dom i pokoje
+łazienka;bathroom;5;2. Dom i pokoje
+salon;living room | sitting room;5;2. Dom i pokoje
+jadalnia;dining room;5;2. Dom i pokoje
+ogród;garden;5;2. Dom i pokoje
+okno;window;5;2. Dom i pokoje
+drzwi;door;5;2. Dom i pokoje
+szafa na ubrania;wardrobe | closet;5;2. Dom i pokoje
+lodówka;fridge | refrigerator;5;2. Dom i pokoje
+grać w piłkę nożną;play football | play soccer;5;3. Sport i hobby
+grać w koszykówkę;play basketball;5;3. Sport i hobby
+jeździć na rowerze;ride a bike | ride a bicycle | cycle;5;3. Sport i hobby
+pływać;swim;5;3. Sport i hobby
+tańczyć;dance;5;3. Sport i hobby
+rysować;draw;5;3. Sport i hobby
+czytać książki;read books;5;3. Sport i hobby
+słuchać muzyki;listen to music;5;3. Sport i hobby
+robić zdjęcia;take photos | take photographs | take pictures;5;3. Sport i hobby
+grać w szachy;play chess;5;3. Sport i hobby
+biblioteka;library;5;4. W mieście
+kino;cinema | movie theater | movie theatre;5;4. W mieście
+szpital;hospital;5;4. W mieście
+dworzec kolejowy;train station | railway station;5;4. W mieście
+przystanek autobusowy;bus stop;5;4. W mieście
+supermarket;supermarket;5;4. W mieście
+poczta;post office;5;4. W mieście
+muzeum;museum;5;4. W mieście
+basen;swimming pool;5;4. W mieście
+plac zabaw;playground;5;4. W mieście
+słoneczny;sunny;5;5. Pogoda i pory roku
+deszczowy;rainy;5;5. Pogoda i pory roku
+pochmurny;cloudy;5;5. Pogoda i pory roku
+wietrzny;windy;5;5. Pogoda i pory roku
+śnieżny;snowy;5;5. Pogoda i pory roku
+gorący;hot;5;5. Pogoda i pory roku
+zimny;cold;5;5. Pogoda i pory roku
+wiosna;spring;5;5. Pogoda i pory roku
+lato;summer;5;5. Pogoda i pory roku
+jesień;autumn | fall;5;5. Pogoda i pory roku

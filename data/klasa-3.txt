@@ -1,0 +1,55 @@
+# FiMova - KLASA 3 - 50 fiszek, 5 rozdzialow
+# Format: polski;angielski | alternatywa;klasa;rozdzial
+# Material demonstracyjny. Wymaga dostosowania do podrecznika szkoly.
+# UTF-8. Edytuj tylko ten plik, aby zmienic material wybranej klasy.
+
+budzić się;wake up;3;1. Mój dzień
+wstawać;get up;3;1. Mój dzień
+jeść śniadanie;have breakfast | eat breakfast;3;1. Mój dzień
+iść do szkoły;go to school;3;1. Mój dzień
+odrabiać lekcje;do homework;3;1. Mój dzień
+jeść obiad;have lunch | eat lunch;3;1. Mój dzień
+bawić się;play;3;1. Mój dzień
+czytać;read;3;1. Mój dzień
+oglądać telewizję;watch TV | watch television;3;1. Mój dzień
+iść spać;go to bed;3;1. Mój dzień
+słońce;sun;3;2. Pogoda i pory roku
+deszcz;rain;3;2. Pogoda i pory roku
+śnieg;snow;3;2. Pogoda i pory roku
+wiatr;wind;3;2. Pogoda i pory roku
+chmura;cloud;3;2. Pogoda i pory roku
+burza;storm;3;2. Pogoda i pory roku
+wiosna;spring;3;2. Pogoda i pory roku
+lato;summer;3;2. Pogoda i pory roku
+jesień;autumn | fall;3;2. Pogoda i pory roku
+zima;winter;3;2. Pogoda i pory roku
+ulica;street;3;3. Miasto i transport
+sklep;shop | store;3;3. Miasto i transport
+park;park;3;3. Miasto i transport
+biblioteka;library;3;3. Miasto i transport
+szkoła;school;3;3. Miasto i transport
+autobus;bus;3;3. Miasto i transport
+samochód;car;3;3. Miasto i transport
+rower;bike | bicycle;3;3. Miasto i transport
+pociąg;train;3;3. Miasto i transport
+przystanek autobusowy;bus stop;3;3. Miasto i transport
+drzewo;tree;3;4. Przyroda
+kwiat;flower;3;4. Przyroda
+las;forest;3;4. Przyroda
+rzeka;river;3;4. Przyroda
+jezioro;lake;3;4. Przyroda
+góra;mountain;3;4. Przyroda
+morze;sea;3;4. Przyroda
+łąka;meadow;3;4. Przyroda
+motyl;butterfly;3;4. Przyroda
+pszczoła;bee;3;4. Przyroda
+rysować;draw;3;5. Hobby i uczucia
+śpiewać;sing;3;5. Hobby i uczucia
+tańczyć;dance;3;5. Hobby i uczucia
+pływać;swim;3;5. Hobby i uczucia
+jeździć na rowerze;ride a bike | cycle;3;5. Hobby i uczucia
+szczęśliwy;happy;3;5. Hobby i uczucia
+smutny;sad;3;5. Hobby i uczucia
+zmęczony;tired;3;5. Hobby i uczucia
+przestraszony;scared | afraid;3;5. Hobby i uczucia
+podekscytowany;excited;3;5. Hobby i uczucia

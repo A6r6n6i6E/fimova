@@ -1,0 +1,55 @@
+# FiMova - KLASA 6 - 50 fiszek, 5 rozdzialow
+# Format: polski;angielski | alternatywa;klasa;rozdzial
+# Material demonstracyjny. Wymaga dostosowania do podrecznika szkoly.
+# UTF-8. Edytuj tylko ten plik, aby zmienic material wybranej klasy.
+
+lotnisko;airport;6;1. Podróże
+bilet;ticket;6;1. Podróże
+paszport;passport;6;1. Podróże
+walizka;suitcase;6;1. Podróże
+bagaż;luggage | baggage;6;1. Podróże
+pasażer;passenger;6;1. Podróże
+mapa;map;6;1. Podróże
+podróż;journey | trip;6;1. Podróże
+zwiedzać;go sightseeing | sightsee;6;1. Podróże
+rezerwować pokój;book a room | reserve a room;6;1. Podróże
+cena;price;6;2. Zakupy
+tani;cheap | inexpensive;6;2. Zakupy
+drogi;expensive;6;2. Zakupy
+rozmiar;size;6;2. Zakupy
+przymierzać;try on;6;2. Zakupy
+płacić gotówką;pay in cash | pay cash;6;2. Zakupy
+płacić kartą;pay by card | pay with a card;6;2. Zakupy
+paragon;receipt;6;2. Zakupy
+klient;customer;6;2. Zakupy
+sprzedawca;shop assistant | sales assistant | salesperson;6;2. Zakupy
+ból głowy;headache | a headache;6;3. Zdrowie
+ból zęba;toothache | a toothache;6;3. Zdrowie
+ból brzucha;stomach ache | stomachache | a stomach ache;6;3. Zdrowie
+ból gardła;sore throat | a sore throat;6;3. Zdrowie
+gorączka;fever | a fever | high temperature | a high temperature;6;3. Zdrowie
+kaszel;cough | a cough;6;3. Zdrowie
+przeziębienie;cold | a cold;6;3. Zdrowie
+lekarz;doctor;6;3. Zdrowie
+dentysta;dentist;6;3. Zdrowie
+odpoczywać;rest | have a rest | take a rest;6;3. Zdrowie
+las;forest | woods;6;4. Przyroda
+rzeka;river;6;4. Przyroda
+jezioro;lake;6;4. Przyroda
+góra;mountain;6;4. Przyroda
+wyspa;island;6;4. Przyroda
+plaża;beach;6;4. Przyroda
+morze;sea;6;4. Przyroda
+wodospad;waterfall;6;4. Przyroda
+pustynia;desert;6;4. Przyroda
+dolina;valley;6;4. Przyroda
+ekran;screen;6;5. Technologia
+klawiatura;keyboard;6;5. Technologia
+mysz komputerowa;mouse | computer mouse;6;5. Technologia
+słuchawki;headphones;6;5. Technologia
+ładowarka;charger;6;5. Technologia
+hasło dostępu;password;6;5. Technologia
+strona internetowa;website | web page | webpage;6;5. Technologia
+wiadomość;message;6;5. Technologia
+pobierać plik;download a file | download;6;5. Technologia
+wyszukiwać w internecie;search online | search the internet | search the web;6;5. Technologia

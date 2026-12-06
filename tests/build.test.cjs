@@ -6,10 +6,23 @@ const path=require("node:path");
 const {execFileSync}=require("node:child_process");
 const root=path.resolve(__dirname,"..");
 const read=p=>fs.readFileSync(path.join(root,p),"utf8");
-test("metadata shows FiMova, 250 cards, 5 grades and 25 chapters",()=>{
+test("metadata matches eight independent grade files",()=>{
   const m=JSON.parse(read("public/wersja.json"));
-  assert.equal(m.aplikacja,"FiMova");assert.equal(m.liczbaFiszek,250);
-  assert.equal(m.liczbaKlas,5);assert.equal(m.liczbaRozdzialow,25);
+  assert.equal(m.aplikacja,"FiMova");
+  assert.equal(m.wersja, "1.4");
+  assert.equal(m.liczbaKlas,8);
+  assert.equal(m.plikiKlas.length,8);
+  const C=require("../public/core.js");
+  const counts=m.plikiKlas.map(info=>{
+    const words=C.parseTXT(read(info.plik)).words;
+    assert.equal(info.klasa,Number(info.plik.match(/klasa-(\d+)\.txt$/)[1]));
+    assert.ok(words.every(w=>w.grade===info.klasa));
+    assert.equal(info.slowka,words.length);
+    assert.equal(m.klasy.find(c=>c.klasa===info.klasa).slowka,words.length);
+    return words.length;
+  });
+  assert.equal(m.liczbaFiszek,counts.reduce((sum,n)=>sum+n,0));
+  assert.equal(m.liczbaRozdzialow,m.klasy.reduce((sum,c)=>sum+c.rozdzialy,0));
 });
 test("built HTML refers only to existing local assets",()=>{
   const html=read("public/index.html");

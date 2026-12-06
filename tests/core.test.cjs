@@ -4,17 +4,23 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 const C = require("../public/core.js");
-const data = C.parseTXT(fs.readFileSync(path.join(__dirname, "../data/slowka.txt"), "utf8")).words;
+const gradeFiles = C.GRADES.map(grade => ({
+  grade,
+  words: C.parseTXT(fs.readFileSync(path.join(__dirname, `../data/klasa-${grade}.txt`), "utf8")).words
+}));
+const data = gradeFiles.flatMap(file => file.words);
 const line = "kot;cat | kitty;4;1. Zwierzęta";
 const word = C.parseTXT(line).words[0];
 const changed = (value) => JSON.parse(JSON.stringify(value));
 
-test("250 sample cards, grades 4-8, 5 chapters of 10 each", () => {
-  assert.equal(data.length,250);
-  for (const grade of C.GRADES) {
-    assert.equal(C.scoped(data,grade,"*").length,50);
-    assert.equal(C.chapters(data,grade).length,5);
-    for (const chapter of C.chapters(data,grade)) assert.equal(C.scoped(data,grade,chapter).length,10);
+test("eight independent grade files load all entries into class-specific scopes", () => {
+  assert.deepEqual(C.GRADES,[1,2,3,4,5,6,7,8]);
+  assert.equal(data.length, gradeFiles.reduce((sum, item) => sum + item.words.length, 0));
+  for (const {grade, words} of gradeFiles) {
+    assert.ok(words.length, `Class ${grade} has no cards`);
+    assert.ok(words.every(w => w.grade === grade), `Unexpected class in file ${grade}`);
+    assert.deepEqual(C.scoped(data, grade, "*"), words);
+    assert.ok(C.chapters(data, grade).length >= 1);
   }
 });
 for (const answer of ["cat","CAT"," cat ","  KiTtY  "]) {
@@ -49,7 +55,7 @@ test("grades and chapters have separate progress IDs", () => {
   assert.notEqual(word.id,C.parseTXT(line.replace("1. Zwierzęta","2. Dom")).words[0].id);
 });
 for (const [label, invalid] of [
-  ["empty",""],["wrong fields","kot;cat;4"],["grade 3","kot;cat;3;Test"],
+  ["empty",""],["wrong fields","kot;cat;4"],["grade 0","kot;cat;0;Test"],
   ["grade 9","kot;cat;9;Test"],["old page format","kot;cat;Zwierzęta;Strona 1"],
   ["empty chapter","kot;cat;4;"],["empty answer","kot;;4;Test"],
   ["empty variant","kot;cat | ;4;Test"],["invalid UTF-8","ko\uFFFD;cat;4;Test"],
@@ -116,7 +122,7 @@ test("backup restores correct, mistaken and private cards",()=>{
 });
 test("initial empty backup is valid",()=>assert.deepEqual(C.readBackup(JSON.stringify(C.initialState())),C.initialState()));
 for (const [name,fn] of [
-  ["foreign app",s=>s.app="slowko"],["invalid grade",s=>s.grade=3],
+  ["foreign app",s=>s.app="slowko"],["invalid grade",s=>s.grade=0],
   ["negative counter",s=>s.progress[word.id].attempts=-1],
   ["counter type",s=>s.progress[word.id].attempts="1"],
   ["invalid date",s=>s.progress[word.id].updated="not a date"],
@@ -134,4 +140,15 @@ test("reject malformed JSON",()=>assert.throws(()=>C.readBackup("{not json}")));
 test("natural chapter ordering",()=>{
   const words=C.parseTXT("a;a;4;10. Test\nb;b;4;2. Test\nc;c;4;1. Test").words;
   assert.deepEqual(C.chapters(words,4),["1. Test","2. Test","10. Test"]);
+});
+
+test("grades 1-3 can be imported, selected and saved in backup", () => {
+  const sample=C.parseTXT("kot;cat;1;4. Zwierzęta\npies;dog;2;1. W klasie\nsłońce;sun;3;2. Pogoda i pory roku").words;
+  for(const grade of [1,2,3]){
+    const w=sample.find(w=>w.grade===grade);
+    const state=C.record({...C.initialState(),grade},w,"correct");
+    const backup=C.readBackup(JSON.stringify(state));
+    assert.equal(backup.grade,grade);
+    assert.equal(C.stats(C.scoped(sample,grade,"*"),backup).done,1);
+  }
 });

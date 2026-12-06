@@ -1,38 +1,38 @@
-# FiMova 1.3 — sprawdzenia i ograniczenia
+# FiMova 1.4 - weryfikacja podziału danych
 
-## Baza i zgodność
+Przygotowano na podstawie ostatniego dostarczonego kompletu FiMova
+`FiMova-klasy-1-8-iWonder2-KOMPLET.txt` (1254 fiszki). Każdy wiersz
+przeniesiono bez zmian do jednego z ośmiu plików `data/klasa-N.txt`.
 
-Zestaw oparto na istniejących danych FiMova i autorskich przykładach dla klas 1–3:
+## Kontrola danych
 
-| Klasa | Fiszki | Rozdziały | Pochodzenie |
-|---|---:|---:|---|
-| 1 | 50 | 5 | Nowe autorskie przykłady |
-| 2 | 50 | 5 | Nowe autorskie przykłady |
-| 3 | 50 | 5 | Nowe autorskie przykłady |
-| 4 | 488 | 7 | Wcześniejszy autorski podział tematyczny wg *#English 1*, **nie oficjalny Word List** |
-| 5 | 50 | 5 | Poprzedni zestaw demonstracyjny FiMova, bez zmian |
-| 6 | 50 | 5 | Poprzedni zestaw demonstracyjny FiMova, bez zmian |
-| 7 | 50 | 5 | Poprzedni zestaw demonstracyjny FiMova, bez zmian |
-| 8 | 50 | 5 | Poprzedni zestaw demonstracyjny FiMova, bez zmian |
+| Klasa | Fiszki | Rozdziały |
+| --- | ---: | ---: |
+| 1 | 50 | 5 |
+| 2 | 466 | 9 |
+| 3 | 50 | 5 |
+| 4 | 488 | 7 |
+| 5 | 50 | 5 |
+| 6 | 50 | 5 |
+| 7 | 50 | 5 |
+| 8 | 50 | 5 |
+| **Razem** | **1254** | **46** |
 
-**Łącznie: 838 fiszek w 42 rozdziałach.**
+Porównanie obiektów fiszek uzyskanych z oryginalnego połączonego TXT i ze
+wszystkich ośmiu plików wykazało całkowitą zgodność, w tym identyczne
+identyfikatory `id`, kolejność, tłumaczenia, alternatywy i rozdziały.
+W bazie jest 1254 unikalnych identyfikatorów.
 
-Bezpośrednie porównanie wierszy danych potwierdza zgodność zawartości klasy 4 (488/488) z `FiMova-English1-klasa4-moduly.txt` oraz wszystkich wierszy klas 5–8 (200/200) z oryginalnym `FiMova-slowka.txt`.
+## Co sprawdzić przy kolejnych zmianach
 
-## Testy automatyczne
+- `node tools/build.cjs` wczytuje osiem plików i generuje `public/vocabulary.js`.
+- `npm test` sprawdza poprawność struktury danych, budowy strony, cache offline,
+  oraz stabilności eksportu i importu wyników.
+- `python tests/browser_test.py` sprawdza w izolowanym Chromium osiem klas,
+  rozdziały, pierwsze pytanie i pojedyncze dotknięcie przycisku „Sprawdź”.
+- Test dodatkowy: zmiana zawartości tylko `data/klasa-2.txt` powinna zmienić
+  identyfikator wydania i liczbę fiszek klasy 2, ale nie innych klas.
+- Błędne oznaczenie klasy (np. `;3;` w `data/klasa-2.txt`) musi przerwać build.
 
-- `node tools/build.cjs` — generuje 838 fiszek / 8 klas / 42 rozdziały.
-- `npm test` — 78 testów Node, wszystkie zakończone powodzeniem.
-- `python tests/browser_test.py` — sprawdza klasę i rozdziały 1–8 oraz poprawne działanie pojedynczego tapnięcia w symulacji Chromium.
-- `python tests/mobile_milestones_test.py` — 11 testów nagród i dotyku (na 10-fiszkowym rozdziale klasy 1).
-- `python tests/compact_milestones_test.py` — sprawdza nagrody i widoczność przycisku na trzech rozmiarach małego ekranu.
-- `python tests/focus_frame_test.py` — sprawdza brak obramowania nagłówka i zachowanie fokusu pola odpowiedzi.
-
-Przeglądarka testowa Chromium działa w środowisku izolowanym; nie sprawdzano rzeczywistej klawiatury Androida/iPhone'a, kont użytkowników ani produkcyjnego wdrożenia Cloudflare.
-
-## Utrzymanie postępów
-
-- Zachowano `fimova:1:` i schemat zapisów; kopie JSON nadal się wczytują.
-- Wyniki klas 5–8 zachowują zgodne identyfikatory.
-- Wymiana demonstracyjnego materiału klasy 4 na 488 fiszek może spowodować, że część wcześniejszych wyników klasy 4 nie odnajdzie odpowiadających im identyfikatorów (to spodziewana konsekwencja zmiany materiału).
-- Przed wdrożeniem warto wykonać eksport JSON w Opcjach.
+Nie wykonywano rzeczywistej publikacji na Twoim GitHubie ani Cloudflare.
+Nie testowano na fizycznym telefonie (testy przeglądarkowe są symulowane).

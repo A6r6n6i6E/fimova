@@ -1,6 +1,6 @@
 {
   "name": "fimova",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "private": true,
   "description": "FiMova — angielskie słówka dla klas 1–8 z nagrodami",
   "scripts": {

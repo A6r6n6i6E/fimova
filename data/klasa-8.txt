@@ -1,0 +1,55 @@
+# FiMova - KLASA 8 - 50 fiszek, 5 rozdzialow
+# Format: polski;angielski | alternatywa;klasa;rozdzial
+# Material demonstracyjny. Wymaga dostosowania do podrecznika szkoly.
+# UTF-8. Edytuj tylko ten plik, aby zmienic material wybranej klasy.
+
+ubiegać się o pracę;apply for a job;8;1. Nauka i praca
+rozmowa kwalifikacyjna;job interview | a job interview;8;1. Nauka i praca
+doświadczenie zawodowe;work experience;8;1. Nauka i praca
+umiejętności;skills;8;1. Nauka i praca
+kwalifikacje;qualifications;8;1. Nauka i praca
+zarabiać pieniądze;earn money;8;1. Nauka i praca
+praca na część etatu;part-time job | a part-time job;8;1. Nauka i praca
+wolontariusz;volunteer;8;1. Nauka i praca
+pracodawca;employer;8;1. Nauka i praca
+pracownik;employee;8;1. Nauka i praca
+zarezerwować lot;book a flight;8;2. Podróże i usługi
+odwołany lot;cancelled flight | canceled flight | a cancelled flight | a canceled flight;8;2. Podróże i usługi
+opóźnienie;delay;8;2. Podróże i usługi
+odjazd lub odlot;departure;8;2. Podróże i usługi
+przyjazd lub przylot;arrival;8;2. Podróże i usługi
+zakwaterowanie;accommodation;8;2. Podróże i usługi
+złożyć skargę;make a complaint | complain;8;2. Podróże i usługi
+zgubić drogę;get lost | lose your way;8;2. Podróże i usługi
+poprosić o wskazanie drogi;ask for directions;8;2. Podróże i usługi
+ubezpieczenie podróżne;travel insurance;8;2. Podróże i usługi
+prawa człowieka;human rights;8;3. Świat i społeczeństwo
+równość;equality;8;3. Świat i społeczeństwo
+niepodległość;independence;8;3. Świat i społeczeństwo
+organizacja charytatywna;charity | charitable organisation | charitable organization;8;3. Świat i społeczeństwo
+zbierać pieniądze na cel społeczny;raise money | raise funds;8;3. Świat i społeczeństwo
+ubóstwo;poverty;8;3. Świat i społeczeństwo
+bezdomny;homeless;8;3. Świat i społeczeństwo
+społeczność;community;8;3. Świat i społeczeństwo
+szanować;respect;8;3. Świat i społeczeństwo
+brać udział w;take part in | participate in;8;3. Świat i społeczeństwo
+moim zdaniem;in my opinion;8;4. Opinie i argumenty
+zgadzam się z tobą;I agree with you;8;4. Opinie i argumenty
+nie zgadzam się;I disagree;8;4. Opinie i argumenty
+z jednej strony;on the one hand;8;4. Opinie i argumenty
+z drugiej strony;on the other hand;8;4. Opinie i argumenty
+na przykład;for example | for instance;8;4. Opinie i argumenty
+w rezultacie;as a result;8;4. Opinie i argumenty
+chociaż;although | though | even though;8;4. Opinie i argumenty
+jednak;however;8;4. Opinie i argumenty
+zamiast;instead of;8;4. Opinie i argumenty
+nie poddawać się;not give up | never give up | keep trying;8;5. Przydatne zwroty
+czekać z niecierpliwością na;look forward to;8;5. Przydatne zwroty
+opiekować się;look after | take care of;8;5. Przydatne zwroty
+dowiedzieć się;find out;8;5. Przydatne zwroty
+skończyć się (o zapasie);run out;8;5. Przydatne zwroty
+odkładać na później;put off | postpone;8;5. Przydatne zwroty
+wymyślić pomysł;come up with an idea;8;5. Przydatne zwroty
+radzić sobie z;deal with | cope with;8;5. Przydatne zwroty
+odnieść sukces w;succeed in;8;5. Przydatne zwroty
+wykorzystać okazję;take an opportunity | take the opportunity | seize an opportunity | seize the opportunity;8;5. Przydatne zwroty

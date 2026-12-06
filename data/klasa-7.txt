@@ -1,0 +1,55 @@
+# FiMova - KLASA 7 - 50 fiszek, 5 rozdzialow
+# Format: polski;angielski | alternatywa;klasa;rozdzial
+# Material demonstracyjny. Wymaga dostosowania do podrecznika szkoly.
+# UTF-8. Edytuj tylko ten plik, aby zmienic material wybranej klasy.
+
+uczciwy;honest;7;1. Charakter i emocje
+cierpliwy;patient;7;1. Charakter i emocje
+odpowiedzialny;responsible;7;1. Charakter i emocje
+hojny;generous;7;1. Charakter i emocje
+nieśmiały;shy;7;1. Charakter i emocje
+pewny siebie;confident | self-confident;7;1. Charakter i emocje
+zazdrosny;jealous;7;1. Charakter i emocje
+dumny;proud;7;1. Charakter i emocje
+zmartwiony;worried;7;1. Charakter i emocje
+rozczarowany;disappointed;7;1. Charakter i emocje
+zdać egzamin;pass an exam | pass the exam;7;2. Nauka i plany
+nie zdać egzaminu;fail an exam | fail the exam;7;2. Nauka i plany
+powtarzać materiał do egzaminu;revise for an exam | study for an exam;7;2. Nauka i plany
+robić notatki;take notes | make notes;7;2. Nauka i plany
+rozwiązać problem;solve a problem | solve the problem;7;2. Nauka i plany
+osiągnąć cel;achieve a goal | reach a goal | achieve your goal;7;2. Nauka i plany
+podjąć decyzję;make a decision;7;2. Nauka i plany
+poprawić się;improve;7;2. Nauka i plany
+starać się ze wszystkich sił;do your best | do my best;7;2. Nauka i plany
+wybrać;choose;7;2. Nauka i plany
+powieść;novel;7;3. Kultura i media
+autor;author | writer;7;3. Kultura i media
+bohater opowieści;character;7;3. Kultura i media
+publiczność;audience;7;3. Kultura i media
+wystawa;exhibition;7;3. Kultura i media
+występ;performance;7;3. Kultura i media
+recenzja;review;7;3. Kultura i media
+nagłówek;headline;7;3. Kultura i media
+reklama;advertisement | advert | ad;7;3. Kultura i media
+wiarygodny;reliable | trustworthy;7;3. Kultura i media
+zanieczyszczenie;pollution;7;4. Środowisko
+chronić środowisko;protect the environment;7;4. Środowisko
+oszczędzać wodę;save water;7;4. Środowisko
+przetwarzać odpady;recycle waste | recycle;7;4. Środowisko
+wyrzucać;throw away;7;4. Środowisko
+zagrożony gatunek;endangered species | an endangered species;7;4. Środowisko
+zmiana klimatu;climate change;7;4. Środowisko
+energia odnawialna;renewable energy;7;4. Środowisko
+plastikowa torba;plastic bag | a plastic bag;7;4. Środowisko
+sadzić drzewa;plant trees;7;4. Środowisko
+dogadywać się z;get on with | get along with;7;5. Relacje
+kłócić się z;argue with;7;5. Relacje
+przepraszać;apologise | apologize | say sorry;7;5. Relacje
+wybaczać;forgive;7;5. Relacje
+ufać;trust;7;5. Relacje
+wspierać;support;7;5. Relacje
+dzielić się;share;7;5. Relacje
+dotrzymać obietnicy;keep a promise | keep your promise;7;5. Relacje
+zapraszać;invite;7;5. Relacje
+czuć się samotnie;feel lonely;7;5. Relacje

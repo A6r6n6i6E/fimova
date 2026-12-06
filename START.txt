@@ -1,19 +1,29 @@
-FiMova 1.3 — klasy 1–8
+FIMOVA 1.4 - OSOBNE PLIKI DLA KAZDEJ KLASY
+=======================================
 
-GOTOWY PLIK ZE SŁÓWKAMI: data/slowka.txt
-838 fiszek, 8 klas, 42 rozdziały.
+Wspolne slowka:
+    data/klasa-1.txt ... data/klasa-8.txt
 
-Aby udostępnić uczniom klasy 1–3, trzeba wgrać nie tylko TXT,
-ale także aktualny kod aplikacji (m.in. public/core.js i tools/index.template.html).
+Razem: 1254 fiszki, 8 klas, 46 rozdzialow.
 
-GitHub -> Cloudflare Pages:
-Build command: node tools/build.cjs
-Build output directory: public
-Root directory: katalog zawierający data/, public/ i tools/
+AKTUALIZACJA NA GITHUB:
+1. Zapisz kopie postepow JSON w FiMova (Opcje -> Zapisz postepy).
+2. Wgraj folder data z ośmioma plikami oraz zmieniony
+   tools/build.cjs i tools/index.template.html z paczki aktualizacyjnej.
+3. Zachowaj katalogi i strukturę folderow.
+4. Commit do galezi produkcyjnej, np. main.
+5. Cloudflare Pages powinien wykonać: node tools/build.cjs
+   i opublikować katalog: public
+6. Sprawdź /wersja.json: wersja 1.4, liczbaFiszek 1254,
+   osiem wpisow w plikiKlas.
 
-Sprawdzenie po wdrożeniu:
-https://TWOJA-STRONA.pages.dev/wersja.json
-Wersja 1.3, liczbaFiszek 838, liczbaKlas 8.
+UWAGA:
+  Stary data/slowka.txt jest IGNOROWANY przez FiMova 1.4.
+  Mozesz go usunac z GitHuba, by nikt nie edytowal go przez pomylke.
 
-Dane 1–3 i 5–8: demonstracyjne. Klasa 4: autorskie zestawy tematyczne wg
-#English 1 (nieoficjalna lista słów, do weryfikacji z podręcznikiem).
+ZA KAZDYM NASTEPNYM RAZEM:
+  Zmieniasz juz tylko data/klasa-N.txt, commit i Cloudflare publikuje
+  nową bazę. Kod FiMova nie wymaga zmian.
+
+Pozostawione: stare logo, nagrody, poprawka jednego dotyku,
+wybor klasy 1-8 i rozdzialu, lokalne postepy, tryb offline.

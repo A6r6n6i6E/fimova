@@ -1,0 +1,471 @@
+# FiMova - KLASA 2 - 466 fiszek, 9 rozdzialow
+# Format: polski;angielski | alternatywa;klasa;rozdzial
+# iWonder 2, Jenny Dooley/Bob Obee; kompletny zestaw ze slowniczka PDF dostarczonego przez uzytkownika: 466 fiszek z 489 pozycji zrodlowych po scaleniu powtorzen.
+# UTF-8. Edytuj tylko ten plik, aby zmienic material wybranej klasy.
+
+dziesięć;ten;2;0. Welcome back!
+dwadzieścia;twenty;2;0. Welcome back!
+dwadzieścia jeden;twenty-one;2;0. Welcome back!
+dwadzieścia dwa;twenty-two;2;0. Welcome back!
+dwadzieścia cztery;twenty-four;2;0. Welcome back!
+dwadzieścia pięć;twenty-five;2;0. Welcome back!
+dwadzieścia sześć;twenty-six;2;0. Welcome back!
+dwadzieścia siedem;twenty-seven;2;0. Welcome back!
+dwadzieścia osiem;twenty-eight;2;0. Welcome back!
+dwadzieścia dziewięć;twenty-nine;2;0. Welcome back!
+trzydzieści;thirty;2;0. Welcome back!
+trzydzieści jeden;thirty-one;2;0. Welcome back!
+trzydzieści osiem;thirty-eight;2;0. Welcome back!
+czterdzieści;forty;2;0. Welcome back!
+czterdzieści sześć;forty-six;2;0. Welcome back!
+czterdzieści dziewięć;forty-nine;2;0. Welcome back!
+pięćdziesiąt;fifty;2;0. Welcome back!
+Witaj z powrotem!;Welcome back!;2;0. Welcome back!
+Cześć, Mary!;Hello, Mary!;2;0. Welcome back!
+Miło cię widzieć!;Nice to see you!;2;0. Welcome back!
+Cześć, Bill!;Hi, Bill.;2;0. Welcome back!
+Jak się masz?;How are you?;2;0. Welcome back!
+Mam się dobrze, dziękuję.;I’m fine, thanks.;2;0. Welcome back!
+Jaki jest twój ulubiony kolor?;What’s your favourite colour?;2;0. Welcome back!
+Dwadzieścia dodać trzy.;Twenty plus three.;2;0. Welcome back!
+Dwadzieścia trzy!;Twenty-three!;2;0. Welcome back!
+Twój ulubiony kolor to czerwony!;Your favourite colour is red!;2;0. Welcome back!
+policzek;cheek;2;1. Our Senses
+uszy;ears;2;1. Our Senses
+oczy;eyes;2;1. Our Senses
+włosy;hair;2;1. Our Senses
+dłonie;hands;2;1. Our Senses
+nos;nose;2;1. Our Senses
+język;tongue;2;1. Our Senses
+słyszeć;hear;2;1. Our Senses
+widzieć;see;2;1. Our Senses
+czuć;smell;2;1. Our Senses
+próbować/ smakować;taste;2;1. Our Senses
+dotykać;touch;2;1. Our Senses
+zmysły;senses;2;1. Our Senses
+Widzę oczami.;I can see with my eyes.;2;1. Our Senses
+nic;anything;2;1. Our Senses
+piekarnik;oven;2;1. Our Senses
+gotowy;ready;2;1. Our Senses
+cukier;sugar;2;1. Our Senses
+jeszcze;yet;2;1. Our Senses
+Czuję czekoladę!;I can smell chocolate!;2;1. Our Senses
+Mogę spróbować, dziadku?;Can I taste it, Grandpa?;2;1. Our Senses
+Nic nie widzę!;I can’t see anything!;2;1. Our Senses
+zły, rozzłoszczony;angry;2;1. Our Senses
+wesoły, szczęśliwy;happy;2;1. Our Senses
+smutny;sad;2;1. Our Senses
+przestraszony;scared;2;1. Our Senses
+zmęczony;tired;2;1. Our Senses
+uczucia, emocje;feelings;2;1. Our Senses
+Czy on ma niebieskie włosy? Tak, ma.;Has he got blue hair? Yes, he has.;2;1. Our Senses
+Czy on jest wesoły?;Is he happy?;2;1. Our Senses
+Jestem szczęśliwy!;I’m happy!;2;1. Our Senses
+trawa;grass;2;1. Our Senses
+deszcz;rain;2;1. Our Senses
+morze;sea;2;1. Our Senses
+truskawki;strawberries;2;1. Our Senses
+Jestem szczęśliwy, kiedy widzę słońce.;I’m happy when I see the sun.;2;1. Our Senses
+Słyszę nosem. To nieprawda.;I can hear with my nose. No, you can’t.;2;1. Our Senses
+bezpieczny;safe;2;1. Our Senses
+niebezpieczeństwo;danger;2;1. Our Senses
+dźwięki;sounds;2;1. Our Senses
+Uważaj na siebie!;Be safe!;2;1. Our Senses
+ser;cheese;2;1. Our Senses
+wiśnie;cherries;2;1. Our Senses
+kurczak;chicken;2;1. Our Senses
+frytki;chips;2;1. Our Senses
+czekolada;chocolate;2;1. Our Senses
+ptak;bird;2;2. Animal Groups
+ryba;fish;2;2. Animal Groups
+owad;insect;2;2. Animal Groups
+ssak;mammal;2;2. Animal Groups
+gady;reptiles;2;2. Animal Groups
+motyl;butterfly;2;2. Animal Groups
+kurczak;chicken;2;2. Animal Groups
+kaczka;duck;2;2. Animal Groups
+złota rybka;goldfish;2;2. Animal Groups
+koń;horse;2;2. Animal Groups
+biedronka;ladybird;2;2. Animal Groups
+królik;rabbit;2;2. Animal Groups
+rekin;shark;2;2. Animal Groups
+wąż;snake;2;2. Animal Groups
+żółw lądowy;tortoise;2;2. Animal Groups
+ośmiornica;octopus;2;2. Animal Groups
+pingwin;penguin;2;2. Animal Groups
+Koń i kot są ssakami.;A horse and a cat are mammals.;2;2. Animal Groups
+Kurczak jest ptakiem.;A chicken is a bird.;2;2. Animal Groups
+uroczy;cute;2;2. Animal Groups
+mieć dzieci;have babies;2;2. Animal Groups
+składać jaja;lay eggs;2;2. Animal Groups
+chodzić;walk;2;2. Animal Groups
+Żółw jest gadem. Składa jaja.;A tortoise is a reptile. It lays eggs.;2;2. Animal Groups
+Psy nie składają jaj.;Dogs don’t lay eggs.;2;2. Animal Groups
+Ile ich jest teraz?;How many are there now?;2;2. Animal Groups
+pióro;feather;2;2. Animal Groups
+płetwa;fin;2;2. Animal Groups
+futro;fur;2;2. Animal Groups
+łuska;scale;2;2. Animal Groups
+muszla;shell;2;2. Animal Groups
+skrzydło;wing;2;2. Animal Groups
+szybki;fast;2;2. Animal Groups
+wolny;slow;2;2. Animal Groups
+Jakie mam zwierzę?;What animal have I got?;2;2. Animal Groups
+Czy ma płetwy? Tak, ma. Nie, nie ma.;Has it got fins? Yes, it has. No, it hasn’t.;2;2. Animal Groups
+Mają łuski. Potrafią pełzać.;They have got scales. They can crawl.;2;2. Animal Groups
+Co potrafią robić konie? Potrafią biegać.;What can horses do? They can run.;2;2. Animal Groups
+Moje ulubione zwierzęta to ptaki.;My favourite animals are birds.;2;2. Animal Groups
+krokodyl;crocodile;2;2. Animal Groups
+żaba;frog;2;2. Animal Groups
+meduza;jellyfish;2;2. Animal Groups
+ślimak;snail;2;2. Animal Groups
+pająk;spider;2;2. Animal Groups
+Żaba ma szkielet.;A frog has got a skeleton.;2;2. Animal Groups
+owca;sheep;2;2. Animal Groups
+statek;ship;2;2. Animal Groups
+odważny;brave;2;2. Animal Groups
+klatka;cage;2;2. Animal Groups
+sprytny;clever;2;2. Animal Groups
+muzyka;music;2;2. Animal Groups
+Żółwie potrafią grać wspaniałą muzykę!;Tortoise can play wonderful music!;2;2. Animal Groups
+Czy mogę iść po trochę wody?;Can I go for some water?;2;2. Animal Groups
+komin;chimney;2;3. Houses
+drzwi;door;2;3. Houses
+podłoga;floor;2;3. Houses
+dach;roof;2;3. Houses
+ściana;wall;2;3. Houses
+okno;window;2;3. Houses
+mieszkanie;flat;2;3. Houses
+dom;house;2;3. Houses
+Ile jest okien? Jest osiem okien.;How many windows are there? There are eight windows.;2;3. Houses
+przyczepa kempingowa;caravan;2;3. Houses
+wycieczka;trip;2;3. Houses
+To mój nowy dom.;This is my new house.;2;3. Houses
+Gdzie jest sypialnia?;Where’s the bedroom?;2;3. Houses
+Są cztery pokoje.;There are four rooms.;2;3. Houses
+Jedźmy na wycieczkę!;Let’s go on a trip!;2;3. Houses
+fotel;armchair;2;3. Houses
+łóżko;bed;2;3. Houses
+krzesło;chair;2;3. Houses
+zegar, budzik;clock;2;3. Houses
+kredens;cupboard;2;3. Houses
+lampa;lamp;2;3. Houses
+wycieraczka;mat;2;3. Houses
+lustro;mirror;2;3. Houses
+sofa;sofa;2;3. Houses
+stół;table;2;3. Houses
+zabałaganiony;messy;2;3. Houses
+Co to jest?;What’s this? | What are these?;2;3. Houses
+To jest czerwone lustro.;It’s a red mirror.;2;3. Houses
+To są niebieskie zegary/budziki.;They’re blue clocks.;2;3. Houses
+Gdzie są moje buty?;Where are my shoes?;2;3. Houses
+Są na łóżku.;They’re on the bed.;2;3. Houses
+zamek;castle;2;3. Houses
+łódź mieszkalna;houseboat;2;3. Houses
+igloo;igloo;2;3. Houses
+metal;metal;2;3. Houses
+kamień;stone;2;3. Houses
+drewno;wood;2;3. Houses
+wymarzony dom;dream house;2;3. Houses
+zrobiony z;made of;2;3. Houses
+Z czego zrobiony jest twój wymarzony dom? Jest zrobiony z lodu.;What is your dream house made of? It’s made of ice.;2;3. Houses
+most;bridge;2;3. Houses
+cegła;brick;2;3. Houses
+błoto;mud;2;3. Houses
+plastik;plastic;2;3. Houses
+słoma;straw;2;3. Houses
+budować;build;2;3. Houses
+nowy;new;2;3. Houses
+stary;old;2;3. Houses
+rzeka;river;2;3. Houses
+niebieski;blue;2;3. Houses
+zielony;green;2;3. Houses
+gorzki;bitter;2;4. Jedzenie (CLIL 4)
+słony;salty;2;4. Jedzenie (CLIL 4)
+kwaśny;sour;2;4. Jedzenie (CLIL 4)
+słodki;sweet;2;4. Jedzenie (CLIL 4)
+herbatnik;biscuit;2;4. Jedzenie (CLIL 4)
+kakao;cocoa;2;4. Jedzenie (CLIL 4)
+chipsy;crisps;2;4. Jedzenie (CLIL 4)
+zielona oliwka;green olive;2;4. Jedzenie (CLIL 4)
+cytryna;lemon;2;4. Jedzenie (CLIL 4)
+lizak;lollipop;2;4. Jedzenie (CLIL 4)
+prażona kukurydza;popcorn;2;4. Jedzenie (CLIL 4)
+ocet;vinegar;2;4. Jedzenie (CLIL 4)
+automat z przekąskami;food machine;2;4. Jedzenie (CLIL 4)
+pękać z trzaskiem;pop;2;4. Jedzenie (CLIL 4)
+brzuch;tummy;2;4. Jedzenie (CLIL 4)
+Cola oraz lody są słodkie.;Cola and ice cream are sweet.;2;4. Jedzenie (CLIL 4)
+Ser jest słony.;Cheese is salty.;2;4. Jedzenie (CLIL 4)
+Czy chciałbyś trochę prażonej kukurydzy?;Would you like some popcorn?;2;4. Jedzenie (CLIL 4)
+Lubię słodką prażoną kukurydzę.;I like sweet popcorn.;2;4. Jedzenie (CLIL 4)
+Czy możemy dostać trochę soku?;Can we have some juice?;2;4. Jedzenie (CLIL 4)
+śniadanie;breakfast;2;4. Jedzenie (CLIL 4)
+kolacja;dinner;2;4. Jedzenie (CLIL 4)
+obiad;lunch;2;4. Jedzenie (CLIL 4)
+hamburgery;burgers;2;4. Jedzenie (CLIL 4)
+płatki śniadaniowe;cereal;2;4. Jedzenie (CLIL 4)
+jajka;eggs;2;4. Jedzenie (CLIL 4)
+ryba;fish;2;4. Jedzenie (CLIL 4)
+pizza;pizza;2;4. Jedzenie (CLIL 4)
+ryż;rice;2;4. Jedzenie (CLIL 4)
+kanapki;sandwiches;2;4. Jedzenie (CLIL 4)
+tost;toast;2;4. Jedzenie (CLIL 4)
+głodny;hungry;2;4. Jedzenie (CLIL 4)
+pyszny;yummy;2;4. Jedzenie (CLIL 4)
+Co lubisz jeść na śniadanie?;What food do you like for breakfast?;2;4. Jedzenie (CLIL 4)
+Alex lubi jeść płatki na śniadanie.;Alex likes cereal for breakfast.;2;4. Jedzenie (CLIL 4)
+Lubię ryby./ Nie lubię ryb.;I like/don’t like fish.;2;4. Jedzenie (CLIL 4)
+Co jest na śniadanie?;What’s for breakfast?;2;4. Jedzenie (CLIL 4)
+Czy chciałbyś kawałek pizzy?;Would you like some pizza?;2;4. Jedzenie (CLIL 4)
+W mojej kanapce jest kilka jajek. Nie ma sera.;In my sandwich there are some eggs. There isn’t any cheese.;2;4. Jedzenie (CLIL 4)
+Jak smakuje twoja czekolada? Jest słodko-kwaśna.;What does your chocolate taste like? It tastes sweet and sour.;2;4. Jedzenie (CLIL 4)
+To mój śmieszny herbatnik.;This is my funny biscuit.;2;4. Jedzenie (CLIL 4)
+przeżuwanie;chewing;2;4. Jedzenie (CLIL 4)
+śmietana;cream;2;4. Jedzenie (CLIL 4)
+wróżka;fairy;2;4. Jedzenie (CLIL 4)
+przekąska;snack;2;4. Jedzenie (CLIL 4)
+Trzeba to przeżuć./ Nie trzeba tego przeżuwać.;It needs chewing./ It doesn’t need chewing.;2;4. Jedzenie (CLIL 4)
+ciasto;cake;2;4. Jedzenie (CLIL 4)
+ser;cheese;2;4. Jedzenie (CLIL 4)
+sól;salt;2;4. Jedzenie (CLIL 4)
+budynek;building;2;4. Jedzenie (CLIL 4)
+gruby;fat;2;4. Jedzenie (CLIL 4)
+puszek;fluff;2;4. Jedzenie (CLIL 4)
+trawa;grass;2;4. Jedzenie (CLIL 4)
+melon;melon;2;4. Jedzenie (CLIL 4)
+sprzedawać;sell;2;4. Jedzenie (CLIL 4)
+Co za urocze zwierzątko!;What a cute animal!;2;4. Jedzenie (CLIL 4)
+I do tego ładnie pachnie!;It smells nice, too!;2;4. Jedzenie (CLIL 4)
+układać puzzle;do a jigsaw puzzle;2;5. Let’s play!
+brać udział w wyścigu w workach;have a sack race;2;5. Let’s play!
+grać w grę planszową;play a board game;2;5. Let’s play!
+grać w szachy;play chess;2;5. Let’s play!
+grać w klasy;play hopscotch;2;5. Let’s play!
+bawić się w berka;play tag;2;5. Let’s play!
+sam;alone;2;5. Let’s play!
+gra;game;2;5. Let’s play!
+sport;sport;2;5. Let’s play!
+Co ja robię?;What am I doing?;2;5. Let’s play!
+Grasz w klasy.;You’re playing hopscotch.;2;5. Let’s play!
+upadanie;falling;2;5. Let’s play!
+przegrywanie;losing;2;5. Let’s play!
+gotowy;ready;2;5. Let’s play!
+zwycięzca;winner;2;5. Let’s play!
+Wygrywam!;I’m winning!;2;5. Let’s play!
+Jesteś najlepszy!;You’re the best!;2;5. Let’s play!
+bejsbol;baseball;2;5. Let’s play!
+koszykówka;basketball;2;5. Let’s play!
+piłka nożna;football;2;5. Let’s play!
+hokej;hockey;2;5. Let’s play!
+rugby;rugby;2;5. Let’s play!
+tenis stołowy, ping pong;table tennis;2;5. Let’s play!
+tenis;tennis;2;5. Let’s play!
+siatkówka;volleyball;2;5. Let’s play!
+oczywiście;of course;2;5. Let’s play!
+Co ona robi?;What is she doing?;2;5. Let’s play!
+On gra w hokeja.;He’s playing hockey.;2;5. Let’s play!
+Czy on gra w tenisa? Tak, gra.;Is he playing tennis? Yes, he is.;2;5. Let’s play!
+Czy on gra w tenisa? Nie, nie gra.;Is he playing tennis? No, he isn’t.;2;5. Let’s play!
+Gramy w bejsbola.;We’re playing baseball.;2;5. Let’s play!
+Czy ja też mogę zagrać? Tak, oczywiście!;Can I play, too? Yes, of course!;2;5. Let’s play!
+piłka;ball;2;5. Let’s play!
+kij (np. do bejsbola);bat;2;5. Let’s play!
+rakieta;racket;2;5. Let’s play!
+kij (np. do hokeja);stick;2;5. Let’s play!
+siatka;net;2;5. Let’s play!
+gracz;player;2;5. Let’s play!
+specjalny;special;2;5. Let’s play!
+Czyja to piłka?;Whose ball is this?;2;5. Let’s play!
+To piłka Sama.;It’s Sam’s.;2;5. Let’s play!
+parzysty;even;2;5. Let’s play!
+nieparzysty;odd;2;5. Let’s play!
+pomiędzy;between;2;5. Let’s play!
+para;pair;2;5. Let’s play!
+rower;bike;2;5. Let’s play!
+ciasto;cake;2;5. Let’s play!
+latawiec;kite;2;5. Let’s play!
+dziewięć;nine;2;5. Let’s play!
+taki sam;same;2;5. Let’s play!
+wąż;snake;2;5. Let’s play!
+czas;time;2;5. Let’s play!
+przystanek autobusowy;bus stop;2;6. My Town
+kawiarnia;café;2;6. My Town
+kino;cinema;2;6. My Town
+supermarket;supermarket;2;6. My Town
+basen;swimming pool;2;6. My Town
+dworzec kolejowy;train station;2;6. My Town
+za;behind;2;6. My Town
+przed;in front of;2;6. My Town
+obok;next to;2;6. My Town
+ruchliwy;busy;2;6. My Town
+cichy;quiet;2;6. My Town
+ulica;street;2;6. My Town
+miasto;town;2;6. My Town
+Gdzie jest kino?;Where’s the cinema?;2;6. My Town
+Jest przed kawiarnią.;It’s in front of the café.;2;6. My Town
+niesamowity;amazing;2;6. My Town
+fajny;cool;2;6. My Town
+dobrze się bawić;enjoy;2;6. My Town
+niespodzianka;surprise;2;6. My Town
+Obok kina jest basen.;There’s a swimming pool next to the cinema.;2;6. My Town
+Czas iść!;It’s time to go!;2;6. My Town
+łódź;boat;2;6. My Town
+autobus;bus;2;6. My Town
+samochód;car;2;6. My Town
+helikopter;helicopter;2;6. My Town
+ciężarówka;lorry;2;6. My Town
+motocykl;motorbike;2;6. My Town
+samolot;plane;2;6. My Town
+pociąg;train;2;6. My Town
+państwo;country;2;6. My Town
+jeździć;drive;2;6. My Town
+wysoko;high;2;6. My Town
+niebo;sky;2;6. My Town
+ankieta;survey;2;6. My Town
+podróżować;travel;2;6. My Town
+Co to jest?;What’s that? | What are those?;2;6. My Town
+To jest pociąg.;That’s a train.;2;6. My Town
+To są łodzie.;Those are boats.;2;6. My Town
+W jaki sposób chciałbyś podróżować po kraju?;How would you like to travel around the country?;2;6. My Town
+Chciałbym podróżować samolotem.;I’d like to travel by plane.;2;6. My Town
+dużo;a lot of;2;6. My Town
+zazwyczaj;usually;2;6. My Town
+High Street to moja ulubiona ulica.;My favourite street is High Street.;2;6. My Town
+kask;helmet;2;6. My Town
+chodnik;pavement;2;6. My Town
+bezpieczny;safe;2;6. My Town
+pas bezpieczeństwa;seat belt;2;6. My Town
+przejście dla pieszych;zebra crossing;2;6. My Town
+Uważaj na ulicy!;Be safe in the street!;2;6. My Town
+wokół;around;2;6. My Town
+krowa;cow;2;6. My Town
+w dół;down;2;6. My Town
+dom;house;2;6. My Town
+mysz;mouse;2;6. My Town
+usta;mouth;2;6. My Town
+kukułka;cuckoo;2;6. My Town
+Dziękujemy, Kukułko! Kochamy cię!;Thank you, Cuckoo! We love you!;2;6. My Town
+myć zęby;brush my teeth;2;7. My Day
+ubierać się;get dressed;2;7. My Day
+wstawać;get up;2;7. My Day
+iść spać;go to bed;2;7. My Day
+iść do szkoły;go to school;2;7. My Day
+jeść śniadanie;have breakfast;2;7. My Day
+jeść kolację;have dinner;2;7. My Day
+jeść obiad;have lunch;2;7. My Day
+wcześnie;early;2;7. My Day
+późno;late;2;7. My Day
+poranek;morning;2;7. My Day
+noc;night;2;7. My Day
+spać;sleep;2;7. My Day
+O której godzinie wstajesz? O siódmej.;What time do you get up? At seven o’clock.;2;7. My Day
+ponieważ;because;2;7. My Day
+To wcześnie!;That’s early!;2;7. My Day
+lekarz;doctor;2;7. My Day
+farmer;farmer;2;7. My Day
+strażak;firefighter;2;7. My Day
+policjant;police officer;2;7. My Day
+listonosz;postman;2;7. My Day
+nauczyciel;teacher;2;7. My Day
+gospodarstwo rolne, farma;farm;2;7. My Day
+remiza strażacka;fire station;2;7. My Day
+szpital;hospital;2;7. My Day
+posterunek policji;police station;2;7. My Day
+poczta;post office;2;7. My Day
+szkoła;school;2;7. My Day
+praca;job;2;7. My Day
+pracować;work;2;7. My Day
+Pracuję w szpitalu. Kim jestem? Jesteś lekarzem.;I work at a hospital. Who am I? You’re a doctor.;2;7. My Day
+Kocham moją pracę. Jestem policjantem.;I love my job. I’m a police officer.;2;7. My Day
+Pracuję na posterunku policji.;I work at a police station.;2;7. My Day
+torba;bag;2;7. My Day
+rower;bike;2;7. My Day
+kask;helmet;2;7. My Day
+radiowóz;police car;2;7. My Day
+traktor;tractor;2;7. My Day
+tablica suchościeralna;whiteboard;2;7. My Day
+Co to jest? To jest torba.;What’s this? It’s a bag.;2;7. My Day
+Czyja jest ta torba? To jest torba lekarza.;Whose bag is this? It’s the doctor’s.;2;7. My Day
+brać prysznic;have a shower;2;7. My Day
+myć samochód;wash the car;2;7. My Day
+zmywać naczynia;wash the dishes;2;7. My Day
+wiaderko;bucket;2;7. My Day
+wąż ogrodowy;hose;2;7. My Day
+litr;litre;2;7. My Day
+zlew;sink;2;7. My Day
+kran;tap;2;7. My Day
+Oszczędzaj wodę.;Save water.;2;7. My Day
+wojownik;fighter;2;7. My Day
+czas;time;2;7. My Day
+biały;white;2;7. My Day
+pisać;write;2;7. My Day
+styczeń;January;2;8. Seasons
+luty;February;2;8. Seasons
+marzec;March;2;8. Seasons
+kwiecień;April;2;8. Seasons
+maj;May;2;8. Seasons
+czerwiec;June;2;8. Seasons
+lipiec;July;2;8. Seasons
+sierpień;August;2;8. Seasons
+wrzesień;September;2;8. Seasons
+październik;October;2;8. Seasons
+listopad;November;2;8. Seasons
+grudzień;December;2;8. Seasons
+zima;winter;2;8. Seasons
+wiosna;spring;2;8. Seasons
+lato;summer;2;8. Seasons
+jesień;autumn;2;8. Seasons
+po;after;2;8. Seasons
+przed;before;2;8. Seasons
+miesiąc;month;2;8. Seasons
+roślina;plant;2;8. Seasons
+dynia;pumpkin;2;8. Seasons
+nasiono;seed;2;8. Seasons
+słonecznik;sunflower;2;8. Seasons
+Jest przed styczniem, ale po listopadzie!;It’s before January, but after November!;2;8. Seasons
+ogrodnictwo;gardening;2;8. Seasons
+rosnąć;grow;2;8. Seasons
+zrywać, zbierać;pick;2;8. Seasons
+Kiedy urosną słoneczniki?;When do the sunflowers grow tall?;2;8. Seasons
+Lubię ogrodnictwo!;I like gardening!;2;8. Seasons
+zbierać liście;collect leaves;2;8. Seasons
+zbierać muszelki;collect shells;2;8. Seasons
+pojechać na kemping;go camping;2;8. Seasons
+pojechać na narty;go skiing;2;8. Seasons
+urządzać pikniki;have picnics;2;8. Seasons
+jeździć na łyżwach;ice skate;2;8. Seasons
+malować dynie;paint pumpkins;2;8. Seasons
+zrywać kwiaty;pick flowers;2;8. Seasons
+klaskać;clap;2;8. Seasons
+Jaka jest twoja ulubiona pora roku? Lato.;What’s your favourite season? Summer.;2;8. Seasons
+Dlaczego? Ponieważ lubię jeździć na kempingi!;Why? Because I like going camping!;2;8. Seasons
+Jakie miesiące należą do jesieni?;What months are in autumn?;2;8. Seasons
+Jaka jest pogoda na jesień?;What’s the weather like in autumn?;2;8. Seasons
+Co lubisz robić na jesień?;What do you like doing in autumn?;2;8. Seasons
+kalendarz;calendar;2;8. Seasons
+cieszyć się, wznosić radosne okrzyki;cheer;2;8. Seasons
+pszczoła;bee;2;8. Seasons
+liść;leaf;2;8. Seasons
+opuszczać;leave;2;8. Seasons
+królowa;queen;2;8. Seasons
+pora roku;season;2;8. Seasons
+tydzień;week;2;8. Seasons
+wzgórze;hill;2;8. Seasons
+balon na ogrzane powietrze;hot-air balloon;2;8. Seasons
+niania;nanny;2;8. Seasons
+Ale śmieszne!;How funny!;2;8. Seasons
+łódź;boat;2;8. Seasons
+wiaderko;bucket;2;8. Seasons
+piasek;sand;2;8. Seasons
+morze;sea;2;8. Seasons
+mewa;seagull;2;8. Seasons
+muszla;shell;2;8. Seasons
+niebo;sky;2;8. Seasons
+łopatka;spade;2;8. Seasons
+rozgwiazda;starfish;2;8. Seasons
+plaża;beach;2;8. Seasons
+czysty;clean;2;8. Seasons
+bezpieczny;safe;2;8. Seasons
+próbować;try;2;8. Seasons
+Wspaniałych wakacji!;Happy summer, everyone!;2;8. Seasons

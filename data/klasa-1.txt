@@ -1,0 +1,55 @@
+# FiMova - KLASA 1 - 50 fiszek, 5 rozdzialow
+# Format: polski;angielski | alternatywa;klasa;rozdzial
+# Material demonstracyjny. Wymaga dostosowania do podrecznika szkoly.
+# UTF-8. Edytuj tylko ten plik, aby zmienic material wybranej klasy.
+
+cześć;hello | hi;1;1. Powitania i zwroty
+dzień dobry;good morning;1;1. Powitania i zwroty
+do widzenia;goodbye | bye;1;1. Powitania i zwroty
+dobranoc;good night;1;1. Powitania i zwroty
+proszę;please;1;1. Powitania i zwroty
+dziękuję;thank you | thanks;1;1. Powitania i zwroty
+przepraszam;sorry;1;1. Powitania i zwroty
+tak;yes;1;1. Powitania i zwroty
+nie;no;1;1. Powitania i zwroty
+jak masz na imię?;what's your name?;1;1. Powitania i zwroty
+czerwony;red;1;2. Kolory i liczby
+niebieski;blue;1;2. Kolory i liczby
+zielony;green;1;2. Kolory i liczby
+żółty;yellow;1;2. Kolory i liczby
+pomarańczowy;orange;1;2. Kolory i liczby
+różowy;pink;1;2. Kolory i liczby
+czarny;black;1;2. Kolory i liczby
+biały;white;1;2. Kolory i liczby
+jeden;one;1;2. Kolory i liczby
+dwa;two;1;2. Kolory i liczby
+mama;mum | mom | mother;1;3. Rodzina
+tata;dad | father;1;3. Rodzina
+siostra;sister;1;3. Rodzina
+brat;brother;1;3. Rodzina
+babcia;grandma | grandmother;1;3. Rodzina
+dziadek;grandpa | grandfather;1;3. Rodzina
+rodzina;family;1;3. Rodzina
+dziecko;child;1;3. Rodzina
+dziewczynka;girl;1;3. Rodzina
+chłopiec;boy;1;3. Rodzina
+pies;dog;1;4. Zwierzęta
+kot;cat;1;4. Zwierzęta
+ryba;fish;1;4. Zwierzęta
+ptak;bird;1;4. Zwierzęta
+krowa;cow;1;4. Zwierzęta
+świnia;pig;1;4. Zwierzęta
+koń;horse;1;4. Zwierzęta
+owca;sheep;1;4. Zwierzęta
+mysz;mouse;1;4. Zwierzęta
+żaba;frog;1;4. Zwierzęta
+książka;book;1;5. Szkoła i zabawki
+długopis;pen;1;5. Szkoła i zabawki
+ołówek;pencil;1;5. Szkoła i zabawki
+gumka;rubber | eraser;1;5. Szkoła i zabawki
+linijka;ruler;1;5. Szkoła i zabawki
+plecak;schoolbag | backpack;1;5. Szkoła i zabawki
+krzesło;chair;1;5. Szkoła i zabawki
+stół;table;1;5. Szkoła i zabawki
+piłka;ball;1;5. Szkoła i zabawki
+lalka;doll;1;5. Szkoła i zabawki
