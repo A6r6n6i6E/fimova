@@ -1,55 +1,576 @@
-# FiMova - KLASA 7 - 50 fiszek, 5 rozdzialow
-# Format: polski;angielski | alternatywa;klasa;rozdzial
-# Material demonstracyjny. Wymaga dostosowania do podrecznika szkoly.
-# UTF-8. Edytuj tylko ten plik, aby zmienic material wybranej klasy.
-
-uczciwy;honest;7;1. Charakter i emocje
-cierpliwy;patient;7;1. Charakter i emocje
-odpowiedzialny;responsible;7;1. Charakter i emocje
-hojny;generous;7;1. Charakter i emocje
-nieśmiały;shy;7;1. Charakter i emocje
-pewny siebie;confident | self-confident;7;1. Charakter i emocje
-zazdrosny;jealous;7;1. Charakter i emocje
-dumny;proud;7;1. Charakter i emocje
-zmartwiony;worried;7;1. Charakter i emocje
-rozczarowany;disappointed;7;1. Charakter i emocje
-zdać egzamin;pass an exam | pass the exam;7;2. Nauka i plany
-nie zdać egzaminu;fail an exam | fail the exam;7;2. Nauka i plany
-powtarzać materiał do egzaminu;revise for an exam | study for an exam;7;2. Nauka i plany
-robić notatki;take notes | make notes;7;2. Nauka i plany
-rozwiązać problem;solve a problem | solve the problem;7;2. Nauka i plany
-osiągnąć cel;achieve a goal | reach a goal | achieve your goal;7;2. Nauka i plany
-podjąć decyzję;make a decision;7;2. Nauka i plany
-poprawić się;improve;7;2. Nauka i plany
-starać się ze wszystkich sił;do your best | do my best;7;2. Nauka i plany
-wybrać;choose;7;2. Nauka i plany
-powieść;novel;7;3. Kultura i media
-autor;author | writer;7;3. Kultura i media
-bohater opowieści;character;7;3. Kultura i media
-publiczność;audience;7;3. Kultura i media
-wystawa;exhibition;7;3. Kultura i media
-występ;performance;7;3. Kultura i media
-recenzja;review;7;3. Kultura i media
-nagłówek;headline;7;3. Kultura i media
-reklama;advertisement | advert | ad;7;3. Kultura i media
-wiarygodny;reliable | trustworthy;7;3. Kultura i media
-zanieczyszczenie;pollution;7;4. Środowisko
-chronić środowisko;protect the environment;7;4. Środowisko
-oszczędzać wodę;save water;7;4. Środowisko
-przetwarzać odpady;recycle waste | recycle;7;4. Środowisko
-wyrzucać;throw away;7;4. Środowisko
-zagrożony gatunek;endangered species | an endangered species;7;4. Środowisko
-zmiana klimatu;climate change;7;4. Środowisko
-energia odnawialna;renewable energy;7;4. Środowisko
-plastikowa torba;plastic bag | a plastic bag;7;4. Środowisko
-sadzić drzewa;plant trees;7;4. Środowisko
-dogadywać się z;get on with | get along with;7;5. Relacje
-kłócić się z;argue with;7;5. Relacje
-przepraszać;apologise | apologize | say sorry;7;5. Relacje
-wybaczać;forgive;7;5. Relacje
-ufać;trust;7;5. Relacje
-wspierać;support;7;5. Relacje
-dzielić się;share;7;5. Relacje
-dotrzymać obietnicy;keep a promise | keep your promise;7;5. Relacje
-zapraszać;invite;7;5. Relacje
-czuć się samotnie;feel lonely;7;5. Relacje
+# FiMova - KLASA 7 - #English 2 (Jenny Dooley, Express Publishing)
+# Zrodlo: zdjecia Word List, strony 136-141; jednostki 1-30 i ramki More words.
+# Kazda jednostka ma osobny rozdzial. Kolejnosc M1-M6 zgodna z podrecznikiem.
+# Polskie tlumaczenia opracowane do cwiczenia pisowni: w ksiazce podano tylko hasla angielskie.
+# Format: polski;angielski | wariant;klasa;rozdzial
+# Sekcje Pronunciation, American English/British English i Irregular Verbs nie zostaly dostarczone dla tej ksiazki.
+# Kodowanie: UTF-8. Podmien tylko data/klasa-7.txt w repozytorium.
+pracownia plastyczna;art room;7;M1 | 01. School areas
+sala lekcyjna;classroom;7;M1 | 01. School areas
+pracownia komputerowa;computer lab;7;M1 | 01. School areas
+sala gimnastyczna;gym;7;M1 | 01. School areas
+gabinet dyrektora szkoły;headteacher's office;7;M1 | 01. School areas
+biblioteka;library;7;M1 | 01. School areas
+sala muzyczna;music room;7;M1 | 01. School areas
+gabinet pielęgniarki;nurse's office;7;M1 | 01. School areas
+plac zabaw;playground;7;M1 | 01. School areas
+korytarz szkolny;school corridor;7;M1 | 01. School areas
+pracownia przyrodnicza;science lab;7;M1 | 01. School areas
+pokój nauczycielski;staff room;7;M1 | 01. School areas
+zgadywać;guess;7;M1 | 01. School areas
+opuszczać, wychodzić;leave;7;M1 | 01. School areas
+zdejmować;take off;7;M1 | 01. School areas
+sprzątać, porządkować;tidy up;7;M1 | 01. School areas
+niezdrowy;unhealthy;7;M1 | 01. School areas
+sprzątać ze stołu;clear the table;7;M1 | 02. Chores
+kosić trawę;cut the grass;7;M1 | 02. Chores
+zmywać naczynia;do the washing-up;7;M1 | 02. Chores
+ścierać kurze z mebli;dust the furniture;7;M1 | 02. Chores
+prasować ubrania;iron the clothes;7;M1 | 02. Chores
+wkładać pranie do pralki;load the washing machine;7;M1 | 02. Chores
+ścielić łóżko;make my bed;7;M1 | 02. Chores
+myć podłogę mopem;mop the floor;7;M1 | 02. Chores
+nakrywać do stołu;set the table;7;M1 | 02. Chores
+sprzątać swój pokój;tidy my room;7;M1 | 02. Chores
+odkurzać dywany;vacuum the carpets;7;M1 | 02. Chores
+podlewać rośliny;water the plants;7;M1 | 02. Chores
+trudny;difficult;7;M1 | 02. Chores
+hałas;noise;7;M1 | 02. Chores
+po drodze;on the way;7;M1 | 02. Chores
+podnosić;pick up;7;M1 | 02. Chores
+cichy;quiet;7;M1 | 02. Chores
+broda;beard;7;M1 | 03. Appearance
+blond, jasnowłosy;blonde;7;M1 | 03. Appearance
+kręcony;curly;7;M1 | 03. Appearance
+jasny (np. o włosach);fair;7;M1 | 03. Appearance
+okulary;glasses;7;M1 | 03. Appearance
+długi;long;7;M1 | 03. Appearance
+wąsy;moustache;7;M1 | 03. Appearance
+krótki;short;7;M1 | 03. Appearance
+szczupły;slim;7;M1 | 03. Appearance
+prosty;straight;7;M1 | 03. Appearance
+wysoki;tall;7;M1 | 03. Appearance
+szczupły, chudy;thin;7;M1 | 03. Appearance
+falowany;wavy;7;M1 | 03. Appearance
+dobrze zbudowany;well-built;7;M1 | 03. Appearance
+nosić;carry;7;M1 | 03. Appearance
+każdy;each;7;M1 | 03. Appearance
+gen;gene;7;M1 | 03. Appearance
+informacja;information;7;M1 | 03. Appearance
+skóra;skin;7;M1 | 03. Appearance
+badminton;badminton;7;M1 | 04. Sports
+krykiet;cricket;7;M1 | 04. Sports
+golf;golf;7;M1 | 04. Sports
+hokej na lodzie;ice hockey;7;M1 | 04. Sports
+narciarstwo;skiing;7;M1 | 04. Sports
+pływanie;swimming;7;M1 | 04. Sports
+piłka;ball;7;M1 | 04. Sports
+kij sportowy (np. do krykieta);bat;7;M1 | 04. Sports
+kij golfowy;club;7;M1 | 04. Sports
+rękawice;gloves;7;M1 | 04. Sports
+gogle;goggles;7;M1 | 04. Sports
+kask;helmet;7;M1 | 04. Sports
+ochraniacz;pad;7;M1 | 04. Sports
+kijek narciarski;pole;7;M1 | 04. Sports
+krążek hokejowy;puck;7;M1 | 04. Sports
+rakieta (sportowa);racquet;7;M1 | 04. Sports
+lotka (do badmintona);shuttlecock;7;M1 | 04. Sports
+narta;ski;7;M1 | 04. Sports
+kij (np. hokejowy);stick;7;M1 | 04. Sports
+czepek pływacki;swimming cap;7;M1 | 04. Sports
+strój kąpielowy;swimsuit;7;M1 | 04. Sports
+zbierać;collect;7;M1 | 04. Sports
+ciemność;dark;7;M1 | 04. Sports
+trawa;grass;7;M1 | 04. Sports
+ziemia, grunt;ground;7;M1 | 04. Sports
+wzgórze;hill;7;M1 | 04. Sports
+sportowcy;sportspeople;7;M1 | 04. Sports
+wieś;village;7;M1 | 04. Sports
+odważny;brave;7;M1 | 05. Character
+ostrożny;careful;7;M1 | 05. Character
+miły, życzliwy;kind;7;M1 | 05. Character
+leniwy;lazy;7;M1 | 05. Character
+nieporządny;messy;7;M1 | 05. Character
+hałaśliwy;noisy;7;M1 | 05. Character
+cierpliwy;patient;7;M1 | 05. Character
+cichy, spokojny;quiet;7;M1 | 05. Character
+poważny;serious;7;M1 | 05. Character
+zgadzać się;agree;7;M1 | 05. Character
+znakomicie, świetnie;brilliantly;7;M1 | 05. Character
+działalność charytatywna;charity;7;M1 | 05. Character
+zbierać;collect;7;M1 | 05. Character
+głodny;hungry;7;M1 | 05. Character
+powód;reason;7;M1 | 05. Character
+kupować pamiątki;buy souvenirs;7;M2 | 06. Holiday activities I
+jeździć na rowerze;go cycling;7;M2 | 06. Holiday activities I
+wybrać się na wycieczkę łodzią;go on a boat trip;7;M2 | 06. Holiday activities I
+wybrać się na zwiedzanie;go on a tour;7;M2 | 06. Holiday activities I
+zwiedzać;go sightseeing;7;M2 | 06. Holiday activities I
+nurkować z rurką;go snorkelling;7;M2 | 06. Holiday activities I
+uprawiać windsurfing;go windsurfing;7;M2 | 06. Holiday activities I
+próbować lokalnych potraw;try local dishes;7;M2 | 06. Holiday activities I
+No dalej!, Daj spokój!;Oh, come on;7;M2 | 06. Holiday activities I
+dobrze się bawić;have a good time;7;M2 | 06. Holiday activities I
+tęsknić (za kimś), brakować;miss;7;M2 | 06. Holiday activities I
+część;part;7;M2 | 06. Holiday activities I
+właściwy, prawidłowy;right;7;M2 | 06. Holiday activities I
+wysyłać;send;7;M2 | 06. Holiday activities I
+budować zamek z piasku;build a sandcastle;7;M2 | 07. Holiday activities II
+puszczać latawiec;fly a kite;7;M2 | 07. Holiday activities II
+jeździć na łyżwach;go ice skating;7;M2 | 07. Holiday activities II
+pływać kajakiem;go kayaking;7;M2 | 07. Holiday activities II
+wybrać się w podróż samochodem;go on a road trip;7;M2 | 07. Holiday activities II
+jeździć na rolkach;go rollerblading;7;M2 | 07. Holiday activities II
+jeździć na snowboardzie;go snowboarding;7;M2 | 07. Holiday activities II
+jeździć na osiołku;ride a donkey;7;M2 | 07. Holiday activities II
+sam, samotny;alone;7;M2 | 07. Holiday activities II
+wierzyć w siebie;believe in myself;7;M2 | 07. Holiday activities II
+poddawać się;give up;7;M2 | 07. Holiday activities II
+przyroda;nature;7;M2 | 07. Holiday activities II
+szanować;respect;7;M2 | 07. Holiday activities II
+gwiazda;star;7;M2 | 07. Holiday activities II
+burza;storm;7;M2 | 07. Holiday activities II
+apteczka pierwszej pomocy;first aid kit;7;M2 | 08. Holiday equipment
+nóż;knife;7;M2 | 08. Holiday equipment
+zapalniczka;lighter;7;M2 | 08. Holiday equipment
+mapa;map;7;M2 | 08. Holiday equipment
+zapałka;match;7;M2 | 08. Holiday equipment
+lina;rope;7;M2 | 08. Holiday equipment
+latarka;torch;7;M2 | 08. Holiday equipment
+gwizdek;whistle;7;M2 | 08. Holiday equipment
+jagoda, owoc jagodowy;berry;7;M2 | 08. Holiday equipment
+ptak;bird;7;M2 | 08. Holiday equipment
+most;bridge;7;M2 | 08. Holiday equipment
+odkrywać, badać;explore;7;M2 | 08. Holiday equipment
+szukać;look for;7;M2 | 08. Holiday equipment
+zaginiony, brakujący;missing;7;M2 | 08. Holiday equipment
+uważać, zwracać uwagę;pay attention;7;M2 | 08. Holiday equipment
+uświadamiać sobie;realise;7;M2 | 08. Holiday equipment
+świecić;shine;7;M2 | 08. Holiday equipment
+prowadzić (pojazd);drive;7;M2 | 09. Transport verbs
+latać;fly;7;M2 | 09. Transport verbs
+wysiadać (z pojazdu);get off;7;M2 | 09. Transport verbs
+wsiadać (do pojazdu);get on;7;M2 | 09. Transport verbs
+wynajmować;hire;7;M2 | 09. Transport verbs
+lądować;land;7;M2 | 09. Transport verbs
+spóźnić się na (środek transportu);miss;7;M2 | 09. Transport verbs
+jeździć (np. na rowerze);ride;7;M2 | 09. Transport verbs
+wiosłować;row;7;M2 | 09. Transport verbs
+żeglować;sail;7;M2 | 09. Transport verbs
+jechać (pociągiem, taksówką itp.);take a train | take a taxi | take (a train/taxi, etc);7;M2 | 09. Transport verbs
+startować (o samolocie);take off;7;M2 | 09. Transport verbs
+rozbić się, zderzyć się;crash;7;M2 | 09. Transport verbs
+tworzyć;create;7;M2 | 09. Transport verbs
+poddawać się;give up;7;M2 | 09. Transport verbs
+wynaleźć;invent;7;M2 | 09. Transport verbs
+prowadzić firmę;run a business;7;M2 | 09. Transport verbs
+odnieść sukces;succeed;7;M2 | 09. Transport verbs
+zdezorientowany;confused;7;M2 | 10. Feelings
+przestraszony;frightened;7;M2 | 10. Feelings
+zadowolony;glad;7;M2 | 10. Feelings
+zazdrosny;jealous;7;M2 | 10. Feelings
+zadowolony, usatysfakcjonowany;pleased;7;M2 | 10. Feelings
+dumny;proud;7;M2 | 10. Feelings
+zrelaksowany;relaxed;7;M2 | 10. Feelings
+zdenerwowany, przygnębiony;upset;7;M2 | 10. Feelings
+złapać;catch;7;M2 | 10. Feelings
+błąd;mistake;7;M2 | 10. Feelings
+przeziębienie;a cold;7;M3 | 11. Illnesses
+kaszel;a cough;7;M3 | 11. Illnesses
+ból głowy;a headache;7;M3 | 11. Illnesses
+katar;a runny nose;7;M3 | 11. Illnesses
+ból gardła;a sore throat;7;M3 | 11. Illnesses
+ból brzucha;a stomach ache;7;M3 | 11. Illnesses
+gorączka;a temperature | fever | a fever;7;M3 | 11. Illnesses
+ból ucha;an earache;7;M3 | 11. Illnesses
+ból zęba;toothache;7;M3 | 11. Illnesses
+chory;ill;7;M3 | 11. Illnesses
+lekarstwo;medicine;7;M3 | 11. Illnesses
+poważny;serious;7;M3 | 11. Illnesses
+chory;sick;7;M3 | 11. Illnesses
+trzymać się z daleka;stay away;7;M3 | 11. Illnesses
+objawy;symptoms;7;M3 | 11. Illnesses
+uderzyć;bang;7;M3 | 12. Injuries
+złamać;break;7;M3 | 12. Injuries
+oparzyć;burn;7;M3 | 12. Injuries
+skaleczyć;cut;7;M3 | 12. Injuries
+skręcić (np. kostkę);sprain;7;M3 | 12. Injuries
+skręcić, wykręcić;twist;7;M3 | 12. Injuries
+kostka (u nogi);ankle;7;M3 | 12. Injuries
+palec (u ręki);finger;7;M3 | 12. Injuries
+dłoń;hand;7;M3 | 12. Injuries
+noga;leg;7;M3 | 12. Injuries
+nadgarstek;wrist;7;M3 | 12. Injuries
+wypadek;accident;7;M3 | 12. Injuries
+bandaż;bandage;7;M3 | 12. Injuries
+koncentrować się;concentrate;7;M3 | 12. Injuries
+dekoracje, ozdoby;decorations;7;M3 | 12. Injuries
+klej;glue;7;M3 | 12. Injuries
+wieszać;hang up;7;M3 | 12. Injuries
+głupi, niemądry;silly;7;M3 | 12. Injuries
+drabina rozstawna;stepladder;7;M3 | 12. Injuries
+zdejmować;take off;7;M3 | 12. Injuries
+myć zęby;brush your teeth;7;M3 | 13. Personal hygiene
+zakrywać usta;cover your mouth;7;M3 | 13. Personal hygiene
+wycierać ręce;dry your hands;7;M3 | 13. Personal hygiene
+utrzymywać skaleczenia w czystości;keep cuts clean;7;M3 | 13. Personal hygiene
+dzielić się rzeczami;share things;7;M3 | 13. Personal hygiene
+zostawać w domu;stay home;7;M3 | 13. Personal hygiene
+brać prysznic;take a shower;7;M3 | 13. Personal hygiene
+dotykać twarzy;touch your face;7;M3 | 13. Personal hygiene
+myć ręce;wash your hands;7;M3 | 13. Personal hygiene
+nosić czyste ubrania;wear clean clothes;7;M3 | 13. Personal hygiene
+bakterie;bacteria;7;M3 | 13. Personal hygiene
+szmatka, ściereczka;cloth;7;M3 | 13. Personal hygiene
+klamka;door handle;7;M3 | 13. Personal hygiene
+zarazek;germ;7;M3 | 13. Personal hygiene
+włącznik światła;light switch;7;M3 | 13. Personal hygiene
+przekazywać coś sobie nawzajem;pass (sth) around | pass something around;7;M3 | 13. Personal hygiene
+podnosić;pick up;7;M3 | 13. Personal hygiene
+malutki;tiny;7;M3 | 13. Personal hygiene
+wózek;trolley;7;M3 | 13. Personal hygiene
+wycierać;wipe;7;M3 | 13. Personal hygiene
+awokado;avocado;7;M3 | 14. Food
+borówki;blueberries;7;M3 | 14. Food
+brokuły;broccoli;7;M3 | 14. Food
+ugotowany;cooked;7;M3 | 14. Food
+świeży;fresh;7;M3 | 14. Food
+czosnek;garlic;7;M3 | 14. Food
+winogrona;grapes;7;M3 | 14. Food
+zielony groszek;green peas;7;M3 | 14. Food
+grillowany;grilled;7;M3 | 14. Food
+ananas;pineapple;7;M3 | 14. Food
+rodzynka;raisin;7;M3 | 14. Food
+surowy;raw;7;M3 | 14. Food
+łosoś;salmon;7;M3 | 14. Food
+krewetka;shrimp;7;M3 | 14. Food
+tuńczyk;tuna;7;M3 | 14. Food
+indyk;turkey;7;M3 | 14. Food
+arbuz;watermelon;7;M3 | 14. Food
+kąpiel;bath;7;M3 | 14. Food
+produkty mleczne;dairy products;7;M3 | 14. Food
+uszkadzać;damage;7;M3 | 14. Food
+ćwiczenia, aktywność fizyczna;exercise;7;M3 | 14. Food
+futro, sierść;fur;7;M3 | 14. Food
+paznokieć;nail;7;M3 | 14. Food
+wybielacz;bleach;7;M3 | 15. Accidents at home
+upuścić;drop;7;M3 | 15. Accidents at home
+spaść ze schodów;fall down (stairs) | fall down stairs;7;M3 | 15. Accidents at home
+spaść z drabiny;fall off (ladder) | fall off a ladder;7;M3 | 15. Accidents at home
+opuszczać, wychodzić;leave;7;M3 | 15. Accidents at home
+poślizgnąć się;slip;7;M3 | 15. Accidents at home
+wzniecić ogień;start a fire;7;M3 | 15. Accidents at home
+potknąć się o coś;trip over sth;7;M3 | 15. Accidents at home
+mokry;wet;7;M3 | 15. Accidents at home
+w zasięgu dziecka;within child's reach;7;M3 | 15. Accidents at home
+frytki;chips;7;M3 | 15. Accidents at home
+koc gaśniczy;fire blanket;7;M3 | 15. Accidents at home
+zgasnąć (o ogniu);go out (of fire) | go out;7;M3 | 15. Accidents at home
+chwycić;grab;7;M3 | 15. Accidents at home
+patelnia;pan;7;M3 | 15. Accidents at home
+bawełna;cotton;7;M4 | 16. Materials
+dżins, materiał dżinsowy;denim;7;M4 | 16. Materials
+skóra;leather;7;M4 | 16. Materials
+len;linen;7;M4 | 16. Materials
+nylon;nylon;7;M4 | 16. Materials
+plastik, tworzywo sztuczne;plastic;7;M4 | 16. Materials
+guma;rubber;7;M4 | 16. Materials
+jedwab;silk;7;M4 | 16. Materials
+aksamit;velvet;7;M4 | 16. Materials
+wełniany;woollen;7;M4 | 16. Materials
+pasek;belt;7;M4 | 16. Materials
+kurtka;jacket;7;M4 | 16. Materials
+krawat;tie;7;M4 | 16. Materials
+kalosze;wellies;7;M4 | 16. Materials
+sklep charytatywny;charity shop;7;M4 | 16. Materials
+działalność charytatywna;charity;7;M4 | 16. Materials
+przekazywać na cele charytatywne;donate;7;M4 | 16. Materials
+oddawać (za darmo);give away;7;M4 | 16. Materials
+używany, z drugiej ręki;second-hand;7;M4 | 16. Materials
+sprzedawać;sell;7;M4 | 16. Materials
+brzydki;ugly;7;M4 | 16. Materials
+zbudować kompostownik;build a compost bin;7;M4 | 17. Green activities
+wspólnie dojeżdżać samochodem;carpool;7;M4 | 17. Green activities
+przekazywać na cele charytatywne;donate;7;M4 | 17. Green activities
+zbierać śmieci;pick up (litter) | pick up litter;7;M4 | 17. Green activities
+poddawać recyklingowi;recycle;7;M4 | 17. Green activities
+wyłączać (światła, komputery itp.);switch off (lights/computers, etc) | switch off the lights;7;M4 | 17. Green activities
+używać własnych toreb na zakupy;use your own shopping bags;7;M4 | 17. Green activities
+jeździć na rowerze;cycle;7;M4 | 17. Green activities
+styl życia;lifestyle;7;M4 | 17. Green activities
+podnosić;lift;7;M4 | 17. Green activities
+północ;midnight;7;M4 | 17. Green activities
+obietnica;promise;7;M4 | 17. Green activities
+transport publiczny;public transport;7;M4 | 17. Green activities
+oszczędzać, ratować;save;7;M4 | 17. Green activities
+nakrętka od butelki;bottle top;7;M4 | 18. Recycling materials
+kartonowe pudełko;cardboard box;7;M4 | 18. Recycling materials
+pudełko po płatkach śniadaniowych;cereal box;7;M4 | 18. Recycling materials
+tacka na jedzenie;food tray;7;M4 | 18. Recycling materials
+szkło;glass;7;M4 | 18. Recycling materials
+słoik po dżemie;jam jar;7;M4 | 18. Recycling materials
+czasopismo;magazine;7;M4 | 18. Recycling materials
+metal;metal;7;M4 | 18. Recycling materials
+gazeta;newspaper;7;M4 | 18. Recycling materials
+puszka po farbie;paint tin;7;M4 | 18. Recycling materials
+papier;paper;7;M4 | 18. Recycling materials
+plastik;plastic;7;M4 | 18. Recycling materials
+puszka po napoju gazowanym;soda can;7;M4 | 18. Recycling materials
+wazon;vase;7;M4 | 18. Recycling materials
+kubeczek po jogurcie;yoghurt pot;7;M4 | 18. Recycling materials
+przeciętny;average;7;M4 | 18. Recycling materials
+kosz (na śmieci);bin;7;M4 | 18. Recycling materials
+ziemia, grunt;ground;7;M4 | 18. Recycling materials
+zanieczyszczenie;pollution;7;M4 | 18. Recycling materials
+produkt;product;7;M4 | 18. Recycling materials
+śmieci;rubbish;7;M4 | 18. Recycling materials
+rozkładać coś na części;take (sth) apart | take something apart;7;M4 | 18. Recycling materials
+wyrzucać;throw away;7;M4 | 18. Recycling materials
+zamieniać w;turn into;7;M4 | 18. Recycling materials
+goryl;gorilla;7;M4 | 19. Endangered animals
+łuskowiec;pangolin;7;M4 | 19. Endangered animals
+papuga żako;African grey parrot;7;M4 | 19. Endangered animals
+nosorożec;rhino;7;M4 | 19. Endangered animals
+żółw morski;sea turtle;7;M4 | 19. Endangered animals
+słoń afrykański;African elephant;7;M4 | 19. Endangered animals
+dziób;beak;7;M4 | 19. Endangered animals
+pazur;claw;7;M4 | 19. Endangered animals
+pióro;feather;7;M4 | 19. Endangered animals
+futro, sierść;fur;7;M4 | 19. Endangered animals
+kopyto;hoof;7;M4 | 19. Endangered animals
+róg;horn;7;M4 | 19. Endangered animals
+łapa;paw;7;M4 | 19. Endangered animals
+łuski;scales;7;M4 | 19. Endangered animals
+skorupa;shell;7;M4 | 19. Endangered animals
+trąba (słonia);trunk;7;M4 | 19. Endangered animals
+kieł;tusk;7;M4 | 19. Endangered animals
+wąsy (zwierzęcia);whiskers;7;M4 | 19. Endangered animals
+zagrożony wyginięciem;endangered;7;M4 | 19. Endangered animals
+samica, żeński;female;7;M4 | 19. Endangered animals
+sieć rybacka;fishing net;7;M4 | 19. Endangered animals
+polować;hunt;7;M4 | 19. Endangered animals
+myśliwy;hunter;7;M4 | 19. Endangered animals
+na wolności;in the wild;7;M4 | 19. Endangered animals
+kość słoniowa;ivory;7;M4 | 19. Endangered animals
+meduza;jellyfish;7;M4 | 19. Endangered animals
+biżuteria;jewellery;7;M4 | 19. Endangered animals
+zabijać;kill;7;M4 | 19. Endangered animals
+składać jaja;lay eggs;7;M4 | 19. Endangered animals
+dywanik;rug;7;M4 | 19. Endangered animals
+pułapka;trap;7;M4 | 19. Endangered animals
+szukać gniazd;look for nests;7;M4 | 20. Eco-friendly activities
+brać udział w sprzątaniu plaż;participate in beach clean-ups;7;M4 | 20. Eco-friendly activities
+patrolować plaże;patrol beaches;7;M4 | 20. Eco-friendly activities
+sadzić drzewa;plant trees;7;M4 | 20. Eco-friendly activities
+ratować zwierzęta;rescue animals;7;M4 | 20. Eco-friendly activities
+pracować na gospodarstwie ekologicznym;work on an organic farm;7;M4 | 20. Eco-friendly activities
+bambus;bamboo;7;M4 | 20. Eco-friendly activities
+rezerwować;book;7;M4 | 20. Eco-friendly activities
+chronić, oszczędzać;conserve;7;M4 | 20. Eco-friendly activities
+przyjazny środowisku;eco-friendly;7;M4 | 20. Eco-friendly activities
+blender;blender;7;M5 | 21. Appliances
+kuchenka;cooker;7;M5 | 21. Appliances
+zmywarka;dishwasher;7;M5 | 21. Appliances
+lodówka;fridge;7;M5 | 21. Appliances
+żelazko;iron;7;M5 | 21. Appliances
+czajnik;kettle;7;M5 | 21. Appliances
+kuchenka mikrofalowa;microwave;7;M5 | 21. Appliances
+mikser;mixer;7;M5 | 21. Appliances
+piekarnik;oven;7;M5 | 21. Appliances
+toster;toaster;7;M5 | 21. Appliances
+odkurzacz;vacuum cleaner;7;M5 | 21. Appliances
+pralka;washing machine;7;M5 | 21. Appliances
+piec;bake;7;M5 | 21. Appliances
+gotować (we wrzątku);boil;7;M5 | 21. Appliances
+gotować;cook;7;M5 | 21. Appliances
+podgrzewać;heat up;7;M5 | 21. Appliances
+prasować;iron;7;M5 | 21. Appliances
+utrzymywać jedzenie w chłodzie;keep (food cool) | keep food cool;7;M5 | 21. Appliances
+mieszać;mix;7;M5 | 21. Appliances
+opiekać chleb;toast (bread) | toast bread;7;M5 | 21. Appliances
+odkurzać;vacuum;7;M5 | 21. Appliances
+myć, prać;wash;7;M5 | 21. Appliances
+aplikacja;app;7;M5 | 21. Appliances
+kontrolować;control;7;M5 | 21. Appliances
+czekać, zaczekać;hold on;7;M5 | 21. Appliances
+włącznik światła;light switch;7;M5 | 21. Appliances
+punktualnie;on time;7;M5 | 21. Appliances
+włączać;switch on;7;M5 | 21. Appliances
+włączać;turn on;7;M5 | 21. Appliances
+budzik;alarm clock;7;M5 | 22. Gadgets
+aparat cyfrowy;digital camera;7;M5 | 22. Gadgets
+szczoteczka elektryczna;electric toothbrush;7;M5 | 22. Gadgets
+konsola do gier;games console;7;M5 | 22. Gadgets
+suszarka do włosów;hairdryer;7;M5 | 22. Gadgets
+odtwarzacz MP3;MP3 player;7;M5 | 22. Gadgets
+ładowarka do telefonu;phone charger;7;M5 | 22. Gadgets
+pilot (do urządzenia);remote control;7;M5 | 22. Gadgets
+wentylator kolumnowy;tower fan;7;M5 | 22. Gadgets
+kamera wideo;video camera;7;M5 | 22. Gadgets
+eksperyment;experiment;7;M5 | 22. Gadgets
+ucichnąć, zamilknąć;go silent;7;M5 | 22. Gadgets
+góra lodowa;iceberg;7;M5 | 22. Gadgets
+wynalazca;inventor;7;M5 | 22. Gadgets
+rozświetlić, zapalić się;light up;7;M5 | 22. Gadgets
+na pokładzie;on board;7;M5 | 22. Gadgets
+operator;operator;7;M5 | 22. Gadgets
+fala radiowa;radio wave;7;M5 | 22. Gadgets
+ratować;rescue;7;M5 | 22. Gadgets
+badania naukowe;research;7;M5 | 22. Gadgets
+szacunek;respect;7;M5 | 22. Gadgets
+sygnał;signal;7;M5 | 22. Gadgets
+tonąć;sink;7;M5 | 22. Gadgets
+dostarczać, zaopatrywać;supply;7;M5 | 22. Gadgets
+zewnętrzny dysk twardy;external hard drive;7;M5 | 23. Computer parts
+klawiatura;keyboard;7;M5 | 23. Computer parts
+mysz (komputerowa);mouse;7;M5 | 23. Computer parts
+drukarka;printer;7;M5 | 23. Computer parts
+router;router;7;M5 | 23. Computer parts
+ekran;screen;7;M5 | 23. Computer parts
+głośniki;speakers;7;M5 | 23. Computer parts
+obudowa komputera (wieża);tower;7;M5 | 23. Computer parts
+pamięć USB, pendrive;USB stick;7;M5 | 23. Computer parts
+kamerka internetowa;webcam;7;M5 | 23. Computer parts
+klikać na;click on;7;M5 | 23. Computer parts
+łączyć, podłączać;connect;7;M5 | 23. Computer parts
+trzymać;hold;7;M5 | 23. Computer parts
+drukować;print;7;M5 | 23. Computer parts
+zapisywać;save;7;M5 | 23. Computer parts
+pisać na klawiaturze;type;7;M5 | 23. Computer parts
+mózg;brain;7;M5 | 23. Computer parts
+ukazać się, wyjść;come out;7;M5 | 23. Computer parts
+oprócz, z wyjątkiem;except;7;M5 | 23. Computer parts
+dane wejściowe;input;7;M5 | 23. Computer parts
+pamięć;memory;7;M5 | 23. Computer parts
+dane wyjściowe;output;7;M5 | 23. Computer parts
+naciskać;press;7;M5 | 23. Computer parts
+przetwarzać;process;7;M5 | 23. Computer parts
+programista;programmer;7;M5 | 23. Computer parts
+przechowywać;store;7;M5 | 23. Computer parts
+drukarka 3D;3D printer;7;M5 | 24. Hi-tech gadgets in classrooms
+słuchawki;headphones;7;M5 | 24. Hi-tech gadgets in classrooms
+tablica interaktywna;IWB;7;M5 | 24. Hi-tech gadgets in classrooms
+kserokopiarka;photocopier;7;M5 | 24. Hi-tech gadgets in classrooms
+projektor;projector;7;M5 | 24. Hi-tech gadgets in classrooms
+skaner;scanner;7;M5 | 24. Hi-tech gadgets in classrooms
+tablet;tablet;7;M5 | 24. Hi-tech gadgets in classrooms
+gogle do rzeczywistości wirtualnej;virtual reality headset;7;M5 | 24. Hi-tech gadgets in classrooms
+ocena szkolna;grade;7;M5 | 24. Hi-tech gadgets in classrooms
+przygotowywać;prepare;7;M5 | 24. Hi-tech gadgets in classrooms
+pchać, naciskać;push;7;M5 | 24. Hi-tech gadgets in classrooms
+rysik;stylus;7;M5 | 24. Hi-tech gadgets in classrooms
+wózek;trolley;7;M5 | 24. Hi-tech gadgets in classrooms
+astronauta;astronaut;7;M5 | 25. Jobs
+budowniczy, pracownik budowlany;builder;7;M5 | 25. Jobs
+biznesmen / bizneswoman;businessman | businesswoman;7;M5 | 25. Jobs
+programista komputerowy;computer programmer;7;M5 | 25. Jobs
+strażak;firefighter;7;M5 | 25. Jobs
+dziennikarz;journalist;7;M5 | 25. Jobs
+hydraulik;plumber;7;M5 | 25. Jobs
+sekretarz, sekretarka;secretary;7;M5 | 25. Jobs
+kelner / kelnerka;waiter | waitress;7;M5 | 25. Jobs
+youtuber, twórca internetowy;YouTuber;7;M5 | 25. Jobs
+odbierać telefon;answer (phone) | answer the phone;7;M5 | 25. Jobs
+budować;build;7;M5 | 25. Jobs
+tworzyć;create;7;M5 | 25. Jobs
+dowiadywać się, odkrywać;find out;7;M5 | 25. Jobs
+naprawiać;fix;7;M5 | 25. Jobs
+gasić (ogień);put out;7;M5 | 25. Jobs
+prowadzić firmę;run (a company) | run a company;7;M5 | 25. Jobs
+obsługiwać, podawać;serve;7;M5 | 25. Jobs
+przesyłać do internetu;upload;7;M5 | 25. Jobs
+pracować;work;7;M5 | 25. Jobs
+pisać;write;7;M5 | 25. Jobs
+gra przygodowa;adventure game;7;M5 | 25. Jobs
+uroczy;cute;7;M5 | 25. Jobs
+szminka;lipstick;7;M5 | 25. Jobs
+główny bohater;main character;7;M5 | 25. Jobs
+pilot;pilot;7;M5 | 25. Jobs
+umiejętność;skill;7;M5 | 25. Jobs
+uczestniczyć w koncercie;attend a concert;7;M6 | 26. Festival activities
+tańczyć do muzyki tradycyjnej;dance to traditional music;7;M6 | 26. Festival activities
+malować sobie twarz;paint your face;7;M6 | 26. Festival activities
+występować na scenie;perform on stage;7;M6 | 26. Festival activities
+odpalać fajerwerki;let off fireworks;7;M6 | 26. Festival activities
+brać udział w konkursach;take part in competitions;7;M6 | 26. Festival activities
+oglądać paradę uliczną;watch a street parade;7;M6 | 26. Festival activities
+nosić tradycyjne stroje;wear traditional costumes;7;M6 | 26. Festival activities
+zakwaterowanie;accommodation;7;M6 | 26. Festival activities
+sztuki piękne;arts;7;M6 | 26. Festival activities
+zespół muzyczny;band;7;M6 | 26. Festival activities
+rezerwować;book;7;M6 | 26. Festival activities
+kultura;culture;7;M6 | 26. Festival activities
+daleko;far away;7;M6 | 26. Festival activities
+w internecie;online;7;M6 | 26. Festival activities
+organizować;organise;7;M6 | 26. Festival activities
+występować;perform;7;M6 | 26. Festival activities
+odbywać się;take place;7;M6 | 26. Festival activities
+namiot;tent;7;M6 | 26. Festival activities
+bilet;ticket;7;M6 | 26. Festival activities
+film akcji;action film;7;M6 | 27. Types of films
+film przygodowy;adventure film;7;M6 | 27. Types of films
+film animowany;animated film;7;M6 | 27. Types of films
+komedia;comedy;7;M6 | 27. Types of films
+film fantasy;fantasy film;7;M6 | 27. Types of films
+horror;horror film;7;M6 | 27. Types of films
+film science fiction;science-fiction film;7;M6 | 27. Types of films
+thriller;thriller;7;M6 | 27. Types of films
+western;western;7;M6 | 27. Types of films
+reżyserować;direct;7;M6 | 27. Types of films
+zakończenie;ending;7;M6 | 27. Types of films
+olbrzym;giant;7;M6 | 27. Types of films
+polecać;recommend;7;M6 | 27. Types of films
+całkowita kontrola;total control;7;M6 | 27. Types of films
+wiolonczela;cello;7;M6 | 28. Musical instruments
+instrument dęty blaszany;brass instrument;7;M6 | 28. Musical instruments
+perkusja;drums;7;M6 | 28. Musical instruments
+gitara elektryczna;electric guitar;7;M6 | 28. Musical instruments
+flet;flute;7;M6 | 28. Musical instruments
+pianino, fortepian;piano;7;M6 | 28. Musical instruments
+instrument perkusyjny;percussion instrument;7;M6 | 28. Musical instruments
+saksofon;saxophone;7;M6 | 28. Musical instruments
+instrument strunowy;string instrument;7;M6 | 28. Musical instruments
+trąbka;trumpet;7;M6 | 28. Musical instruments
+skrzypce;violin;7;M6 | 28. Musical instruments
+instrument dęty drewniany;woodwind instrument;7;M6 | 28. Musical instruments
+tło;background;7;M6 | 28. Musical instruments
+przerażający, upiorny;creepy;7;M6 | 28. Musical instruments
+być pełnym (czegoś);be full of;7;M6 | 28. Musical instruments
+scena (w filmie);scene;7;M6 | 28. Musical instruments
+styl;style;7;M6 | 28. Musical instruments
+melodia;tune;7;M6 | 28. Musical instruments
+włamanie;burglary;7;M6 | 29. Minor crimes
+kradzież samochodu;car theft;7;M6 | 29. Minor crimes
+przejeżdżanie na czerwonym świetle;going through a red light;7;M6 | 29. Minor crimes
+rabunek;robbery;7;M6 | 29. Minor crimes
+kradzież sklepowa;shoplifting;7;M6 | 29. Minor crimes
+przekraczanie dozwolonej prędkości;speeding;7;M6 | 29. Minor crimes
+wskazówka, poszlaka;clue;7;M6 | 29. Minor crimes
+przestępstwo;crime;7;M6 | 29. Minor crimes
+dekorować;decorate;7;M6 | 29. Minor crimes
+gwiazda filmowa;film star;7;M6 | 29. Minor crimes
+zgadywać;guess;7;M6 | 29. Minor crimes
+zaproszenie;invitation;7;M6 | 29. Minor crimes
+Oscar (nagroda filmowa);Oscar;7;M6 | 29. Minor crimes
+nagroda;prize;7;M6 | 29. Minor crimes
+rozwiązywać;solve;7;M6 | 29. Minor crimes
+kraść;steal;7;M6 | 29. Minor crimes
+temat, motyw przewodni;theme;7;M6 | 29. Minor crimes
+kreskówka, film animowany;cartoon;7;M6 | 30. TV Shows
+program kulinarny;cookery show;7;M6 | 30. TV Shows
+film dokumentalny;documentary;7;M6 | 30. TV Shows
+teleturniej;quiz show;7;M6 | 30. TV Shows
+program typu reality show;reality show;7;M6 | 30. TV Shows
+serial komediowy;sitcom;7;M6 | 30. TV Shows
+program sportowy;sports programme;7;M6 | 30. TV Shows
+wiadomości;the news;7;M6 | 30. TV Shows
+grać (rolę), występować;act;7;M6 | 30. TV Shows
+być opartym na;be based on;7;M6 | 30. TV Shows
+ścigać;chase;7;M6 | 30. TV Shows
+okropny;horrible;7;M6 | 30. TV Shows
+królestwo;kingdom;7;M6 | 30. TV Shows
+książę;prince;7;M6 | 30. TV Shows
+opowieść, bajka;tale;7;M6 | 30. TV Shows
+nastolatek w wieku około 10–12 lat;tween;7;M6 | 30. TV Shows
+nieszczęśliwy, pechowy;unfortunate;7;M6 | 30. TV Shows
+rozwiązać, rozpracować;work out;7;M6 | 30. TV Shows
