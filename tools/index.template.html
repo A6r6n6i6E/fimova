@@ -110,6 +110,18 @@
 
   <div id="toast" class="toast" role="status" hidden></div>
 
+  <!-- Compact milestone celebration; the correct answer is not overwritten. -->
+  <dialog id="reward-dialog" class="reward-dialog" aria-labelledby="reward-name" aria-describedby="reward-progress">
+    <div class="reward-popup">
+      <p class="reward-kicker">Nowa nagroda!</p>
+      <div id="reward-icon" class="reward-popup-icon" aria-hidden="true">⭐</div>
+      <h2 id="reward-name">Gwiazdka</h2>
+      <p id="reward-progress" class="reward-popup-message">Brawo! Osiągnięty kolejny poziom.</p>
+      <p id="reward-scope" class="reward-popup-scope"></p>
+      <button id="reward-continue" class="button button-primary wide" type="button">Super! Dalej <span aria-hidden="true">→</span></button>
+    </div>
+  </dialog>
+
   <dialog id="options-dialog" aria-labelledby="options-title">
     <div class="dialog-header">
       <h2 id="options-title">Opcje i pomoc</h2>
@@ -134,7 +146,7 @@
 
       <details class="teacher-details">
         <summary>Baza słówek i informacje dla nauczyciela</summary>
-        <p>Startowy zestaw jest przykładowy, a nie przypisany do konkretnego podręcznika. Podział na klasy jest orientacyjny.</p>
+        <p>Klasy 2, 4 i 7 mogą zawierać słownictwo opracowane na podstawie podręczników; pozostałe klasy mogą mieć zestawy demonstracyjne. Sprawdź zawartość plików TXT przed zadaniem nauki.</p>
         <p>Wspólną bazę zmieniasz w <code>data/klasa-1.txt</code> … <code>data/klasa-8.txt</code> w projekcie. Import w aplikacji dodaje słówka tylko na tym urządzeniu.</p>
         <button id="txt-export" class="option-button" type="button"><svg class="icon"><use href="#i-download"/></svg> Pobierz całą bazę TXT</button>
         <button id="remove-extra" class="text-button danger" type="button">Usuń słówka dodane na tym urządzeniu</button>
@@ -142,7 +154,7 @@
 
       <div class="school-about">
         <img src="./assets/finova-school.png" width="2048" height="396" alt="FiNova — logo szkoły">
-        <p>FiMova <strong>1.4</strong> · <span id="dataset-count">1254</span> słówek<br><span id="build-label"></span></p>
+        <p>FiMova <strong>1.5</strong> · <span id="dataset-count">…</span> słówek<br><span id="build-label"></span></p>
       </div>
       <p id="connection-status" class="small muted"></p>
       <button id="check-update" class="text-button" type="button">Sprawdź aktualizację</button>

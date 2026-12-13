@@ -98,6 +98,22 @@
     return { badge: final, message };
   }
 
+  function showMilestone(milestone) {
+    $("reward-icon").textContent = milestone.badge.icon;
+    $("reward-name").textContent = milestone.badge.label;
+    $("reward-progress").textContent = milestone.message;
+    $("reward-scope").textContent = scopeTitle();
+    const modal = $("reward-dialog");
+    if (!modal.open) modal.showModal();
+    $("reward-continue").focus({ preventScroll: true });
+  }
+  $("reward-continue").addEventListener("click", () => {
+    $("reward-dialog").close();
+    // Only the celebration button moves to the next card. Escape/back closes
+    // the modal and leaves the answer available for the learner to read.
+    if (mode === "feedback") nextQuestion(true);
+  });
+
   function updateProgress() {
     const s = C.stats(scope, state);
     $("learned-count").textContent = `${s.done} z ${s.total}`;
@@ -170,23 +186,25 @@
     $("answer").blur();
     $("answer-zone").hidden = $("skip").hidden = true;
     $("feedback").hidden = false;
-    $("feedback").classList.remove("reward-reached");
     $("study-card").classList.add("answered", ok ? "good" : "retry");
     $("feedback-mark").textContent = ok ? "✓" : "↻";
     $("feedback-title").textContent = ok ? "Świetnie! Już umiesz." : "Zapamiętaj:";
     $("correct-answer").textContent = ok ? value.trim().replace(/\s+/g, " ") : current.en;
     $("feedback-note").textContent = ok ? "To słówko nie wróci do tej puli." : "To słówko wróci do powtórki.";
-    if (ok) {
-      const milestone = milestoneAnnouncement(before, after);
-      if (milestone) {
-        $("feedback").classList.add("reward-reached");
-        $("feedback-title").textContent = `${milestone.badge.icon} ${milestone.badge.label}!`;
-        $("feedback-note").textContent = milestone.message;
-      }
-    }
+    const milestone = ok ? milestoneAnnouncement(before, after) : null;
     $("primary-label").textContent = "Następne słówko";
     $("study-card").querySelector(".card-content").scrollTop = 0;
-    if (matchMedia("(pointer:fine)").matches) $("primary").focus({ preventScroll: true });
+    // The usual answer stays on its own screen. Milestones use a separate modal,
+    // so the medal message never replaces or pushes aside the correct answer.
+    if (milestone) {
+      // In touch browsers opening a modal during pointerup can redirect the
+      // synthetic click to the newly rendered dialog (a ghost tap).
+      // Wait until that click has finished before displaying the award.
+      const rewardedWord = current;
+      setTimeout(() => {
+        if (mode === "feedback" && current === rewardedWord) showMilestone(milestone);
+      }, 120);
+    } else if (matchMedia("(pointer:fine)").matches) $("primary").focus({ preventScroll: true });
   }
   function openDialog(id) {
     const dialog = $(id);
