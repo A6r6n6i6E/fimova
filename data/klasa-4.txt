@@ -1,493 +1,638 @@
-# FiMova - KLASA 4 - 488 fiszek, 7 rozdzialow
-# Format: polski;angielski | alternatywa;klasa;rozdzial
-# Autorski material zgodny z tematami #English 1, NIE oficjalny kompletny Word List.
-# UTF-8. Edytuj tylko ten plik, aby zmienic material wybranej klasy.
-
-kolor;colour | color;4;00. Starter – Podstawy
-czerwony;red;4;00. Starter – Podstawy
-niebieski;blue;4;00. Starter – Podstawy
-zielony;green;4;00. Starter – Podstawy
-żółty;yellow;4;00. Starter – Podstawy
-czarny;black;4;00. Starter – Podstawy
-biały;white;4;00. Starter – Podstawy
-pomarańczowy;orange;4;00. Starter – Podstawy
-różowy;pink;4;00. Starter – Podstawy
-fioletowy;purple;4;00. Starter – Podstawy
-brązowy;brown;4;00. Starter – Podstawy
-szary;grey | gray;4;00. Starter – Podstawy
-zero;zero;4;00. Starter – Podstawy
-jeden;one;4;00. Starter – Podstawy
-dwa;two;4;00. Starter – Podstawy
-trzy;three;4;00. Starter – Podstawy
-cztery;four;4;00. Starter – Podstawy
-pięć;five;4;00. Starter – Podstawy
-sześć;six;4;00. Starter – Podstawy
-siedem;seven;4;00. Starter – Podstawy
-osiem;eight;4;00. Starter – Podstawy
-dziewięć;nine;4;00. Starter – Podstawy
-dziesięć;ten;4;00. Starter – Podstawy
-jedenaście;eleven;4;00. Starter – Podstawy
-dwanaście;twelve;4;00. Starter – Podstawy
-dwadzieścia;twenty;4;00. Starter – Podstawy
-trzydzieści;thirty;4;00. Starter – Podstawy
-pięćdziesiąt;fifty;4;00. Starter – Podstawy
-sto;one hundred | a hundred;4;00. Starter – Podstawy
-poniedziałek;Monday;4;00. Starter – Podstawy
-wtorek;Tuesday;4;00. Starter – Podstawy
-środa;Wednesday;4;00. Starter – Podstawy
-czwartek;Thursday;4;00. Starter – Podstawy
-piątek;Friday;4;00. Starter – Podstawy
-sobota;Saturday;4;00. Starter – Podstawy
-niedziela;Sunday;4;00. Starter – Podstawy
-styczeń;January;4;00. Starter – Podstawy
-luty;February;4;00. Starter – Podstawy
-marzec;March;4;00. Starter – Podstawy
-kwiecień;April;4;00. Starter – Podstawy
-maj;May;4;00. Starter – Podstawy
-czerwiec;June;4;00. Starter – Podstawy
-lipiec;July;4;00. Starter – Podstawy
-sierpień;August;4;00. Starter – Podstawy
-wrzesień;September;4;00. Starter – Podstawy
-październik;October;4;00. Starter – Podstawy
-listopad;November;4;00. Starter – Podstawy
-grudzień;December;4;00. Starter – Podstawy
-wiosna;spring;4;00. Starter – Podstawy
-lato;summer;4;00. Starter – Podstawy
-jesień;autumn | fall;4;00. Starter – Podstawy
-zima;winter;4;00. Starter – Podstawy
-język angielski;English;4;00. Starter – Podstawy
-matematyka;Maths | Math;4;00. Starter – Podstawy
-muzyka;Music;4;00. Starter – Podstawy
-plastyka;Art;4;00. Starter – Podstawy
-historia;History;4;00. Starter – Podstawy
-geografia;Geography;4;00. Starter – Podstawy
-nauki przyrodnicze;Science;4;00. Starter – Podstawy
-wychowanie fizyczne;PE | Physical Education;4;00. Starter – Podstawy
-książka;book;4;00. Starter – Podstawy
-zeszyt;notebook | exercise book;4;00. Starter – Podstawy
-ołówek;pencil;4;00. Starter – Podstawy
-długopis;pen;4;00. Starter – Podstawy
-piórnik;pencil case;4;00. Starter – Podstawy
-linijka;ruler;4;00. Starter – Podstawy
-plecak;schoolbag | backpack;4;00. Starter – Podstawy
-tablica szkolna;board;4;00. Starter – Podstawy
-otwórz książkę;open your book;4;00. Starter – Podstawy
-zamknij książkę;close your book;4;00. Starter – Podstawy
-posłuchaj;listen;4;00. Starter – Podstawy
-powtórz;repeat;4;00. Starter – Podstawy
-przeczytaj;read;4;00. Starter – Podstawy
-napisz;write;4;00. Starter – Podstawy
-rodzina;family;4;1. Hello! – Rodzina i dom
-matka;mother | mum | mom;4;1. Hello! – Rodzina i dom
-ojciec;father | dad;4;1. Hello! – Rodzina i dom
-brat;brother;4;1. Hello! – Rodzina i dom
-siostra;sister;4;1. Hello! – Rodzina i dom
-babcia;grandmother | grandma;4;1. Hello! – Rodzina i dom
-dziadek;grandfather | grandpa;4;1. Hello! – Rodzina i dom
-ciocia;aunt;4;1. Hello! – Rodzina i dom
-wujek;uncle;4;1. Hello! – Rodzina i dom
-kuzyn lub kuzynka;cousin;4;1. Hello! – Rodzina i dom
-rodzice;parents;4;1. Hello! – Rodzina i dom
-bliźniaki;twins;4;1. Hello! – Rodzina i dom
-córka;daughter;4;1. Hello! – Rodzina i dom
-syn;son;4;1. Hello! – Rodzina i dom
-wysoki;tall;4;1. Hello! – Rodzina i dom
-niski;short;4;1. Hello! – Rodzina i dom
-młody;young;4;1. Hello! – Rodzina i dom
-starszy;old;4;1. Hello! – Rodzina i dom
-szczupły;slim;4;1. Hello! – Rodzina i dom
-długie włosy;long hair;4;1. Hello! – Rodzina i dom
-krótkie włosy;short hair;4;1. Hello! – Rodzina i dom
-kręcone włosy;curly hair;4;1. Hello! – Rodzina i dom
-proste włosy;straight hair;4;1. Hello! – Rodzina i dom
-niebieskie oczy;blue eyes;4;1. Hello! – Rodzina i dom
-miły;kind | nice;4;1. Hello! – Rodzina i dom
-przyjazny;friendly;4;1. Hello! – Rodzina i dom
-nieśmiały;shy;4;1. Hello! – Rodzina i dom
-zabawny;funny;4;1. Hello! – Rodzina i dom
-Polska;Poland;4;1. Hello! – Rodzina i dom
-Wielka Brytania;the UK | the United Kingdom;4;1. Hello! – Rodzina i dom
-Anglia;England;4;1. Hello! – Rodzina i dom
-Stany Zjednoczone;the USA | the United States;4;1. Hello! – Rodzina i dom
-Niemcy;Germany;4;1. Hello! – Rodzina i dom
-Francja;France;4;1. Hello! – Rodzina i dom
-Włochy;Italy;4;1. Hello! – Rodzina i dom
-Hiszpania;Spain;4;1. Hello! – Rodzina i dom
-Grecja;Greece;4;1. Hello! – Rodzina i dom
-polski (narodowość);Polish;4;1. Hello! – Rodzina i dom
-brytyjski;British;4;1. Hello! – Rodzina i dom
-amerykański;American;4;1. Hello! – Rodzina i dom
-narodowość;nationality;4;1. Hello! – Rodzina i dom
-pochodzić z;come from;4;1. Hello! – Rodzina i dom
-dom;house;4;1. Hello! – Rodzina i dom
-mieszkanie;flat | apartment;4;1. Hello! – Rodzina i dom
-pokój;room;4;1. Hello! – Rodzina i dom
-kuchnia;kitchen;4;1. Hello! – Rodzina i dom
-łazienka;bathroom;4;1. Hello! – Rodzina i dom
-salon;living room;4;1. Hello! – Rodzina i dom
-sypialnia;bedroom;4;1. Hello! – Rodzina i dom
-jadalnia;dining room;4;1. Hello! – Rodzina i dom
-przedpokój;hall;4;1. Hello! – Rodzina i dom
-ogród;garden;4;1. Hello! – Rodzina i dom
-garaż;garage;4;1. Hello! – Rodzina i dom
-balkon;balcony;4;1. Hello! – Rodzina i dom
-dach;roof;4;1. Hello! – Rodzina i dom
-schody;stairs;4;1. Hello! – Rodzina i dom
-łóżko;bed;4;1. Hello! – Rodzina i dom
-stół;table;4;1. Hello! – Rodzina i dom
-krzesło;chair;4;1. Hello! – Rodzina i dom
-biurko;desk;4;1. Hello! – Rodzina i dom
-szafa;wardrobe;4;1. Hello! – Rodzina i dom
-kanapa;sofa | couch;4;1. Hello! – Rodzina i dom
-fotel;armchair;4;1. Hello! – Rodzina i dom
-regał na książki;bookcase;4;1. Hello! – Rodzina i dom
-dywan;carpet | rug;4;1. Hello! – Rodzina i dom
-lampa;lamp;4;1. Hello! – Rodzina i dom
-lodówka;fridge | refrigerator;4;1. Hello! – Rodzina i dom
-kuchenka;cooker | stove;4;1. Hello! – Rodzina i dom
-pralka;washing machine;4;1. Hello! – Rodzina i dom
-lustro;mirror;4;1. Hello! – Rodzina i dom
-wstawać;get up;4;2. Round the clock! – Codzienność
-brać prysznic;have a shower | take a shower;4;2. Round the clock! – Codzienność
-myć zęby;brush my teeth;4;2. Round the clock! – Codzienność
-ubierać się;get dressed;4;2. Round the clock! – Codzienność
-jeść śniadanie;have breakfast;4;2. Round the clock! – Codzienność
-chodzić do szkoły;go to school;4;2. Round the clock! – Codzienność
-jeść obiad;have lunch;4;2. Round the clock! – Codzienność
-odrabiać lekcje;do homework;4;2. Round the clock! – Codzienność
-wracać do domu;come home | get home;4;2. Round the clock! – Codzienność
-jeść kolację;have dinner;4;2. Round the clock! – Codzienność
-oglądać telewizję;watch TV;4;2. Round the clock! – Codzienność
-iść spać;go to bed;4;2. Round the clock! – Codzienność
-budzić się;wake up;4;2. Round the clock! – Codzienność
-myć twarz;wash my face;4;2. Round the clock! – Codzienność
-spotykać się z przyjaciółmi;meet friends;4;2. Round the clock! – Codzienność
-słuchać muzyki;listen to music;4;2. Round the clock! – Codzienność
-oglądać filmy;watch films | watch movies;4;2. Round the clock! – Codzienność
-czytać komiksy;read comics;4;2. Round the clock! – Codzienność
-grać w gry komputerowe;play computer games;4;2. Round the clock! – Codzienność
-jeździć na rowerze;ride a bike;4;2. Round the clock! – Codzienność
-spacerować;go for a walk;4;2. Round the clock! – Codzienność
-robić zdjęcia;take photos;4;2. Round the clock! – Codzienność
-rysować;draw;4;2. Round the clock! – Codzienność
-śpiewać;sing;4;2. Round the clock! – Codzienność
-tańczyć;dance;4;2. Round the clock! – Codzienność
-korzystać z internetu;use the internet;4;2. Round the clock! – Codzienność
-godzina;hour;4;2. Round the clock! – Codzienność
-minuta;minute;4;2. Round the clock! – Codzienność
-która godzina?;what time is it?;4;2. Round the clock! – Codzienność
-wpół do ósmej;half past seven;4;2. Round the clock! – Codzienność
-kwadrans po trzeciej;quarter past three;4;2. Round the clock! – Codzienność
-za kwadrans czwarta;quarter to four;4;2. Round the clock! – Codzienność
-rano;in the morning;4;2. Round the clock! – Codzienność
-po południu;in the afternoon;4;2. Round the clock! – Codzienność
-wieczorem;in the evening;4;2. Round the clock! – Codzienność
-w nocy;at night;4;2. Round the clock! – Codzienność
-o ósmej;at eight o'clock;4;2. Round the clock! – Codzienność
-w południe;at noon;4;2. Round the clock! – Codzienność
-wcześnie;early;4;2. Round the clock! – Codzienność
-późno;late;4;2. Round the clock! – Codzienność
-hobby;hobby;4;2. Round the clock! – Codzienność
-kolekcjonować znaczki;collect stamps;4;2. Round the clock! – Codzienność
-robić modele;make models;4;2. Round the clock! – Codzienność
-budować roboty;build robots;4;2. Round the clock! – Codzienność
-fotografia;photography;4;2. Round the clock! – Codzienność
-malowanie;painting;4;2. Round the clock! – Codzienność
-grać na gitarze;play the guitar;4;2. Round the clock! – Codzienność
-grać na pianinie;play the piano;4;2. Round the clock! – Codzienność
-gotować dla przyjemności;cook for fun;4;2. Round the clock! – Codzienność
-łowić ryby;go fishing;4;2. Round the clock! – Codzienność
-uprawiać ogród;do gardening;4;2. Round the clock! – Codzienność
-wykonywać prace ręczne;do crafts;4;2. Round the clock! – Codzienność
-piłka nożna;football | soccer;4;2. Round the clock! – Codzienność
-koszykówka;basketball;4;2. Round the clock! – Codzienność
-siatkówka;volleyball;4;2. Round the clock! – Codzienność
-tenis;tennis;4;2. Round the clock! – Codzienność
-pływanie;swimming;4;2. Round the clock! – Codzienność
-bieganie;running;4;2. Round the clock! – Codzienność
-jazda na nartach;skiing;4;2. Round the clock! – Codzienność
-jazda na łyżwach;ice skating;4;2. Round the clock! – Codzienność
-wspinaczka;climbing;4;2. Round the clock! – Codzienność
-sztuki walki;martial arts;4;2. Round the clock! – Codzienność
-trenować;train;4;2. Round the clock! – Codzienność
-wygrać mecz;win a match;4;2. Round the clock! – Codzienność
-przegrać mecz;lose a match;4;2. Round the clock! – Codzienność
-zawody sportowe;sports competition;4;2. Round the clock! – Codzienność
-miasto;city | town;4;3. All around me! – Świat wokół nas
-ulica;street;4;3. All around me! – Świat wokół nas
-park;park;4;3. All around me! – Świat wokół nas
-biblioteka;library;4;3. All around me! – Świat wokół nas
-szpital;hospital;4;3. All around me! – Świat wokół nas
-poczta;post office;4;3. All around me! – Świat wokół nas
-szkoła;school;4;3. All around me! – Świat wokół nas
-policja;police station;4;3. All around me! – Świat wokół nas
-muzeum;museum;4;3. All around me! – Świat wokół nas
-kino;cinema;4;3. All around me! – Świat wokół nas
-restauracja;restaurant;4;3. All around me! – Świat wokół nas
-plac zabaw;playground;4;3. All around me! – Świat wokół nas
-przystanek autobusowy;bus stop;4;3. All around me! – Świat wokół nas
-centrum miasta;town centre | city centre;4;3. All around me! – Świat wokół nas
-sklep;shop | store;4;3. All around me! – Świat wokół nas
-supermarket;supermarket;4;3. All around me! – Świat wokół nas
-piekarnia;bakery;4;3. All around me! – Świat wokół nas
-księgarnia;bookshop | bookstore;4;3. All around me! – Świat wokół nas
-sklep odzieżowy;clothes shop | clothing store;4;3. All around me! – Świat wokół nas
-sklep obuwniczy;shoe shop;4;3. All around me! – Świat wokół nas
-sklep z zabawkami;toy shop;4;3. All around me! – Świat wokół nas
-apteka;chemist's | pharmacy;4;3. All around me! – Świat wokół nas
-pieniądze;money;4;3. All around me! – Świat wokół nas
-cena;price;4;3. All around me! – Świat wokół nas
-tani;cheap;4;3. All around me! – Świat wokół nas
-drogi (o cenie);expensive;4;3. All around me! – Świat wokół nas
-kupić;buy;4;3. All around me! – Świat wokół nas
-sprzedawać;sell;4;3. All around me! – Świat wokół nas
-samochód;car;4;3. All around me! – Świat wokół nas
-autobus;bus;4;3. All around me! – Świat wokół nas
-pociąg;train;4;3. All around me! – Świat wokół nas
-samolot;plane | aeroplane;4;3. All around me! – Świat wokół nas
-statek;ship;4;3. All around me! – Świat wokół nas
-łódź;boat;4;3. All around me! – Świat wokół nas
-rower;bicycle | bike;4;3. All around me! – Świat wokół nas
-motocykl;motorbike | motorcycle;4;3. All around me! – Świat wokół nas
-taksówka;taxi;4;3. All around me! – Świat wokół nas
-metro;underground | subway;4;3. All around me! – Świat wokół nas
-stacja kolejowa;train station;4;3. All around me! – Świat wokół nas
-lotnisko;airport;4;3. All around me! – Świat wokół nas
-bilet;ticket;4;3. All around me! – Świat wokół nas
-podróżować;travel;4;3. All around me! – Świat wokół nas
-góra;mountain;4;3. All around me! – Świat wokół nas
-rzeka;river;4;3. All around me! – Świat wokół nas
-jezioro;lake;4;3. All around me! – Świat wokół nas
-morze;sea;4;3. All around me! – Świat wokół nas
-ocean;ocean;4;3. All around me! – Świat wokół nas
-wyspa;island;4;3. All around me! – Świat wokół nas
-plaża;beach;4;3. All around me! – Świat wokół nas
-las;forest;4;3. All around me! – Świat wokół nas
-pustynia;desert;4;3. All around me! – Świat wokół nas
-dolina;valley;4;3. All around me! – Świat wokół nas
-wodospad;waterfall;4;3. All around me! – Świat wokół nas
-wzgórze;hill;4;3. All around me! – Świat wokół nas
-skała;rock;4;3. All around me! – Świat wokół nas
-krajobraz;landscape;4;3. All around me! – Świat wokół nas
-basen;swimming pool;4;3. All around me! – Świat wokół nas
-zoo;zoo;4;3. All around me! – Świat wokół nas
-stadion;stadium;4;3. All around me! – Świat wokół nas
-teatr;theatre | theater;4;3. All around me! – Świat wokół nas
-park rozrywki;amusement park;4;3. All around me! – Świat wokół nas
-kręgielnia;bowling alley;4;3. All around me! – Świat wokół nas
-lodowisko;ice rink;4;3. All around me! – Świat wokół nas
-centrum handlowe;shopping centre | shopping mall;4;3. All around me! – Świat wokół nas
-siłownia;gym;4;3. All around me! – Świat wokół nas
-kawiarnia;cafe | café;4;3. All around me! – Świat wokół nas
-boisko;sports field;4;3. All around me! – Świat wokół nas
-park wodny;water park;4;3. All around me! – Świat wokół nas
-wakacje;holidays | vacation;4;4. Rain or shine! – Pogoda i wakacje
-wycieczka;trip;4;4. Rain or shine! – Pogoda i wakacje
-zwiedzać;go sightseeing;4;4. Rain or shine! – Pogoda i wakacje
-odpoczywać;relax;4;4. Rain or shine! – Pogoda i wakacje
-opalać się;sunbathe;4;4. Rain or shine! – Pogoda i wakacje
-pływać w morzu;swim in the sea;4;4. Rain or shine! – Pogoda i wakacje
-nocować w namiocie;camp;4;4. Rain or shine! – Pogoda i wakacje
-robić piknik;have a picnic;4;4. Rain or shine! – Pogoda i wakacje
-spakować walizkę;pack a suitcase;4;4. Rain or shine! – Pogoda i wakacje
-zatrzymać się w hotelu;stay at a hotel;4;4. Rain or shine! – Pogoda i wakacje
-namiot;tent;4;4. Rain or shine! – Pogoda i wakacje
-walizka;suitcase;4;4. Rain or shine! – Pogoda i wakacje
-pamiątka;souvenir;4;4. Rain or shine! – Pogoda i wakacje
-podróż;journey;4;4. Rain or shine! – Pogoda i wakacje
-koszulka;T-shirt;4;4. Rain or shine! – Pogoda i wakacje
-koszula;shirt;4;4. Rain or shine! – Pogoda i wakacje
-sweter;jumper | sweater;4;4. Rain or shine! – Pogoda i wakacje
-bluza z kapturem;hoodie;4;4. Rain or shine! – Pogoda i wakacje
-spodnie;trousers | pants;4;4. Rain or shine! – Pogoda i wakacje
-krótkie spodenki;shorts;4;4. Rain or shine! – Pogoda i wakacje
-spódnica;skirt;4;4. Rain or shine! – Pogoda i wakacje
-sukienka;dress;4;4. Rain or shine! – Pogoda i wakacje
-kurtka;jacket;4;4. Rain or shine! – Pogoda i wakacje
-płaszcz;coat;4;4. Rain or shine! – Pogoda i wakacje
-buty;shoes;4;4. Rain or shine! – Pogoda i wakacje
-czapka;cap;4;4. Rain or shine! – Pogoda i wakacje
-rękawiczki;gloves;4;4. Rain or shine! – Pogoda i wakacje
-szalik;scarf;4;4. Rain or shine! – Pogoda i wakacje
-pogoda;weather;4;4. Rain or shine! – Pogoda i wakacje
-słonecznie;sunny;4;4. Rain or shine! – Pogoda i wakacje
-pochmurno;cloudy;4;4. Rain or shine! – Pogoda i wakacje
-deszczowo;rainy;4;4. Rain or shine! – Pogoda i wakacje
-śnieżnie;snowy;4;4. Rain or shine! – Pogoda i wakacje
-wietrznie;windy;4;4. Rain or shine! – Pogoda i wakacje
-mgliście;foggy;4;4. Rain or shine! – Pogoda i wakacje
-gorąco;hot;4;4. Rain or shine! – Pogoda i wakacje
-zimno;cold;4;4. Rain or shine! – Pogoda i wakacje
-ciepło;warm;4;4. Rain or shine! – Pogoda i wakacje
-burza;storm;4;4. Rain or shine! – Pogoda i wakacje
-padać (o deszczu);rain;4;4. Rain or shine! – Pogoda i wakacje
-padać (o śniegu);snow;4;4. Rain or shine! – Pogoda i wakacje
-prognoza pogody;weather forecast;4;4. Rain or shine! – Pogoda i wakacje
-karuzela;merry-go-round | carousel;4;4. Rain or shine! – Pogoda i wakacje
-kolejka górska;roller coaster;4;4. Rain or shine! – Pogoda i wakacje
-zjeżdżalnia;slide;4;4. Rain or shine! – Pogoda i wakacje
-huśtawka;swing;4;4. Rain or shine! – Pogoda i wakacje
-bilet wstępu;entrance ticket;4;4. Rain or shine! – Pogoda i wakacje
-kolejka ludzi;queue | line;4;4. Rain or shine! – Pogoda i wakacje
-atrakcja;attraction;4;4. Rain or shine! – Pogoda i wakacje
-zabawa;fun;4;4. Rain or shine! – Pogoda i wakacje
-krzyczeć;scream;4;4. Rain or shine! – Pogoda i wakacje
-śmiać się;laugh;4;4. Rain or shine! – Pogoda i wakacje
-być podekscytowanym;be excited;4;4. Rain or shine! – Pogoda i wakacje
-bezpieczny;safe;4;4. Rain or shine! – Pogoda i wakacje
-straszny;scary;4;4. Rain or shine! – Pogoda i wakacje
-bawić się dobrze;have fun;4;4. Rain or shine! – Pogoda i wakacje
-pies;dog;4;4. Rain or shine! – Pogoda i wakacje
-kot;cat;4;4. Rain or shine! – Pogoda i wakacje
-koń;horse;4;4. Rain or shine! – Pogoda i wakacje
-krowa;cow;4;4. Rain or shine! – Pogoda i wakacje
-owca;sheep;4;4. Rain or shine! – Pogoda i wakacje
-świnia;pig;4;4. Rain or shine! – Pogoda i wakacje
-królik;rabbit;4;4. Rain or shine! – Pogoda i wakacje
-lew;lion;4;4. Rain or shine! – Pogoda i wakacje
-tygrys;tiger;4;4. Rain or shine! – Pogoda i wakacje
-słoń;elephant;4;4. Rain or shine! – Pogoda i wakacje
-żyrafa;giraffe;4;4. Rain or shine! – Pogoda i wakacje
-małpa;monkey;4;4. Rain or shine! – Pogoda i wakacje
-delfin;dolphin;4;4. Rain or shine! – Pogoda i wakacje
-niedźwiedź;bear;4;4. Rain or shine! – Pogoda i wakacje
-szczęśliwy;happy;4;5. Special times! – Uczucia i opowieści
-smutny;sad;4;5. Special times! – Uczucia i opowieści
-zły (rozzłoszczony);angry;4;5. Special times! – Uczucia i opowieści
-przestraszony;scared | frightened;4;5. Special times! – Uczucia i opowieści
-zmartwiony;worried;4;5. Special times! – Uczucia i opowieści
-znudzony;bored;4;5. Special times! – Uczucia i opowieści
-zmęczony;tired;4;5. Special times! – Uczucia i opowieści
-zaskoczony;surprised;4;5. Special times! – Uczucia i opowieści
-dumny;proud;4;5. Special times! – Uczucia i opowieści
-spokojny;calm;4;5. Special times! – Uczucia i opowieści
-samotny;lonely;4;5. Special times! – Uczucia i opowieści
-zazdrosny;jealous;4;5. Special times! – Uczucia i opowieści
-wdzięczny;grateful;4;5. Special times! – Uczucia i opowieści
-zdenerwowany;nervous;4;5. Special times! – Uczucia i opowieści
-wczoraj;yesterday;4;5. Special times! – Uczucia i opowieści
-przedwczoraj;the day before yesterday;4;5. Special times! – Uczucia i opowieści
-w zeszłym tygodniu;last week;4;5. Special times! – Uczucia i opowieści
-w zeszłym miesiącu;last month;4;5. Special times! – Uczucia i opowieści
-w zeszłym roku;last year;4;5. Special times! – Uczucia i opowieści
-dawno temu;long ago;4;5. Special times! – Uczucia i opowieści
-kiedyś;in the past;4;5. Special times! – Uczucia i opowieści
-być (czas przeszły);was | were;4;5. Special times! – Uczucia i opowieści
-byłem w domu;I was at home;4;5. Special times! – Uczucia i opowieści
-mieliśmy wolne;we had a day off;4;5. Special times! – Uczucia i opowieści
-widziałem film;I saw a film;4;5. Special times! – Uczucia i opowieści
-pojechałem do miasta;I went to town;4;5. Special times! – Uczucia i opowieści
-odwiedziłem babcię;I visited my grandma;4;5. Special times! – Uczucia i opowieści
-pamiętać;remember;4;5. Special times! – Uczucia i opowieści
-lekarz;doctor;4;5. Special times! – Uczucia i opowieści
-pielęgniarka;nurse;4;5. Special times! – Uczucia i opowieści
-strażak;firefighter;4;5. Special times! – Uczucia i opowieści
-policjant;police officer;4;5. Special times! – Uczucia i opowieści
-kucharz;chef;4;5. Special times! – Uczucia i opowieści
-pilot;pilot;4;5. Special times! – Uczucia i opowieści
-kierowca;driver;4;5. Special times! – Uczucia i opowieści
-sprzedawca;shop assistant;4;5. Special times! – Uczucia i opowieści
-nauczyciel;teacher;4;5. Special times! – Uczucia i opowieści
-weterynarz;vet | veterinarian;4;5. Special times! – Uczucia i opowieści
-mechanik;mechanic;4;5. Special times! – Uczucia i opowieści
-rolnik;farmer;4;5. Special times! – Uczucia i opowieści
-aktor;actor;4;5. Special times! – Uczucia i opowieści
-muzyk;musician;4;5. Special times! – Uczucia i opowieści
-głowa;head;4;5. Special times! – Uczucia i opowieści
-włosy;hair;4;5. Special times! – Uczucia i opowieści
-oko;eye;4;5. Special times! – Uczucia i opowieści
-ucho;ear;4;5. Special times! – Uczucia i opowieści
-nos;nose;4;5. Special times! – Uczucia i opowieści
-usta;mouth;4;5. Special times! – Uczucia i opowieści
-ząb;tooth;4;5. Special times! – Uczucia i opowieści
-szyja;neck;4;5. Special times! – Uczucia i opowieści
-ramię;arm;4;5. Special times! – Uczucia i opowieści
-dłoń;hand;4;5. Special times! – Uczucia i opowieści
-palec u ręki;finger;4;5. Special times! – Uczucia i opowieści
-noga;leg;4;5. Special times! – Uczucia i opowieści
-stopa;foot;4;5. Special times! – Uczucia i opowieści
-kolano;knee;4;5. Special times! – Uczucia i opowieści
-opowieść;story;4;5. Special times! – Uczucia i opowieści
-bajka;fairy tale;4;5. Special times! – Uczucia i opowieści
-bohater;hero;4;5. Special times! – Uczucia i opowieści
-księżniczka;princess;4;5. Special times! – Uczucia i opowieści
-król;king;4;5. Special times! – Uczucia i opowieści
-królowa;queen;4;5. Special times! – Uczucia i opowieści
-zamek;castle;4;5. Special times! – Uczucia i opowieści
-smok;dragon;4;5. Special times! – Uczucia i opowieści
-czarownica;witch;4;5. Special times! – Uczucia i opowieści
-magia;magic;4;5. Special times! – Uczucia i opowieści
-przygoda;adventure;4;5. Special times! – Uczucia i opowieści
-na początku;at the beginning;4;5. Special times! – Uczucia i opowieści
-nagle;suddenly;4;5. Special times! – Uczucia i opowieści
-na końcu;in the end;4;5. Special times! – Uczucia i opowieści
-jedzenie;food;4;6. Food! – Jedzenie
-napój;drink;4;6. Food! – Jedzenie
-chleb;bread;4;6. Food! – Jedzenie
-mleko;milk;4;6. Food! – Jedzenie
-woda;water;4;6. Food! – Jedzenie
-sok;juice;4;6. Food! – Jedzenie
-ser;cheese;4;6. Food! – Jedzenie
-jajko;egg;4;6. Food! – Jedzenie
-ryż;rice;4;6. Food! – Jedzenie
-makaron;pasta;4;6. Food! – Jedzenie
-mięso;meat;4;6. Food! – Jedzenie
-ryba;fish;4;6. Food! – Jedzenie
-zupa;soup;4;6. Food! – Jedzenie
-kanapka;sandwich;4;6. Food! – Jedzenie
-zdrowy;healthy;4;6. Food! – Jedzenie
-niezdrowy;unhealthy;4;6. Food! – Jedzenie
-owoce;fruit;4;6. Food! – Jedzenie
-warzywa;vegetables;4;6. Food! – Jedzenie
-jabłko;apple;4;6. Food! – Jedzenie
-banan;banana;4;6. Food! – Jedzenie
-pomarańcza;orange;4;6. Food! – Jedzenie
-marchewka;carrot;4;6. Food! – Jedzenie
-pomidor;tomato;4;6. Food! – Jedzenie
-ogórek;cucumber;4;6. Food! – Jedzenie
-sałata;lettuce;4;6. Food! – Jedzenie
-cukier;sugar;4;6. Food! – Jedzenie
-słodycze;sweets | candy;4;6. Food! – Jedzenie
-świeży;fresh;4;6. Food! – Jedzenie
-tort urodzinowy;birthday cake;4;6. Food! – Jedzenie
-świeczki urodzinowe;birthday candles;4;6. Food! – Jedzenie
-czekolada;chocolate;4;6. Food! – Jedzenie
-ciastko;biscuit | cookie;4;6. Food! – Jedzenie
-lody;ice cream;4;6. Food! – Jedzenie
-ciasto;cake;4;6. Food! – Jedzenie
-kolacja świąteczna;festive dinner;4;6. Food! – Jedzenie
-świąteczny posiłek;holiday meal;4;6. Food! – Jedzenie
-pyszny;delicious;4;6. Food! – Jedzenie
-smaczny;tasty;4;6. Food! – Jedzenie
-zaproszenie;invitation;4;6. Food! – Jedzenie
-świętować;celebrate;4;6. Food! – Jedzenie
-przyjęcie;party;4;6. Food! – Jedzenie
-dekoracja;decoration;4;6. Food! – Jedzenie
-gotować;cook;4;6. Food! – Jedzenie
-gotować w wodzie;boil;4;6. Food! – Jedzenie
-piec;bake;4;6. Food! – Jedzenie
-smażyć;fry;4;6. Food! – Jedzenie
-kroić;cut | chop;4;6. Food! – Jedzenie
-mieszać;mix | stir;4;6. Food! – Jedzenie
-obierać;peel;4;6. Food! – Jedzenie
-dodawać;add;4;6. Food! – Jedzenie
-myć warzywa;wash vegetables;4;6. Food! – Jedzenie
-przepis kulinarny;recipe;4;6. Food! – Jedzenie
-składnik;ingredient;4;6. Food! – Jedzenie
-patelnia;frying pan;4;6. Food! – Jedzenie
-garnek;pot;4;6. Food! – Jedzenie
-piekarnik;oven;4;6. Food! – Jedzenie
-posiłek;meal;4;6. Food! – Jedzenie
-śniadanie;breakfast;4;6. Food! – Jedzenie
-obiad;lunch;4;6. Food! – Jedzenie
-kolacja;dinner;4;6. Food! – Jedzenie
-talerz;plate;4;6. Food! – Jedzenie
-miska;bowl;4;6. Food! – Jedzenie
-szklanka;glass;4;6. Food! – Jedzenie
-filiżanka;cup;4;6. Food! – Jedzenie
-widelec;fork;4;6. Food! – Jedzenie
-nóż;knife;4;6. Food! – Jedzenie
-łyżka;spoon;4;6. Food! – Jedzenie
-serwetka;napkin;4;6. Food! – Jedzenie
-menu;menu;4;6. Food! – Jedzenie
-zamówić jedzenie;order food;4;6. Food! – Jedzenie
+# FiMova, klasa 4 - Word List + Irregular Verbs, #English 1 (Jenny Dooley), s. 136-140, 143.
+# Opracowano na podstawie dostarczonych fotografii, nie z pierwotnej bazy tematycznej.
+# W kazdym Unit uwzgledniono rowniez odpowiednia ramke More words.
+# Wpisy bez identycznych powtorzen w jednym Unit; powtorzenia w roznych Unit pozostaja.
+# Polskie znaczenia opracowane na potrzeby aplikacji - na fotografiach nie ma tlumaczen.
+# Format: polski;angielski | wariant;klasa;rozdzial
+# Material: 6 modulow, 30 Unit + 31. Irregular Verbs (tabela z s. 143).
+# Pronunciation oraz American English/British English nie sa tu wliczone.
+# Rozdzial 31: w pytaniu widzisz polskie znaczenie i bezokolicznik w nawiasie,
+# w odpowiedzi wpisujesz forme przeszla Past Simple (alternatywy z tabeli akceptowane).
+# Polskie znaczenia czasownikow nieregularnych opracowano na potrzeby FiMova.
+ciocia;aunt;4;M1 | 01. Family
+brat;brother;4;M1 | 01. Family
+tata;dad;4;M1 | 01. Family
+córka;daughter;4;M1 | 01. Family
+babcia;grandma;4;M1 | 01. Family
+dziadek;grandpa;4;M1 | 01. Family
+dziadkowie;grandparents;4;M1 | 01. Family
+mąż;husband;4;M1 | 01. Family
+mama;mum;4;M1 | 01. Family
+rodzice;parents;4;M1 | 01. Family
+siostra;sister;4;M1 | 01. Family
+syn;son;4;M1 | 01. Family
+wujek;uncle;4;M1 | 01. Family
+żona;wife;4;M1 | 01. Family
+Super!;Cool!;4;M1 | 01. Family
+genialny;genius;4;M1 | 01. Family
+Ale śmieszne!;How funny!;4;M1 | 01. Family
+Poważnie?;Seriously?;4;M1 | 01. Family
+nauczyciel;teacher;4;M1 | 01. Family
+wiek;age;4;M1 | 02. Appearance
+długi;long;4;M1 | 02. Appearance
+ciemny;dark;4;M1 | 02. Appearance
+prosty;straight;4;M1 | 02. Appearance
+włosy;hair;4;M1 | 02. Appearance
+wzrost;height;4;M1 | 02. Appearance
+stary;old;4;M1 | 02. Appearance
+pulchny;plump;4;M1 | 02. Appearance
+krótki;short;4;M1 | 02. Appearance
+jasny (np. o włosach);fair;4;M1 | 02. Appearance
+kręcony;curly;4;M1 | 02. Appearance
+wysoki;tall;4;M1 | 02. Appearance
+szczupły;thin;4;M1 | 02. Appearance
+waga;weight;4;M1 | 02. Appearance
+młody;young;4;M1 | 02. Appearance
+sprytny;clever;4;M1 | 02. Appearance
+przyjazny;friendly;4;M1 | 02. Appearance
+zabawny;funny;4;M1 | 02. Appearance
+wysportowany;sporty;4;M1 | 02. Appearance
+aktor;actor;4;M1 | 02. Appearance
+identyczny;identical;4;M1 | 02. Appearance
+uśmiech;smile;4;M1 | 02. Appearance
+bliźniak;twin;4;M1 | 02. Appearance
+Australia;Australia;4;M1 | 03. Countries
+Egipt;Egypt;4;M1 | 03. Countries
+Grecja;Greece;4;M1 | 03. Countries
+Japonia;Japan;4;M1 | 03. Countries
+Meksyk;Mexico;4;M1 | 03. Countries
+Polska;Poland;4;M1 | 03. Countries
+Rosja;Russia;4;M1 | 03. Countries
+Wielka Brytania;the UK;4;M1 | 03. Countries
+Stany Zjednoczone;the USA;4;M1 | 03. Countries
+Turcja;Turkey;4;M1 | 03. Countries
+amerykański;American;4;M1 | 03. Countries
+australijski;Australian;4;M1 | 03. Countries
+brytyjski;British;4;M1 | 03. Countries
+egipski;Egyptian;4;M1 | 03. Countries
+grecki;Greek;4;M1 | 03. Countries
+japoński;Japanese;4;M1 | 03. Countries
+meksykański;Mexican;4;M1 | 03. Countries
+polski;Polish;4;M1 | 03. Countries
+rosyjski;Russian;4;M1 | 03. Countries
+turecki;Turkish;4;M1 | 03. Countries
+stolica;capital city;4;M1 | 03. Countries
+kontynent;continent;4;M1 | 03. Countries
+wyspa;island;4;M1 | 03. Countries
+język urzędowy;official language;4;M1 | 03. Countries
+rzeka;river;4;M1 | 03. Countries
+balkon;balcony;4;M1 | 04. House & Rooms
+piwnica;basement;4;M1 | 04. House & Rooms
+łazienka;bathroom;4;M1 | 04. House & Rooms
+sypialnia dziecka;child's bedroom;4;M1 | 04. House & Rooms
+jadalnia;dining room;4;M1 | 04. House & Rooms
+drzwi;door;4;M1 | 04. House & Rooms
+garaż;garage;4;M1 | 04. House & Rooms
+ogród;garden;4;M1 | 04. House & Rooms
+kuchnia;kitchen;4;M1 | 04. House & Rooms
+salon;living room;4;M1 | 04. House & Rooms
+główna sypialnia;master bedroom;4;M1 | 04. House & Rooms
+dach;roof;4;M1 | 04. House & Rooms
+schody;stairs;4;M1 | 04. House & Rooms
+ściana;wall;4;M1 | 04. House & Rooms
+okno;window;4;M1 | 04. House & Rooms
+podłoga;floor;4;M1 | 04. House & Rooms
+parter;ground floor;4;M1 | 04. House & Rooms
+głodny;hungry;4;M1 | 04. House & Rooms
+właściciel;owner;4;M1 | 04. House & Rooms
+okrągły;round;4;M1 | 04. House & Rooms
+gabinet do pracy;study;4;M1 | 04. House & Rooms
+na górze;upstairs;4;M1 | 04. House & Rooms
+wieś;village;4;M1 | 04. House & Rooms
+fotel;armchair;4;M1 | 05. Furniture/Appliances
+dywan;carpet;4;M1 | 05. Furniture/Appliances
+kuchenka;cooker;4;M1 | 05. Furniture/Appliances
+kredens;cupboard;4;M1 | 05. Furniture/Appliances
+zmywarka;dishwasher;4;M1 | 05. Furniture/Appliances
+lodówka;fridge;4;M1 | 05. Furniture/Appliances
+kanapa;sofa;4;M1 | 05. Furniture/Appliances
+stół;table;4;M1 | 05. Furniture/Appliances
+szafa;wardrobe;4;M1 | 05. Furniture/Appliances
+w środku;inside;4;M1 | 05. Furniture/Appliances
+na zewnątrz;outside;4;M1 | 05. Furniture/Appliances
+basen;swimming pool;4;M1 | 05. Furniture/Appliances
+myć zęby;brush teeth;4;M2 | 06. Daily routine
+wrócić do domu;come back home;4;M2 | 06. Daily routine
+odrabiać lekcje;do homework;4;M2 | 06. Daily routine
+ubierać się;get dressed;4;M2 | 06. Daily routine
+wstawać;get up;4;M2 | 06. Daily routine
+iść spać;go to bed;4;M2 | 06. Daily routine
+chodzić do szkoły;go to school;4;M2 | 06. Daily routine
+brać prysznic;have a shower;4;M2 | 06. Daily routine
+jeść śniadanie;have breakfast;4;M2 | 06. Daily routine
+jeść kolację;have dinner;4;M2 | 06. Daily routine
+jeść obiad;have lunch;4;M2 | 06. Daily routine
+grać w gry wideo;play video games;4;M2 | 06. Daily routine
+oglądać filmy wideo;watch videos;4;M2 | 06. Daily routine
+liczyć;count;4;M2 | 06. Daily routine
+dyskalkulia;dyscalculia;4;M2 | 06. Daily routine
+pasować;fit;4;M2 | 06. Daily routine
+pieniądze;money;4;M2 | 06. Daily routine
+badania naukowe;research;4;M2 | 06. Daily routine
+mówić, która godzina;tell the time;4;M2 | 06. Daily routine
+budować roboty;build robots;4;M2 | 07. Free-time activities
+rozmawiać na czacie;chat online;4;M2 | 07. Free-time activities
+gotować;cook;4;M2 | 07. Free-time activities
+iść na spacer;go for a walk;4;M2 | 07. Free-time activities
+chodzić na zakupy;go shopping;4;M2 | 07. Free-time activities
+spędzać czas z przyjaciółmi;hang out with friends;4;M2 | 07. Free-time activities
+słuchać muzyki;listen to music;4;M2 | 07. Free-time activities
+uprawiać sport;play a sport;4;M2 | 07. Free-time activities
+grać w piłkę nożną;play football;4;M2 | 07. Free-time activities
+grać w gry online;play online games;4;M2 | 07. Free-time activities
+czytać książkę;read a book;4;M2 | 07. Free-time activities
+spędzać czas z rodziną;spend time with family;4;M2 | 07. Free-time activities
+pisać wiadomości do znajomych;text friends;4;M2 | 07. Free-time activities
+oglądać filmy;watch films;4;M2 | 07. Free-time activities
+oglądać mecze piłki nożnej;watch football;4;M2 | 07. Free-time activities
+oglądać telewizję;watch TV;4;M2 | 07. Free-time activities
+zajęty;busy;4;M2 | 07. Free-time activities
+spędzać czas;spend time;4;M2 | 07. Free-time activities
+ekran;screen;4;M2 | 07. Free-time activities
+zgadzać się;agree;4;M2 | 07. Free-time activities
+nudny;boring;4;M2 | 07. Free-time activities
+dziesięć minut do godziny;ten to;4;M2 | 08. The time
+dwadzieścia minut po pełnej godzinie;twenty past;4;M2 | 08. The time
+wpół do;half past;4;M2 | 08. The time
+pełna godzina;o'clock;4;M2 | 08. The time
+kwadrans po;quarter past;4;M2 | 08. The time
+za kwadrans;quarter to;4;M2 | 08. The time
+dodawać;add;4;M2 | 08. The time
+naprzód;ahead;4;M2 | 08. The time
+wschód;east;4;M2 | 08. The time
+wyimaginowany;imaginary;4;M2 | 08. The time
+linia;line;4;M2 | 08. The time
+północ;north;4;M2 | 08. The time
+południe;south;4;M2 | 08. The time
+odejmować;subtract;4;M2 | 08. The time
+zachód;west;4;M2 | 08. The time
+ogrodnictwo;gardening;4;M2 | 09. Hobbies
+robienie biżuterii;making jewellery;4;M2 | 09. Hobbies
+malowanie;painting;4;M2 | 09. Hobbies
+granie na gitarze;playing the guitar;4;M2 | 09. Hobbies
+czytanie;reading;4;M2 | 09. Hobbies
+surfowanie;surfing;4;M2 | 09. Hobbies
+robienie zdjęć;taking photographs;4;M2 | 09. Hobbies
+praca z drewnem;working with wood;4;M2 | 09. Hobbies
+aktor;actor;4;M2 | 09. Hobbies
+budować krzesła;build chairs;4;M2 | 09. Hobbies
+zbierać;collect;4;M2 | 09. Hobbies
+nie zgadzać się;disagree;4;M2 | 09. Hobbies
+modelka lub model;fashion model;4;M2 | 09. Hobbies
+drewno;wood;4;M2 | 09. Hobbies
+bejsbol;baseball;4;M2 | 10. Sports
+kręgle;bowling;4;M2 | 10. Sports
+krykiet;cricket;4;M2 | 10. Sports
+curling;curling;4;M2 | 10. Sports
+gimnastyka;gymnastics;4;M2 | 10. Sports
+hokej na lodzie;ice hockey;4;M2 | 10. Sports
+karate;karate;4;M2 | 10. Sports
+rugby;rugby;4;M2 | 10. Sports
+jazda na deskorolce;skateboarding;4;M2 | 10. Sports
+tenis stołowy;table tennis;4;M2 | 10. Sports
+przewrócić się;fall over;4;M2 | 10. Sports
+łyżwiarstwo figurowe;figure skating;4;M2 | 10. Sports
+lód;ice;4;M2 | 10. Sports
+skakać;jump;4;M2 | 10. Sports
+lądować;land;4;M2 | 10. Sports
+kręcić się;spin;4;M2 | 10. Sports
+kawiarnia;café;4;M3 | 11. Places in a town (I)
+szpital;hospital;4;M3 | 11. Places in a town (I)
+restauracja szybkiej obsługi;fast-food restaurant;4;M3 | 11. Places in a town (I)
+biblioteka;library;4;M3 | 11. Places in a town (I)
+park;park;4;M3 | 11. Places in a town (I)
+plac;square;4;M3 | 11. Places in a town (I)
+supermarket;supermarket;4;M3 | 11. Places in a town (I)
+centrum handlowe;shopping centre;4;M3 | 11. Places in a town (I)
+zajęty lub ruchliwy;busy;4;M3 | 11. Places in a town (I)
+drogi;expensive;4;M3 | 11. Places in a town (I)
+pogoda;weather;4;M3 | 11. Places in a town (I)
+lotnisko;airport;4;M3 | 12. Places in a town (II)
+bank;bank;4;M3 | 12. Places in a town (II)
+hotel;hotel;4;M3 | 12. Places in a town (II)
+muzeum;museum;4;M3 | 12. Places in a town (II)
+posterunek policji;police station;4;M3 | 12. Places in a town (II)
+poczta;post office;4;M3 | 12. Places in a town (II)
+szkoła;school;4;M3 | 12. Places in a town (II)
+stadion;stadium;4;M3 | 12. Places in a town (II)
+gość;guest;4;M3 | 12. Places in a town (II)
+mecz;match;4;M3 | 12. Places in a town (II)
+las deszczowy;rainforest;4;M3 | 12. Places in a town (II)
+kort tenisowy;tennis court;4;M3 | 12. Places in a town (II)
+osoba odwiedzająca;visitor;4;M3 | 12. Places in a town (II)
+rower;bicycle | bike;4;M3 | 13. Means of transport
+łódź;boat;4;M3 | 13. Means of transport
+autobus;bus;4;M3 | 13. Means of transport
+samochód;car;4;M3 | 13. Means of transport
+helikopter;helicopter;4;M3 | 13. Means of transport
+motocykl;motorbike;4;M3 | 13. Means of transport
+samolot;plane;4;M3 | 13. Means of transport
+taksówka;taxi;4;M3 | 13. Means of transport
+pociąg;train;4;M3 | 13. Means of transport
+tramwaj;tram;4;M3 | 13. Means of transport
+statek;ship;4;M3 | 13. Means of transport
+metro;underground train;4;M3 | 13. Means of transport
+powietrze;air;4;M3 | 13. Means of transport
+kąt;angle;4;M3 | 13. Means of transport
+łopatka wirnika;blade;4;M3 | 13. Means of transport
+śmigło;propeller;4;M3 | 13. Means of transport
+okrągły;round;4;M3 | 13. Means of transport
+prosty;straight;4;M3 | 13. Means of transport
+woda;water;4;M3 | 13. Means of transport
+plaża;beach;4;M3 | 14. Geographical features
+pustynia;desert;4;M3 | 14. Geographical features
+las;forest;4;M3 | 14. Geographical features
+wyspa;island;4;M3 | 14. Geographical features
+jezioro;lake;4;M3 | 14. Geographical features
+góra;mountain;4;M3 | 14. Geographical features
+rzeka;river;4;M3 | 14. Geographical features
+morze;sea;4;M3 | 14. Geographical features
+wulkan;volcano;4;M3 | 14. Geographical features
+wodospad;waterfall;4;M3 | 14. Geographical features
+zagrożony wyginięciem;endangered;4;M3 | 14. Geographical features
+karmić;feed;4;M3 | 14. Geographical features
+piesza wędrówka;hiking;4;M3 | 14. Geographical features
+miłośnik przyrody;nature lover;4;M3 | 14. Geographical features
+wznosić się;rise;4;M3 | 14. Geographical features
+śmieci;rubbish;4;M3 | 14. Geographical features
+wydma;sand dune;4;M3 | 14. Geographical features
+gatunek;species;4;M3 | 14. Geographical features
+akwarium;aquarium;4;M3 | 15. Fun places
+kino;cinema;4;M3 | 15. Fun places
+lodowisko;ice rink;4;M3 | 15. Fun places
+skatepark;skatepark;4;M3 | 15. Fun places
+centrum sportowe;sports centre;4;M3 | 15. Fun places
+basen;swimming pool;4;M3 | 15. Fun places
+teatr;theatre;4;M3 | 15. Fun places
+zoo;zoo;4;M3 | 15. Fun places
+pożyczać;borrow;4;M3 | 15. Fun places
+przynosić;bring;4;M3 | 15. Fun places
+przyjęcie;party;4;M3 | 15. Fun places
+deskorolka;skateboard;4;M3 | 15. Fun places
+biwakować;camp;4;M4 | 16. Holiday activities
+łowić ryby;fish;4;M4 | 16. Holiday activities
+urządzać grilla;have a barbecue;4;M4 | 16. Holiday activities
+wędrować;hike;4;M4 | 16. Holiday activities
+żeglować;sail;4;M4 | 16. Holiday activities
+surfować;surf;4;M4 | 16. Holiday activities
+pływać;swim;4;M4 | 16. Holiday activities
+robić selfie;take selfies;4;M4 | 16. Holiday activities
+kochany lub ukochana osoba;darling;4;M4 | 16. Holiday activities
+tęsknić;miss;4;M4 | 16. Holiday activities
+robić zakupy;shop;4;M4 | 16. Holiday activities
+pochmurny;cloudy;4;M4 | 17. Weather
+mglisty;foggy;4;M4 | 17. Weather
+deszcz;rain;4;M4 | 17. Weather
+śnieg;snow;4;M4 | 17. Weather
+słoneczny;sunny;4;M4 | 17. Weather
+wietrzny;windy;4;M4 | 17. Weather
+gorący;hot;4;M4 | 17. Weather
+ciepły;warm;4;M4 | 17. Weather
+zimny;cold;4;M4 | 17. Weather
+chłodny;cool;4;M4 | 17. Weather
+fantastyczny;fantastic;4;M4 | 17. Weather
+pakować;pack;4;M4 | 17. Weather
+odwiedzać;visit;4;M4 | 17. Weather
+buty za kostkę;boots;4;M4 | 18. Clothes
+płaszcz;coat;4;M4 | 18. Clothes
+sukienka;dress;4;M4 | 18. Clothes
+kapelusz;hat;4;M4 | 18. Clothes
+dżinsy;jeans;4;M4 | 18. Clothes
+sweter;jumper;4;M4 | 18. Clothes
+płaszcz przeciwdeszczowy;raincoat;4;M4 | 18. Clothes
+sandały;sandals;4;M4 | 18. Clothes
+szalik;scarf;4;M4 | 18. Clothes
+buty;shoes;4;M4 | 18. Clothes
+szorty;shorts;4;M4 | 18. Clothes
+spódnica;skirt;4;M4 | 18. Clothes
+skarpetki;socks;4;M4 | 18. Clothes
+okulary przeciwsłoneczne;sunglasses;4;M4 | 18. Clothes
+buty sportowe;trainers;4;M4 | 18. Clothes
+spodnie;trousers;4;M4 | 18. Clothes
+koszulka;T-shirt;4;M4 | 18. Clothes
+cena;price;4;M4 | 18. Clothes
+gotowy;ready;4;M4 | 18. Clothes
+samochodzik w lunaparku;bumper car;4;M4 | 19. Amusement park
+karuzela łańcuchowa;chair swing;4;M4 | 19. Amusement park
+diabelski młyn;Ferris wheel;4;M4 | 19. Amusement park
+nawiedzony dom;haunted house;4;M4 | 19. Amusement park
+dmuchany zamek;bouncy castle;4;M4 | 19. Amusement park
+karuzela;merry-go-round;4;M4 | 19. Amusement park
+statek piracki;pirate ship;4;M4 | 19. Amusement park
+kolejka górska;rollercoaster;4;M4 | 19. Amusement park
+filiżankowa karuzela;teacups;4;M4 | 19. Amusement park
+wodna atrakcja w parku rozrywki;water ride;4;M4 | 19. Amusement park
+koniec;end;4;M4 | 19. Amusement park
+zmoknąć;get wet;4;M4 | 19. Amusement park
+później;later;4;M4 | 19. Amusement park
+nadal;still;4;M4 | 19. Amusement park
+kurczak;chicken;4;M4 | 20. Farm animals
+krowa;cow;4;M4 | 20. Farm animals
+kaczka;duck;4;M4 | 20. Farm animals
+żaba;frog;4;M4 | 20. Farm animals
+koza;goat;4;M4 | 20. Farm animals
+koń;horse;4;M4 | 20. Farm animals
+szczeniak;puppy;4;M4 | 20. Farm animals
+królik;rabbit;4;M4 | 20. Farm animals
+owca;sheep;4;M4 | 20. Farm animals
+indyk;turkey;4;M4 | 20. Farm animals
+zdążyć na pociąg;catch the train;4;M4 | 20. Farm animals
+pomoc;help;4;M4 | 20. Farm animals
+doić krowy;milk the cows;4;M4 | 20. Farm animals
+zostawać;stay;4;M4 | 20. Farm animals
+dbać;take care;4;M4 | 20. Farm animals
+zły;angry;4;M5 | 21. Feelings
+znudzony;bored;4;M5 | 21. Feelings
+podekscytowany;excited;4;M5 | 21. Feelings
+smutny;sad;4;M5 | 21. Feelings
+przestraszony;scared;4;M5 | 21. Feelings
+zaskoczony;surprised;4;M5 | 21. Feelings
+zmęczony;tired;4;M5 | 21. Feelings
+zmartwiony;worried;4;M5 | 21. Feelings
+wypadek samochodowy;car accident;4;M5 | 21. Feelings
+w ogniu;on fire;4;M5 | 21. Feelings
+w wiadomościach;on the news;4;M5 | 21. Feelings
+zgłaszać;report;4;M5 | 21. Feelings
+nadal;still;4;M5 | 21. Feelings
+tańczyli na przyjęciach;danced at parties;4;M5 | 22. Life in the past
+mieszkali w małych domach lub w miastach;lived in small houses | lived in cities;4;M5 | 22. Life in the past
+bawili się na ulicach;played in the streets;4;M5 | 22. Life in the past
+podróżowali pociągiem;travelled by train;4;M5 | 22. Life in the past
+oglądali przedstawienia w teatrach;watched plays at theatres;4;M5 | 22. Life in the past
+pracowali w fabrykach;worked in factories;4;M5 | 22. Life in the past
+tkanina;cloth;4;M5 | 22. Life in the past
+wieś lub tereny wiejskie;countryside;4;M5 | 22. Life in the past
+fabryka;factory;4;M5 | 22. Life in the past
+wynalazek;invention;4;M5 | 22. Life in the past
+maszyna;machine;4;M5 | 22. Life in the past
+głównie;mostly;4;M5 | 22. Life in the past
+biedny;poor;4;M5 | 22. Life in the past
+bogaty;rich;4;M5 | 22. Life in the past
+zatłoczony;crowded;4;M5 | 22. Life in the past
+praca;job;4;M5 | 22. Life in the past
+niebezpieczny;dangerous;4;M5 | 22. Life in the past
+pieniądze;money;4;M5 | 22. Life in the past
+aktor;actor;4;M5 | 23. Jobs
+kucharz;chef;4;M5 | 23. Jobs
+lekarz;doctor;4;M5 | 23. Jobs
+dentysta;dentist;4;M5 | 23. Jobs
+rolnik;farmer;4;M5 | 23. Jobs
+pielęgniarka lub pielęgniarz;nurse;4;M5 | 23. Jobs
+pilot;pilot;4;M5 | 23. Jobs
+policjant;police officer;4;M5 | 23. Jobs
+sprzedawca;shop assistant;4;M5 | 23. Jobs
+weterynarz;vet;4;M5 | 23. Jobs
+aktorka;actress;4;M5 | 23. Jobs
+publiczność;audience;4;M5 | 23. Jobs
+ubrania;clothes;4;M5 | 23. Jobs
+gasić pożary;fight fires;4;M5 | 23. Jobs
+egzamin z latania;flying exam;4;M5 | 23. Jobs
+na pełen etat;full-time;4;M5 | 23. Jobs
+przestrzeń kosmiczna;space;4;M5 | 23. Jobs
+pomnik;statue;4;M5 | 23. Jobs
+ramię;arm;4;M5 | 24. Parts of the body
+ciało;body;4;M5 | 24. Parts of the body
+ucho;ear;4;M5 | 24. Parts of the body
+oko;eye;4;M5 | 24. Parts of the body
+twarz;face;4;M5 | 24. Parts of the body
+palec;finger;4;M5 | 24. Parts of the body
+stopa;foot;4;M5 | 24. Parts of the body
+włosy;hair;4;M5 | 24. Parts of the body
+dłoń;hand;4;M5 | 24. Parts of the body
+głowa;head;4;M5 | 24. Parts of the body
+noga;leg;4;M5 | 24. Parts of the body
+usta;mouth;4;M5 | 24. Parts of the body
+nos;nose;4;M5 | 24. Parts of the body
+ogon;tail;4;M5 | 24. Parts of the body
+ząb;tooth;4;M5 | 24. Parts of the body
+skrzydło;wing;4;M5 | 24. Parts of the body
+bać się (czegoś);afraid of;4;M5 | 24. Parts of the body
+zły;angry;4;M5 | 24. Parts of the body
+stworzenie;creature;4;M5 | 24. Parts of the body
+sławny;famous;4;M5 | 24. Parts of the body
+mitologia;mythology;4;M5 | 24. Parts of the body
+aligator;alligator;4;M5 | 25. Wild animals
+niedźwiedź;bear;4;M5 | 25. Wild animals
+wielbłąd;camel;4;M5 | 25. Wild animals
+słoń;elephant;4;M5 | 25. Wild animals
+żyrafa;giraffe;4;M5 | 25. Wild animals
+hipopotam;hippo;4;M5 | 25. Wild animals
+kangur;kangaroo;4;M5 | 25. Wild animals
+lew;lion;4;M5 | 25. Wild animals
+małpa;monkey;4;M5 | 25. Wild animals
+panda;panda;4;M5 | 25. Wild animals
+papuga;parrot;4;M5 | 25. Wild animals
+wąż;snake;4;M5 | 25. Wild animals
+karetka pogotowia;ambulance;4;M5 | 25. Wild animals
+huk;bang;4;M5 | 25. Wild animals
+gałąź;branch;4;M5 | 25. Wild animals
+znokautować;knock out;4;M5 | 25. Wild animals
+dumny;proud;4;M5 | 25. Wild animals
+burza;storm;4;M5 | 25. Wild animals
+wołowina;beef;4;M6 | 26. Food/Drinks (I)
+czarna herbata;black tea;4;M6 | 26. Food/Drinks (I)
+kurczak;chicken;4;M6 | 26. Food/Drinks (I)
+ciasto czekoladowe;chocolate cake;4;M6 | 26. Food/Drinks (I)
+kawa;coffee;4;M6 | 26. Food/Drinks (I)
+desery;desserts;4;M6 | 26. Food/Drinks (I)
+napoje;drinks;4;M6 | 26. Food/Drinks (I)
+ryba;fish;4;M6 | 26. Food/Drinks (I)
+zupa cebulowa;onion soup;4;M6 | 26. Food/Drinks (I)
+lody;ice cream;4;M6 | 26. Food/Drinks (I)
+posiłki;meals;4;M6 | 26. Food/Drinks (I)
+sok pomarańczowy;orange juice;4;M6 | 26. Food/Drinks (I)
+naleśniki;pancakes;4;M6 | 26. Food/Drinks (I)
+makaron;pasta;4;M6 | 26. Food/Drinks (I)
+woda;water;4;M6 | 26. Food/Drinks (I)
+kucharz;chef;4;M6 | 26. Food/Drinks (I)
+kamera kucharza;chef cam;4;M6 | 26. Food/Drinks (I)
+kończyć;finish;4;M6 | 26. Food/Drinks (I)
+wychodzić;leave;4;M6 | 26. Food/Drinks (I)
+menu;menu;4;M6 | 26. Food/Drinks (I)
+zamawiać;order;4;M6 | 26. Food/Drinks (I)
+dzielić się;share;4;M6 | 26. Food/Drinks (I)
+kran;tap;4;M6 | 26. Food/Drinks (I)
+herbatniki;biscuits;4;M6 | 27. Food/Drinks (II)
+chleb;bread;4;M6 | 27. Food/Drinks (II)
+płatki śniadaniowe;cereal;4;M6 | 27. Food/Drinks (II)
+ser;cheese;4;M6 | 27. Food/Drinks (II)
+jajko;egg;4;M6 | 27. Food/Drinks (II)
+miód;honey;4;M6 | 27. Food/Drinks (II)
+mięso;meat;4;M6 | 27. Food/Drinks (II)
+mleko;milk;4;M6 | 27. Food/Drinks (II)
+ziemniaki;potatoes;4;M6 | 27. Food/Drinks (II)
+ryż;rice;4;M6 | 27. Food/Drinks (II)
+sałatka;salad;4;M6 | 27. Food/Drinks (II)
+pomidory;tomatoes;4;M6 | 27. Food/Drinks (II)
+kanapka;sandwich;4;M6 | 27. Food/Drinks (II)
+jogurt;yoghurt;4;M6 | 27. Food/Drinks (II)
+później;afterwards;4;M6 | 27. Food/Drinks (II)
+spakowany posiłek;packed lunch;4;M6 | 27. Food/Drinks (II)
+podawać;serve;4;M6 | 27. Food/Drinks (II)
+torba;bag;4;M6 | 28. Containers - Food/Drinks
+batonik;bar;4;M6 | 28. Containers - Food/Drinks
+butelka;bottle;4;M6 | 28. Containers - Food/Drinks
+pudełko;box;4;M6 | 28. Containers - Food/Drinks
+puszka;can;4;M6 | 28. Containers - Food/Drinks
+karton;carton;4;M6 | 28. Containers - Food/Drinks
+cola;cola;4;M6 | 28. Containers - Food/Drinks
+chipsy;crisps;4;M6 | 28. Containers - Food/Drinks
+dżem;jam;4;M6 | 28. Containers - Food/Drinks
+słoik;jar;4;M6 | 28. Containers - Food/Drinks
+mleko;milk;4;M6 | 28. Containers - Food/Drinks
+olej;oil;4;M6 | 28. Containers - Food/Drinks
+paczka;packet;4;M6 | 28. Containers - Food/Drinks
+cukier;sugar;4;M6 | 28. Containers - Food/Drinks
+pojemnik;container;4;M6 | 28. Containers - Food/Drinks
+kilogram;kilo;4;M6 | 28. Containers - Food/Drinks
+płyn;liquid;4;M6 | 28. Containers - Food/Drinks
+litr;litre;4;M6 | 28. Containers - Food/Drinks
+tworzyć, stanowić;make up;4;M6 | 28. Containers - Food/Drinks
+cząstka;particle;4;M6 | 28. Containers - Food/Drinks
+nalewać;pour;4;M6 | 28. Containers - Food/Drinks
+kształt;shape;4;M6 | 28. Containers - Food/Drinks
+ciało stałe;solid;4;M6 | 28. Containers - Food/Drinks
+szarlotka;apple pie;4;M6 | 29. Food/Drinks (III)
+ciasto marchewkowe;carrot cake;4;M6 | 29. Food/Drinks (III)
+burger z kurczakiem;chicken burger;4;M6 | 29. Food/Drinks (III)
+deser;dessert;4;M6 | 29. Food/Drinks (III)
+lemoniada;lemonade;4;M6 | 29. Food/Drinks (III)
+muffin;muffin;4;M6 | 29. Food/Drinks (III)
+sok pomarańczowy;orange juice;4;M6 | 29. Food/Drinks (III)
+pizza;pizza;4;M6 | 29. Food/Drinks (III)
+popcorn;popcorn;4;M6 | 29. Food/Drinks (III)
+kiełbaski;sausages;4;M6 | 29. Food/Drinks (III)
+przekąska;snack;4;M6 | 29. Food/Drinks (III)
+kanapka z tuńczykiem;tuna sandwich;4;M6 | 29. Food/Drinks (III)
+kość;bone;4;M6 | 29. Food/Drinks (III)
+wybór;choice;4;M6 | 29. Food/Drinks (III)
+zawierać;contain;4;M6 | 29. Food/Drinks (III)
+tłuszcz;fat;4;M6 | 29. Food/Drinks (III)
+świeży;fresh;4;M6 | 29. Food/Drinks (III)
+domowej roboty;homemade;4;M6 | 29. Food/Drinks (III)
+mineralny;mineral;4;M6 | 29. Food/Drinks (III)
+opcja;option;4;M6 | 29. Food/Drinks (III)
+sól;salt;4;M6 | 29. Food/Drinks (III)
+witamina;vitamin;4;M6 | 29. Food/Drinks (III)
+piec;bake;4;M6 | 30. Ways to cook
+ubijać;beat;4;M6 | 30. Ways to cook
+gotować we wrzątku;boil;4;M6 | 30. Ways to cook
+kroić;cut;4;M6 | 30. Ways to cook
+smażyć;fry;4;M6 | 30. Ways to cook
+topić;melt;4;M6 | 30. Ways to cook
+mieszać;mix;4;M6 | 30. Ways to cook
+nalewać;pour;4;M6 | 30. Ways to cook
+piec mięso;roast;4;M6 | 30. Ways to cook
+mieszać łyżką;stir;4;M6 | 30. Ways to cook
+czas gotowania;cooking time;4;M6 | 30. Ways to cook
+chłodzić;cool;4;M6 | 30. Ways to cook
+składniki;ingredients;4;M6 | 30. Ways to cook
+piekarnik;oven;4;M6 | 30. Ways to cook
+czas przygotowania;preparation time;4;M6 | 30. Ways to cook
+okrągły kształt;round shape;4;M6 | 30. Ways to cook
+miękkie ciasto;soft dough;4;M6 | 30. Ways to cook
+być (be) — Past Simple;was;4;M6 | 31. Irregular Verbs
+znosić, dźwigać (bear) — Past Simple;bore;4;M6 | 31. Irregular Verbs
+bić, pokonywać (beat) — Past Simple;beat;4;M6 | 31. Irregular Verbs
+stawać się (become) — Past Simple;became;4;M6 | 31. Irregular Verbs
+zaczynać (begin) — Past Simple;began;4;M6 | 31. Irregular Verbs
+gryźć (bite) — Past Simple;bit;4;M6 | 31. Irregular Verbs
+dmuchać (blow) — Past Simple;blew;4;M6 | 31. Irregular Verbs
+łamać (break) — Past Simple;broke;4;M6 | 31. Irregular Verbs
+przynosić (bring) — Past Simple;brought;4;M6 | 31. Irregular Verbs
+budować (build) — Past Simple;built;4;M6 | 31. Irregular Verbs
+palić się (burn) — Past Simple;burnt | burned;4;M6 | 31. Irregular Verbs
+pękać, wybuchać (burst) — Past Simple;burst;4;M6 | 31. Irregular Verbs
+kupować (buy) — Past Simple;bought;4;M6 | 31. Irregular Verbs
+móc, potrafić (can) — Past Simple;could;4;M6 | 31. Irregular Verbs
+łapać (catch) — Past Simple;caught;4;M6 | 31. Irregular Verbs
+wybierać (choose) — Past Simple;chose;4;M6 | 31. Irregular Verbs
+przychodzić (come) — Past Simple;came;4;M6 | 31. Irregular Verbs
+kosztować (cost) — Past Simple;cost;4;M6 | 31. Irregular Verbs
+ciąć (cut) — Past Simple;cut;4;M6 | 31. Irregular Verbs
+radzić sobie, zajmować się (deal) — Past Simple;dealt;4;M6 | 31. Irregular Verbs
+kopać (dig) — Past Simple;dug;4;M6 | 31. Irregular Verbs
+robić (do) — Past Simple;did;4;M6 | 31. Irregular Verbs
+rysować (draw) — Past Simple;drew;4;M6 | 31. Irregular Verbs
+śnić, marzyć (dream) — Past Simple;dreamt | dreamed;4;M6 | 31. Irregular Verbs
+pić (drink) — Past Simple;drank;4;M6 | 31. Irregular Verbs
+prowadzić pojazd (drive) — Past Simple;drove;4;M6 | 31. Irregular Verbs
+jeść (eat) — Past Simple;ate;4;M6 | 31. Irregular Verbs
+upadać (fall) — Past Simple;fell;4;M6 | 31. Irregular Verbs
+karmić (feed) — Past Simple;fed;4;M6 | 31. Irregular Verbs
+czuć (feel) — Past Simple;felt;4;M6 | 31. Irregular Verbs
+walczyć (fight) — Past Simple;fought;4;M6 | 31. Irregular Verbs
+znajdować (find) — Past Simple;found;4;M6 | 31. Irregular Verbs
+latać (fly) — Past Simple;flew;4;M6 | 31. Irregular Verbs
+zabraniać (forbid) — Past Simple;forbade;4;M6 | 31. Irregular Verbs
+zapominać (forget) — Past Simple;forgot;4;M6 | 31. Irregular Verbs
+wybaczać (forgive) — Past Simple;forgave;4;M6 | 31. Irregular Verbs
+zamarzać (freeze) — Past Simple;froze;4;M6 | 31. Irregular Verbs
+dostawać (get) — Past Simple;got;4;M6 | 31. Irregular Verbs
+dawać (give) — Past Simple;gave;4;M6 | 31. Irregular Verbs
+iść, jechać (go) — Past Simple;went;4;M6 | 31. Irregular Verbs
+rosnąć (grow) — Past Simple;grew;4;M6 | 31. Irregular Verbs
+wieszać (hang) — Past Simple;hung | hanged;4;M6 | 31. Irregular Verbs
+mieć (have) — Past Simple;had;4;M6 | 31. Irregular Verbs
+słyszeć (hear) — Past Simple;heard;4;M6 | 31. Irregular Verbs
+ukrywać (hide) — Past Simple;hid;4;M6 | 31. Irregular Verbs
+uderzać (hit) — Past Simple;hit;4;M6 | 31. Irregular Verbs
+trzymać (hold) — Past Simple;held;4;M6 | 31. Irregular Verbs
+ranić (hurt) — Past Simple;hurt;4;M6 | 31. Irregular Verbs
+zachowywać, trzymać (keep) — Past Simple;kept;4;M6 | 31. Irregular Verbs
+wiedzieć, znać (know) — Past Simple;knew;4;M6 | 31. Irregular Verbs
+kłaść (lay) — Past Simple;laid;4;M6 | 31. Irregular Verbs
+prowadzić (lead) — Past Simple;led;4;M6 | 31. Irregular Verbs
+uczyć się (learn) — Past Simple;learnt | learned;4;M6 | 31. Irregular Verbs
+opuszczać, wychodzić (leave) — Past Simple;left;4;M6 | 31. Irregular Verbs
+pożyczać komuś (lend) — Past Simple;lent;4;M6 | 31. Irregular Verbs
+pozwalać (let) — Past Simple;let;4;M6 | 31. Irregular Verbs
+leżeć (lie) — Past Simple;lay;4;M6 | 31. Irregular Verbs
+zapalać (light) — Past Simple;lit;4;M6 | 31. Irregular Verbs
+tracić, przegrywać (lose) — Past Simple;lost;4;M6 | 31. Irregular Verbs
+robić, tworzyć (make) — Past Simple;made;4;M6 | 31. Irregular Verbs
+znaczyć (mean) — Past Simple;meant;4;M6 | 31. Irregular Verbs
+spotykać (meet) — Past Simple;met;4;M6 | 31. Irregular Verbs
+płacić (pay) — Past Simple;paid;4;M6 | 31. Irregular Verbs
+kłaść, umieszczać (put) — Past Simple;put;4;M6 | 31. Irregular Verbs
+czytać (read) — Past Simple;read;4;M6 | 31. Irregular Verbs
+jeździć (na rowerze lub koniu) (ride) — Past Simple;rode;4;M6 | 31. Irregular Verbs
+dzwonić (ring) — Past Simple;rang;4;M6 | 31. Irregular Verbs
+wznosić się (rise) — Past Simple;rose;4;M6 | 31. Irregular Verbs
+biegać (run) — Past Simple;ran;4;M6 | 31. Irregular Verbs
+mówić, powiedzieć (say) — Past Simple;said;4;M6 | 31. Irregular Verbs
+widzieć (see) — Past Simple;saw;4;M6 | 31. Irregular Verbs
+sprzedawać (sell) — Past Simple;sold;4;M6 | 31. Irregular Verbs
+wysyłać (send) — Past Simple;sent;4;M6 | 31. Irregular Verbs
+ustawiać (set) — Past Simple;set;4;M6 | 31. Irregular Verbs
+szyć (sew) — Past Simple;sewed;4;M6 | 31. Irregular Verbs
+potrząsać (shake) — Past Simple;shook;4;M6 | 31. Irregular Verbs
+świecić (shine) — Past Simple;shone;4;M6 | 31. Irregular Verbs
+strzelać (shoot) — Past Simple;shot;4;M6 | 31. Irregular Verbs
+pokazywać (show) — Past Simple;showed;4;M6 | 31. Irregular Verbs
+zamykać (shut) — Past Simple;shut;4;M6 | 31. Irregular Verbs
+śpiewać (sing) — Past Simple;sang;4;M6 | 31. Irregular Verbs
+siedzieć (sit) — Past Simple;sat;4;M6 | 31. Irregular Verbs
+spać (sleep) — Past Simple;slept;4;M6 | 31. Irregular Verbs
+pachnieć, czuć zapach (smell) — Past Simple;smelt | smelled;4;M6 | 31. Irregular Verbs
+mówić, rozmawiać (speak) — Past Simple;spoke;4;M6 | 31. Irregular Verbs
+literować (spell) — Past Simple;spelt | spelled;4;M6 | 31. Irregular Verbs
+spędzać, wydawać (spend) — Past Simple;spent;4;M6 | 31. Irregular Verbs
+stać (stand) — Past Simple;stood;4;M6 | 31. Irregular Verbs
+kraść (steal) — Past Simple;stole;4;M6 | 31. Irregular Verbs
+przyklejać, tkwić (stick) — Past Simple;stuck;4;M6 | 31. Irregular Verbs
+żądlić (sting) — Past Simple;stung;4;M6 | 31. Irregular Verbs
+przysięgać (swear) — Past Simple;swore;4;M6 | 31. Irregular Verbs
+zamiatać (sweep) — Past Simple;swept;4;M6 | 31. Irregular Verbs
+pływać (swim) — Past Simple;swam;4;M6 | 31. Irregular Verbs
+brać (take) — Past Simple;took;4;M6 | 31. Irregular Verbs
+uczyć kogoś (teach) — Past Simple;taught;4;M6 | 31. Irregular Verbs
+drzeć (tear) — Past Simple;tore;4;M6 | 31. Irregular Verbs
+opowiadać, mówić (tell) — Past Simple;told;4;M6 | 31. Irregular Verbs
+myśleć (think) — Past Simple;thought;4;M6 | 31. Irregular Verbs
+rzucać (throw) — Past Simple;threw;4;M6 | 31. Irregular Verbs
+rozumieć (understand) — Past Simple;understood;4;M6 | 31. Irregular Verbs
+budzić się (wake) — Past Simple;woke;4;M6 | 31. Irregular Verbs
+nosić ubranie (wear) — Past Simple;wore;4;M6 | 31. Irregular Verbs
+wygrywać (win) — Past Simple;won;4;M6 | 31. Irregular Verbs
+pisać (write) — Past Simple;wrote;4;M6 | 31. Irregular Verbs
