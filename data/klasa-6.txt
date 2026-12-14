@@ -1,787 +1,787 @@
-# FiMova - KLASA 5 - #English 2 (Jenny Dooley, Express Publishing)
+# FiMova - KLASA 6 - #English 2 (Jenny Dooley, Express Publishing)
 # Zrodlo: zdjecia Word List s. 136-141 (Unit 1-30 i More words), Irregular Verbs s. 144.
 # Word List w tej ksiazce ma te same hasla, ktore wczesniej opracowano jako klase 7.
 # 569 fiszek z Unit 1-30, plus 105 II form i 105 III form czasownikow nieregularnych.
 # Pytanie o Past Simple / Past Participle wskazuje odpowiednia forme.
 # Polskie znaczenia: opracowanie do FiMova na podstawie angielskiej listy z ksiazki.
 # Format: polski;angielski | alternatywa;klasa;rozdzial
-# Kodowanie UTF-8. Na GitHubie podmien tylko data/klasa-5.txt.
-pracownia plastyczna;art room;5;M1 | 01. School areas
-sala lekcyjna;classroom;5;M1 | 01. School areas
-pracownia komputerowa;computer lab;5;M1 | 01. School areas
-sala gimnastyczna;gym;5;M1 | 01. School areas
-gabinet dyrektora szkoły;headteacher's office;5;M1 | 01. School areas
-biblioteka;library;5;M1 | 01. School areas
-sala muzyczna;music room;5;M1 | 01. School areas
-gabinet pielęgniarki;nurse's office;5;M1 | 01. School areas
-plac zabaw;playground;5;M1 | 01. School areas
-korytarz szkolny;school corridor;5;M1 | 01. School areas
-pracownia przyrodnicza;science lab;5;M1 | 01. School areas
-pokój nauczycielski;staff room;5;M1 | 01. School areas
-zgadywać;guess;5;M1 | 01. School areas
-opuszczać, wychodzić;leave;5;M1 | 01. School areas
-zdejmować;take off;5;M1 | 01. School areas
-sprzątać, porządkować;tidy up;5;M1 | 01. School areas
-niezdrowy;unhealthy;5;M1 | 01. School areas
-sprzątać ze stołu;clear the table;5;M1 | 02. Chores
-kosić trawę;cut the grass;5;M1 | 02. Chores
-zmywać naczynia;do the washing-up;5;M1 | 02. Chores
-ścierać kurze z mebli;dust the furniture;5;M1 | 02. Chores
-prasować ubrania;iron the clothes;5;M1 | 02. Chores
-wkładać pranie do pralki;load the washing machine;5;M1 | 02. Chores
-ścielić łóżko;make my bed;5;M1 | 02. Chores
-myć podłogę mopem;mop the floor;5;M1 | 02. Chores
-nakrywać do stołu;set the table;5;M1 | 02. Chores
-sprzątać swój pokój;tidy my room;5;M1 | 02. Chores
-odkurzać dywany;vacuum the carpets;5;M1 | 02. Chores
-podlewać rośliny;water the plants;5;M1 | 02. Chores
-trudny;difficult;5;M1 | 02. Chores
-hałas;noise;5;M1 | 02. Chores
-po drodze;on the way;5;M1 | 02. Chores
-podnosić;pick up;5;M1 | 02. Chores
-cichy;quiet;5;M1 | 02. Chores
-broda;beard;5;M1 | 03. Appearance
-blond, jasnowłosy;blonde;5;M1 | 03. Appearance
-kręcony;curly;5;M1 | 03. Appearance
-jasny (np. o włosach);fair;5;M1 | 03. Appearance
-okulary;glasses;5;M1 | 03. Appearance
-długi;long;5;M1 | 03. Appearance
-wąsy;moustache;5;M1 | 03. Appearance
-krótki;short;5;M1 | 03. Appearance
-szczupły;slim;5;M1 | 03. Appearance
-prosty;straight;5;M1 | 03. Appearance
-wysoki;tall;5;M1 | 03. Appearance
-szczupły, chudy;thin;5;M1 | 03. Appearance
-falowany;wavy;5;M1 | 03. Appearance
-dobrze zbudowany;well-built;5;M1 | 03. Appearance
-nosić;carry;5;M1 | 03. Appearance
-każdy;each;5;M1 | 03. Appearance
-gen;gene;5;M1 | 03. Appearance
-informacja;information;5;M1 | 03. Appearance
-skóra;skin;5;M1 | 03. Appearance
-badminton;badminton;5;M1 | 04. Sports
-krykiet;cricket;5;M1 | 04. Sports
-golf;golf;5;M1 | 04. Sports
-hokej na lodzie;ice hockey;5;M1 | 04. Sports
-narciarstwo;skiing;5;M1 | 04. Sports
-pływanie;swimming;5;M1 | 04. Sports
-piłka;ball;5;M1 | 04. Sports
-kij sportowy (np. do krykieta);bat;5;M1 | 04. Sports
-kij golfowy;club;5;M1 | 04. Sports
-rękawice;gloves;5;M1 | 04. Sports
-gogle;goggles;5;M1 | 04. Sports
-kask;helmet;5;M1 | 04. Sports
-ochraniacz;pad;5;M1 | 04. Sports
-kijek narciarski;pole;5;M1 | 04. Sports
-krążek hokejowy;puck;5;M1 | 04. Sports
-rakieta (sportowa);racquet;5;M1 | 04. Sports
-lotka (do badmintona);shuttlecock;5;M1 | 04. Sports
-narta;ski;5;M1 | 04. Sports
-kij (np. hokejowy);stick;5;M1 | 04. Sports
-czepek pływacki;swimming cap;5;M1 | 04. Sports
-strój kąpielowy;swimsuit;5;M1 | 04. Sports
-zbierać;collect;5;M1 | 04. Sports
-ciemność;dark;5;M1 | 04. Sports
-trawa;grass;5;M1 | 04. Sports
-ziemia, grunt;ground;5;M1 | 04. Sports
-wzgórze;hill;5;M1 | 04. Sports
-sportowcy;sportspeople;5;M1 | 04. Sports
-wieś;village;5;M1 | 04. Sports
-odważny;brave;5;M1 | 05. Character
-ostrożny;careful;5;M1 | 05. Character
-miły, życzliwy;kind;5;M1 | 05. Character
-leniwy;lazy;5;M1 | 05. Character
-nieporządny;messy;5;M1 | 05. Character
-hałaśliwy;noisy;5;M1 | 05. Character
-cierpliwy;patient;5;M1 | 05. Character
-cichy, spokojny;quiet;5;M1 | 05. Character
-poważny;serious;5;M1 | 05. Character
-zgadzać się;agree;5;M1 | 05. Character
-znakomicie, świetnie;brilliantly;5;M1 | 05. Character
-działalność charytatywna;charity;5;M1 | 05. Character
-zbierać;collect;5;M1 | 05. Character
-głodny;hungry;5;M1 | 05. Character
-powód;reason;5;M1 | 05. Character
-kupować pamiątki;buy souvenirs;5;M2 | 06. Holiday activities I
-jeździć na rowerze;go cycling;5;M2 | 06. Holiday activities I
-wybrać się na wycieczkę łodzią;go on a boat trip;5;M2 | 06. Holiday activities I
-wybrać się na zwiedzanie;go on a tour;5;M2 | 06. Holiday activities I
-zwiedzać;go sightseeing;5;M2 | 06. Holiday activities I
-nurkować z rurką;go snorkelling;5;M2 | 06. Holiday activities I
-uprawiać windsurfing;go windsurfing;5;M2 | 06. Holiday activities I
-próbować lokalnych potraw;try local dishes;5;M2 | 06. Holiday activities I
-No dalej!, Daj spokój!;Oh, come on;5;M2 | 06. Holiday activities I
-dobrze się bawić;have a good time;5;M2 | 06. Holiday activities I
-tęsknić (za kimś), brakować;miss;5;M2 | 06. Holiday activities I
-część;part;5;M2 | 06. Holiday activities I
-właściwy, prawidłowy;right;5;M2 | 06. Holiday activities I
-wysyłać;send;5;M2 | 06. Holiday activities I
-budować zamek z piasku;build a sandcastle;5;M2 | 07. Holiday activities II
-puszczać latawiec;fly a kite;5;M2 | 07. Holiday activities II
-jeździć na łyżwach;go ice skating;5;M2 | 07. Holiday activities II
-pływać kajakiem;go kayaking;5;M2 | 07. Holiday activities II
-wybrać się w podróż samochodem;go on a road trip;5;M2 | 07. Holiday activities II
-jeździć na rolkach;go rollerblading;5;M2 | 07. Holiday activities II
-jeździć na snowboardzie;go snowboarding;5;M2 | 07. Holiday activities II
-jeździć na osiołku;ride a donkey;5;M2 | 07. Holiday activities II
-sam, samotny;alone;5;M2 | 07. Holiday activities II
-wierzyć w siebie;believe in myself;5;M2 | 07. Holiday activities II
-poddawać się;give up;5;M2 | 07. Holiday activities II
-przyroda;nature;5;M2 | 07. Holiday activities II
-szanować;respect;5;M2 | 07. Holiday activities II
-gwiazda;star;5;M2 | 07. Holiday activities II
-burza;storm;5;M2 | 07. Holiday activities II
-apteczka pierwszej pomocy;first aid kit;5;M2 | 08. Holiday equipment
-nóż;knife;5;M2 | 08. Holiday equipment
-zapalniczka;lighter;5;M2 | 08. Holiday equipment
-mapa;map;5;M2 | 08. Holiday equipment
-zapałka;match;5;M2 | 08. Holiday equipment
-lina;rope;5;M2 | 08. Holiday equipment
-latarka;torch;5;M2 | 08. Holiday equipment
-gwizdek;whistle;5;M2 | 08. Holiday equipment
-jagoda, owoc jagodowy;berry;5;M2 | 08. Holiday equipment
-ptak;bird;5;M2 | 08. Holiday equipment
-most;bridge;5;M2 | 08. Holiday equipment
-odkrywać, badać;explore;5;M2 | 08. Holiday equipment
-szukać;look for;5;M2 | 08. Holiday equipment
-zaginiony, brakujący;missing;5;M2 | 08. Holiday equipment
-uważać, zwracać uwagę;pay attention;5;M2 | 08. Holiday equipment
-uświadamiać sobie;realise;5;M2 | 08. Holiday equipment
-świecić;shine;5;M2 | 08. Holiday equipment
-prowadzić (pojazd);drive;5;M2 | 09. Transport verbs
-latać;fly;5;M2 | 09. Transport verbs
-wysiadać (z pojazdu);get off;5;M2 | 09. Transport verbs
-wsiadać (do pojazdu);get on;5;M2 | 09. Transport verbs
-wynajmować;hire;5;M2 | 09. Transport verbs
-lądować;land;5;M2 | 09. Transport verbs
-spóźnić się na (środek transportu);miss;5;M2 | 09. Transport verbs
-jeździć (np. na rowerze);ride;5;M2 | 09. Transport verbs
-wiosłować;row;5;M2 | 09. Transport verbs
-żeglować;sail;5;M2 | 09. Transport verbs
-jechać (pociągiem, taksówką itp.);take a train | take a taxi | take (a train/taxi, etc);5;M2 | 09. Transport verbs
-startować (o samolocie);take off;5;M2 | 09. Transport verbs
-rozbić się, zderzyć się;crash;5;M2 | 09. Transport verbs
-tworzyć;create;5;M2 | 09. Transport verbs
-poddawać się;give up;5;M2 | 09. Transport verbs
-wynaleźć;invent;5;M2 | 09. Transport verbs
-prowadzić firmę;run a business;5;M2 | 09. Transport verbs
-odnieść sukces;succeed;5;M2 | 09. Transport verbs
-zdezorientowany;confused;5;M2 | 10. Feelings
-przestraszony;frightened;5;M2 | 10. Feelings
-zadowolony;glad;5;M2 | 10. Feelings
-zazdrosny;jealous;5;M2 | 10. Feelings
-zadowolony, usatysfakcjonowany;pleased;5;M2 | 10. Feelings
-dumny;proud;5;M2 | 10. Feelings
-zrelaksowany;relaxed;5;M2 | 10. Feelings
-zdenerwowany, przygnębiony;upset;5;M2 | 10. Feelings
-złapać;catch;5;M2 | 10. Feelings
-błąd;mistake;5;M2 | 10. Feelings
-przeziębienie;a cold;5;M3 | 11. Illnesses
-kaszel;a cough;5;M3 | 11. Illnesses
-ból głowy;a headache;5;M3 | 11. Illnesses
-katar;a runny nose;5;M3 | 11. Illnesses
-ból gardła;a sore throat;5;M3 | 11. Illnesses
-ból brzucha;a stomach ache;5;M3 | 11. Illnesses
-gorączka;a temperature | fever | a fever;5;M3 | 11. Illnesses
-ból ucha;an earache;5;M3 | 11. Illnesses
-ból zęba;toothache;5;M3 | 11. Illnesses
-chory;ill;5;M3 | 11. Illnesses
-lekarstwo;medicine;5;M3 | 11. Illnesses
-poważny;serious;5;M3 | 11. Illnesses
-chory;sick;5;M3 | 11. Illnesses
-trzymać się z daleka;stay away;5;M3 | 11. Illnesses
-objawy;symptoms;5;M3 | 11. Illnesses
-uderzyć;bang;5;M3 | 12. Injuries
-złamać;break;5;M3 | 12. Injuries
-oparzyć;burn;5;M3 | 12. Injuries
-skaleczyć;cut;5;M3 | 12. Injuries
-skręcić (np. kostkę);sprain;5;M3 | 12. Injuries
-skręcić, wykręcić;twist;5;M3 | 12. Injuries
-kostka (u nogi);ankle;5;M3 | 12. Injuries
-palec (u ręki);finger;5;M3 | 12. Injuries
-dłoń;hand;5;M3 | 12. Injuries
-noga;leg;5;M3 | 12. Injuries
-nadgarstek;wrist;5;M3 | 12. Injuries
-wypadek;accident;5;M3 | 12. Injuries
-bandaż;bandage;5;M3 | 12. Injuries
-koncentrować się;concentrate;5;M3 | 12. Injuries
-dekoracje, ozdoby;decorations;5;M3 | 12. Injuries
-klej;glue;5;M3 | 12. Injuries
-wieszać;hang up;5;M3 | 12. Injuries
-głupi, niemądry;silly;5;M3 | 12. Injuries
-drabina rozstawna;stepladder;5;M3 | 12. Injuries
-zdejmować;take off;5;M3 | 12. Injuries
-myć zęby;brush your teeth;5;M3 | 13. Personal hygiene
-zakrywać usta;cover your mouth;5;M3 | 13. Personal hygiene
-wycierać ręce;dry your hands;5;M3 | 13. Personal hygiene
-utrzymywać skaleczenia w czystości;keep cuts clean;5;M3 | 13. Personal hygiene
-dzielić się rzeczami;share things;5;M3 | 13. Personal hygiene
-zostawać w domu;stay home;5;M3 | 13. Personal hygiene
-brać prysznic;take a shower;5;M3 | 13. Personal hygiene
-dotykać twarzy;touch your face;5;M3 | 13. Personal hygiene
-myć ręce;wash your hands;5;M3 | 13. Personal hygiene
-nosić czyste ubrania;wear clean clothes;5;M3 | 13. Personal hygiene
-bakterie;bacteria;5;M3 | 13. Personal hygiene
-szmatka, ściereczka;cloth;5;M3 | 13. Personal hygiene
-klamka;door handle;5;M3 | 13. Personal hygiene
-zarazek;germ;5;M3 | 13. Personal hygiene
-włącznik światła;light switch;5;M3 | 13. Personal hygiene
-przekazywać coś sobie nawzajem;pass (sth) around | pass something around;5;M3 | 13. Personal hygiene
-podnosić;pick up;5;M3 | 13. Personal hygiene
-malutki;tiny;5;M3 | 13. Personal hygiene
-wózek;trolley;5;M3 | 13. Personal hygiene
-wycierać;wipe;5;M3 | 13. Personal hygiene
-awokado;avocado;5;M3 | 14. Food
-borówki;blueberries;5;M3 | 14. Food
-brokuły;broccoli;5;M3 | 14. Food
-ugotowany;cooked;5;M3 | 14. Food
-świeży;fresh;5;M3 | 14. Food
-czosnek;garlic;5;M3 | 14. Food
-winogrona;grapes;5;M3 | 14. Food
-zielony groszek;green peas;5;M3 | 14. Food
-grillowany;grilled;5;M3 | 14. Food
-ananas;pineapple;5;M3 | 14. Food
-rodzynka;raisin;5;M3 | 14. Food
-surowy;raw;5;M3 | 14. Food
-łosoś;salmon;5;M3 | 14. Food
-krewetka;shrimp;5;M3 | 14. Food
-tuńczyk;tuna;5;M3 | 14. Food
-indyk;turkey;5;M3 | 14. Food
-arbuz;watermelon;5;M3 | 14. Food
-kąpiel;bath;5;M3 | 14. Food
-produkty mleczne;dairy products;5;M3 | 14. Food
-uszkadzać;damage;5;M3 | 14. Food
-ćwiczenia, aktywność fizyczna;exercise;5;M3 | 14. Food
-futro, sierść;fur;5;M3 | 14. Food
-paznokieć;nail;5;M3 | 14. Food
-wybielacz;bleach;5;M3 | 15. Accidents at home
-upuścić;drop;5;M3 | 15. Accidents at home
-spaść ze schodów;fall down (stairs) | fall down stairs;5;M3 | 15. Accidents at home
-spaść z drabiny;fall off (ladder) | fall off a ladder;5;M3 | 15. Accidents at home
-opuszczać, wychodzić;leave;5;M3 | 15. Accidents at home
-poślizgnąć się;slip;5;M3 | 15. Accidents at home
-wzniecić ogień;start a fire;5;M3 | 15. Accidents at home
-potknąć się o coś;trip over sth;5;M3 | 15. Accidents at home
-mokry;wet;5;M3 | 15. Accidents at home
-w zasięgu dziecka;within child's reach;5;M3 | 15. Accidents at home
-frytki;chips;5;M3 | 15. Accidents at home
-koc gaśniczy;fire blanket;5;M3 | 15. Accidents at home
-zgasnąć (o ogniu);go out (of fire) | go out;5;M3 | 15. Accidents at home
-chwycić;grab;5;M3 | 15. Accidents at home
-patelnia;pan;5;M3 | 15. Accidents at home
-bawełna;cotton;5;M4 | 16. Materials
-dżins, materiał dżinsowy;denim;5;M4 | 16. Materials
-skóra;leather;5;M4 | 16. Materials
-len;linen;5;M4 | 16. Materials
-nylon;nylon;5;M4 | 16. Materials
-plastik, tworzywo sztuczne;plastic;5;M4 | 16. Materials
-guma;rubber;5;M4 | 16. Materials
-jedwab;silk;5;M4 | 16. Materials
-aksamit;velvet;5;M4 | 16. Materials
-wełniany;woollen;5;M4 | 16. Materials
-pasek;belt;5;M4 | 16. Materials
-kurtka;jacket;5;M4 | 16. Materials
-krawat;tie;5;M4 | 16. Materials
-kalosze;wellies;5;M4 | 16. Materials
-sklep charytatywny;charity shop;5;M4 | 16. Materials
-działalność charytatywna;charity;5;M4 | 16. Materials
-przekazywać na cele charytatywne;donate;5;M4 | 16. Materials
-oddawać (za darmo);give away;5;M4 | 16. Materials
-używany, z drugiej ręki;second-hand;5;M4 | 16. Materials
-sprzedawać;sell;5;M4 | 16. Materials
-brzydki;ugly;5;M4 | 16. Materials
-zbudować kompostownik;build a compost bin;5;M4 | 17. Green activities
-wspólnie dojeżdżać samochodem;carpool;5;M4 | 17. Green activities
-przekazywać na cele charytatywne;donate;5;M4 | 17. Green activities
-zbierać śmieci;pick up (litter) | pick up litter;5;M4 | 17. Green activities
-poddawać recyklingowi;recycle;5;M4 | 17. Green activities
-wyłączać (światła, komputery itp.);switch off (lights/computers, etc) | switch off the lights;5;M4 | 17. Green activities
-używać własnych toreb na zakupy;use your own shopping bags;5;M4 | 17. Green activities
-jeździć na rowerze;cycle;5;M4 | 17. Green activities
-styl życia;lifestyle;5;M4 | 17. Green activities
-podnosić;lift;5;M4 | 17. Green activities
-północ;midnight;5;M4 | 17. Green activities
-obietnica;promise;5;M4 | 17. Green activities
-transport publiczny;public transport;5;M4 | 17. Green activities
-oszczędzać, ratować;save;5;M4 | 17. Green activities
-nakrętka od butelki;bottle top;5;M4 | 18. Recycling materials
-kartonowe pudełko;cardboard box;5;M4 | 18. Recycling materials
-pudełko po płatkach śniadaniowych;cereal box;5;M4 | 18. Recycling materials
-tacka na jedzenie;food tray;5;M4 | 18. Recycling materials
-szkło;glass;5;M4 | 18. Recycling materials
-słoik po dżemie;jam jar;5;M4 | 18. Recycling materials
-czasopismo;magazine;5;M4 | 18. Recycling materials
-metal;metal;5;M4 | 18. Recycling materials
-gazeta;newspaper;5;M4 | 18. Recycling materials
-puszka po farbie;paint tin;5;M4 | 18. Recycling materials
-papier;paper;5;M4 | 18. Recycling materials
-plastik;plastic;5;M4 | 18. Recycling materials
-puszka po napoju gazowanym;soda can;5;M4 | 18. Recycling materials
-wazon;vase;5;M4 | 18. Recycling materials
-kubeczek po jogurcie;yoghurt pot;5;M4 | 18. Recycling materials
-przeciętny;average;5;M4 | 18. Recycling materials
-kosz (na śmieci);bin;5;M4 | 18. Recycling materials
-ziemia, grunt;ground;5;M4 | 18. Recycling materials
-zanieczyszczenie;pollution;5;M4 | 18. Recycling materials
-produkt;product;5;M4 | 18. Recycling materials
-śmieci;rubbish;5;M4 | 18. Recycling materials
-rozkładać coś na części;take (sth) apart | take something apart;5;M4 | 18. Recycling materials
-wyrzucać;throw away;5;M4 | 18. Recycling materials
-zamieniać w;turn into;5;M4 | 18. Recycling materials
-goryl;gorilla;5;M4 | 19. Endangered animals
-łuskowiec;pangolin;5;M4 | 19. Endangered animals
-papuga żako;African grey parrot;5;M4 | 19. Endangered animals
-nosorożec;rhino;5;M4 | 19. Endangered animals
-żółw morski;sea turtle;5;M4 | 19. Endangered animals
-słoń afrykański;African elephant;5;M4 | 19. Endangered animals
-dziób;beak;5;M4 | 19. Endangered animals
-pazur;claw;5;M4 | 19. Endangered animals
-pióro;feather;5;M4 | 19. Endangered animals
-futro, sierść;fur;5;M4 | 19. Endangered animals
-kopyto;hoof;5;M4 | 19. Endangered animals
-róg;horn;5;M4 | 19. Endangered animals
-łapa;paw;5;M4 | 19. Endangered animals
-łuski;scales;5;M4 | 19. Endangered animals
-skorupa;shell;5;M4 | 19. Endangered animals
-trąba (słonia);trunk;5;M4 | 19. Endangered animals
-kieł;tusk;5;M4 | 19. Endangered animals
-wąsy (zwierzęcia);whiskers;5;M4 | 19. Endangered animals
-zagrożony wyginięciem;endangered;5;M4 | 19. Endangered animals
-samica, żeński;female;5;M4 | 19. Endangered animals
-sieć rybacka;fishing net;5;M4 | 19. Endangered animals
-polować;hunt;5;M4 | 19. Endangered animals
-myśliwy;hunter;5;M4 | 19. Endangered animals
-na wolności;in the wild;5;M4 | 19. Endangered animals
-kość słoniowa;ivory;5;M4 | 19. Endangered animals
-meduza;jellyfish;5;M4 | 19. Endangered animals
-biżuteria;jewellery;5;M4 | 19. Endangered animals
-zabijać;kill;5;M4 | 19. Endangered animals
-składać jaja;lay eggs;5;M4 | 19. Endangered animals
-dywanik;rug;5;M4 | 19. Endangered animals
-pułapka;trap;5;M4 | 19. Endangered animals
-szukać gniazd;look for nests;5;M4 | 20. Eco-friendly activities
-brać udział w sprzątaniu plaż;participate in beach clean-ups;5;M4 | 20. Eco-friendly activities
-patrolować plaże;patrol beaches;5;M4 | 20. Eco-friendly activities
-sadzić drzewa;plant trees;5;M4 | 20. Eco-friendly activities
-ratować zwierzęta;rescue animals;5;M4 | 20. Eco-friendly activities
-pracować na gospodarstwie ekologicznym;work on an organic farm;5;M4 | 20. Eco-friendly activities
-bambus;bamboo;5;M4 | 20. Eco-friendly activities
-rezerwować;book;5;M4 | 20. Eco-friendly activities
-chronić, oszczędzać;conserve;5;M4 | 20. Eco-friendly activities
-przyjazny środowisku;eco-friendly;5;M4 | 20. Eco-friendly activities
-blender;blender;5;M5 | 21. Appliances
-kuchenka;cooker;5;M5 | 21. Appliances
-zmywarka;dishwasher;5;M5 | 21. Appliances
-lodówka;fridge;5;M5 | 21. Appliances
-żelazko;iron;5;M5 | 21. Appliances
-czajnik;kettle;5;M5 | 21. Appliances
-kuchenka mikrofalowa;microwave;5;M5 | 21. Appliances
-mikser;mixer;5;M5 | 21. Appliances
-piekarnik;oven;5;M5 | 21. Appliances
-toster;toaster;5;M5 | 21. Appliances
-odkurzacz;vacuum cleaner;5;M5 | 21. Appliances
-pralka;washing machine;5;M5 | 21. Appliances
-piec;bake;5;M5 | 21. Appliances
-gotować (we wrzątku);boil;5;M5 | 21. Appliances
-gotować;cook;5;M5 | 21. Appliances
-podgrzewać;heat up;5;M5 | 21. Appliances
-prasować;iron;5;M5 | 21. Appliances
-utrzymywać jedzenie w chłodzie;keep (food cool) | keep food cool;5;M5 | 21. Appliances
-mieszać;mix;5;M5 | 21. Appliances
-opiekać chleb;toast (bread) | toast bread;5;M5 | 21. Appliances
-odkurzać;vacuum;5;M5 | 21. Appliances
-myć, prać;wash;5;M5 | 21. Appliances
-aplikacja;app;5;M5 | 21. Appliances
-kontrolować;control;5;M5 | 21. Appliances
-czekać, zaczekać;hold on;5;M5 | 21. Appliances
-włącznik światła;light switch;5;M5 | 21. Appliances
-punktualnie;on time;5;M5 | 21. Appliances
-włączać;switch on;5;M5 | 21. Appliances
-włączać;turn on;5;M5 | 21. Appliances
-budzik;alarm clock;5;M5 | 22. Gadgets
-aparat cyfrowy;digital camera;5;M5 | 22. Gadgets
-szczoteczka elektryczna;electric toothbrush;5;M5 | 22. Gadgets
-konsola do gier;games console;5;M5 | 22. Gadgets
-suszarka do włosów;hairdryer;5;M5 | 22. Gadgets
-odtwarzacz MP3;MP3 player;5;M5 | 22. Gadgets
-ładowarka do telefonu;phone charger;5;M5 | 22. Gadgets
-pilot (do urządzenia);remote control;5;M5 | 22. Gadgets
-wentylator kolumnowy;tower fan;5;M5 | 22. Gadgets
-kamera wideo;video camera;5;M5 | 22. Gadgets
-eksperyment;experiment;5;M5 | 22. Gadgets
-ucichnąć, zamilknąć;go silent;5;M5 | 22. Gadgets
-góra lodowa;iceberg;5;M5 | 22. Gadgets
-wynalazca;inventor;5;M5 | 22. Gadgets
-rozświetlić, zapalić się;light up;5;M5 | 22. Gadgets
-na pokładzie;on board;5;M5 | 22. Gadgets
-operator;operator;5;M5 | 22. Gadgets
-fala radiowa;radio wave;5;M5 | 22. Gadgets
-ratować;rescue;5;M5 | 22. Gadgets
-badania naukowe;research;5;M5 | 22. Gadgets
-szacunek;respect;5;M5 | 22. Gadgets
-sygnał;signal;5;M5 | 22. Gadgets
-tonąć;sink;5;M5 | 22. Gadgets
-dostarczać, zaopatrywać;supply;5;M5 | 22. Gadgets
-zewnętrzny dysk twardy;external hard drive;5;M5 | 23. Computer parts
-klawiatura;keyboard;5;M5 | 23. Computer parts
-mysz (komputerowa);mouse;5;M5 | 23. Computer parts
-drukarka;printer;5;M5 | 23. Computer parts
-router;router;5;M5 | 23. Computer parts
-ekran;screen;5;M5 | 23. Computer parts
-głośniki;speakers;5;M5 | 23. Computer parts
-obudowa komputera (wieża);tower;5;M5 | 23. Computer parts
-pamięć USB, pendrive;USB stick;5;M5 | 23. Computer parts
-kamerka internetowa;webcam;5;M5 | 23. Computer parts
-klikać na;click on;5;M5 | 23. Computer parts
-łączyć, podłączać;connect;5;M5 | 23. Computer parts
-trzymać;hold;5;M5 | 23. Computer parts
-drukować;print;5;M5 | 23. Computer parts
-zapisywać;save;5;M5 | 23. Computer parts
-pisać na klawiaturze;type;5;M5 | 23. Computer parts
-mózg;brain;5;M5 | 23. Computer parts
-ukazać się, wyjść;come out;5;M5 | 23. Computer parts
-oprócz, z wyjątkiem;except;5;M5 | 23. Computer parts
-dane wejściowe;input;5;M5 | 23. Computer parts
-pamięć;memory;5;M5 | 23. Computer parts
-dane wyjściowe;output;5;M5 | 23. Computer parts
-naciskać;press;5;M5 | 23. Computer parts
-przetwarzać;process;5;M5 | 23. Computer parts
-programista;programmer;5;M5 | 23. Computer parts
-przechowywać;store;5;M5 | 23. Computer parts
-drukarka 3D;3D printer;5;M5 | 24. Hi-tech gadgets in classrooms
-słuchawki;headphones;5;M5 | 24. Hi-tech gadgets in classrooms
-tablica interaktywna;IWB;5;M5 | 24. Hi-tech gadgets in classrooms
-kserokopiarka;photocopier;5;M5 | 24. Hi-tech gadgets in classrooms
-projektor;projector;5;M5 | 24. Hi-tech gadgets in classrooms
-skaner;scanner;5;M5 | 24. Hi-tech gadgets in classrooms
-tablet;tablet;5;M5 | 24. Hi-tech gadgets in classrooms
-gogle do rzeczywistości wirtualnej;virtual reality headset;5;M5 | 24. Hi-tech gadgets in classrooms
-ocena szkolna;grade;5;M5 | 24. Hi-tech gadgets in classrooms
-przygotowywać;prepare;5;M5 | 24. Hi-tech gadgets in classrooms
-pchać, naciskać;push;5;M5 | 24. Hi-tech gadgets in classrooms
-rysik;stylus;5;M5 | 24. Hi-tech gadgets in classrooms
-wózek;trolley;5;M5 | 24. Hi-tech gadgets in classrooms
-astronauta;astronaut;5;M5 | 25. Jobs
-budowniczy, pracownik budowlany;builder;5;M5 | 25. Jobs
-biznesmen / bizneswoman;businessman | businesswoman;5;M5 | 25. Jobs
-programista komputerowy;computer programmer;5;M5 | 25. Jobs
-strażak;firefighter;5;M5 | 25. Jobs
-dziennikarz;journalist;5;M5 | 25. Jobs
-hydraulik;plumber;5;M5 | 25. Jobs
-sekretarz, sekretarka;secretary;5;M5 | 25. Jobs
-kelner / kelnerka;waiter | waitress;5;M5 | 25. Jobs
-youtuber, twórca internetowy;YouTuber;5;M5 | 25. Jobs
-odbierać telefon;answer (phone) | answer the phone;5;M5 | 25. Jobs
-budować;build;5;M5 | 25. Jobs
-tworzyć;create;5;M5 | 25. Jobs
-dowiadywać się, odkrywać;find out;5;M5 | 25. Jobs
-naprawiać;fix;5;M5 | 25. Jobs
-gasić (ogień);put out;5;M5 | 25. Jobs
-prowadzić firmę;run (a company) | run a company;5;M5 | 25. Jobs
-obsługiwać, podawać;serve;5;M5 | 25. Jobs
-przesyłać do internetu;upload;5;M5 | 25. Jobs
-pracować;work;5;M5 | 25. Jobs
-pisać;write;5;M5 | 25. Jobs
-gra przygodowa;adventure game;5;M5 | 25. Jobs
-uroczy;cute;5;M5 | 25. Jobs
-szminka;lipstick;5;M5 | 25. Jobs
-główny bohater;main character;5;M5 | 25. Jobs
-pilot;pilot;5;M5 | 25. Jobs
-umiejętność;skill;5;M5 | 25. Jobs
-uczestniczyć w koncercie;attend a concert;5;M6 | 26. Festival activities
-tańczyć do muzyki tradycyjnej;dance to traditional music;5;M6 | 26. Festival activities
-malować sobie twarz;paint your face;5;M6 | 26. Festival activities
-występować na scenie;perform on stage;5;M6 | 26. Festival activities
-odpalać fajerwerki;let off fireworks;5;M6 | 26. Festival activities
-brać udział w konkursach;take part in competitions;5;M6 | 26. Festival activities
-oglądać paradę uliczną;watch a street parade;5;M6 | 26. Festival activities
-nosić tradycyjne stroje;wear traditional costumes;5;M6 | 26. Festival activities
-zakwaterowanie;accommodation;5;M6 | 26. Festival activities
-sztuki piękne;arts;5;M6 | 26. Festival activities
-zespół muzyczny;band;5;M6 | 26. Festival activities
-rezerwować;book;5;M6 | 26. Festival activities
-kultura;culture;5;M6 | 26. Festival activities
-daleko;far away;5;M6 | 26. Festival activities
-w internecie;online;5;M6 | 26. Festival activities
-organizować;organise;5;M6 | 26. Festival activities
-występować;perform;5;M6 | 26. Festival activities
-odbywać się;take place;5;M6 | 26. Festival activities
-namiot;tent;5;M6 | 26. Festival activities
-bilet;ticket;5;M6 | 26. Festival activities
-film akcji;action film;5;M6 | 27. Types of films
-film przygodowy;adventure film;5;M6 | 27. Types of films
-film animowany;animated film;5;M6 | 27. Types of films
-komedia;comedy;5;M6 | 27. Types of films
-film fantasy;fantasy film;5;M6 | 27. Types of films
-horror;horror film;5;M6 | 27. Types of films
-film science fiction;science-fiction film;5;M6 | 27. Types of films
-thriller;thriller;5;M6 | 27. Types of films
-western;western;5;M6 | 27. Types of films
-reżyserować;direct;5;M6 | 27. Types of films
-zakończenie;ending;5;M6 | 27. Types of films
-olbrzym;giant;5;M6 | 27. Types of films
-polecać;recommend;5;M6 | 27. Types of films
-całkowita kontrola;total control;5;M6 | 27. Types of films
-wiolonczela;cello;5;M6 | 28. Musical instruments
-instrument dęty blaszany;brass instrument;5;M6 | 28. Musical instruments
-perkusja;drums;5;M6 | 28. Musical instruments
-gitara elektryczna;electric guitar;5;M6 | 28. Musical instruments
-flet;flute;5;M6 | 28. Musical instruments
-pianino, fortepian;piano;5;M6 | 28. Musical instruments
-instrument perkusyjny;percussion instrument;5;M6 | 28. Musical instruments
-saksofon;saxophone;5;M6 | 28. Musical instruments
-instrument strunowy;string instrument;5;M6 | 28. Musical instruments
-trąbka;trumpet;5;M6 | 28. Musical instruments
-skrzypce;violin;5;M6 | 28. Musical instruments
-instrument dęty drewniany;woodwind instrument;5;M6 | 28. Musical instruments
-tło;background;5;M6 | 28. Musical instruments
-przerażający, upiorny;creepy;5;M6 | 28. Musical instruments
-być pełnym (czegoś);be full of;5;M6 | 28. Musical instruments
-scena (w filmie);scene;5;M6 | 28. Musical instruments
-styl;style;5;M6 | 28. Musical instruments
-melodia;tune;5;M6 | 28. Musical instruments
-włamanie;burglary;5;M6 | 29. Minor crimes
-kradzież samochodu;car theft;5;M6 | 29. Minor crimes
-przejeżdżanie na czerwonym świetle;going through a red light;5;M6 | 29. Minor crimes
-rabunek;robbery;5;M6 | 29. Minor crimes
-kradzież sklepowa;shoplifting;5;M6 | 29. Minor crimes
-przekraczanie dozwolonej prędkości;speeding;5;M6 | 29. Minor crimes
-wskazówka, poszlaka;clue;5;M6 | 29. Minor crimes
-przestępstwo;crime;5;M6 | 29. Minor crimes
-dekorować;decorate;5;M6 | 29. Minor crimes
-gwiazda filmowa;film star;5;M6 | 29. Minor crimes
-zgadywać;guess;5;M6 | 29. Minor crimes
-zaproszenie;invitation;5;M6 | 29. Minor crimes
-Oscar (nagroda filmowa);Oscar;5;M6 | 29. Minor crimes
-nagroda;prize;5;M6 | 29. Minor crimes
-rozwiązywać;solve;5;M6 | 29. Minor crimes
-kraść;steal;5;M6 | 29. Minor crimes
-temat, motyw przewodni;theme;5;M6 | 29. Minor crimes
-kreskówka, film animowany;cartoon;5;M6 | 30. TV Shows
-program kulinarny;cookery show;5;M6 | 30. TV Shows
-film dokumentalny;documentary;5;M6 | 30. TV Shows
-teleturniej;quiz show;5;M6 | 30. TV Shows
-program typu reality show;reality show;5;M6 | 30. TV Shows
-serial komediowy;sitcom;5;M6 | 30. TV Shows
-program sportowy;sports programme;5;M6 | 30. TV Shows
-wiadomości;the news;5;M6 | 30. TV Shows
-grać (rolę), występować;act;5;M6 | 30. TV Shows
-być opartym na;be based on;5;M6 | 30. TV Shows
-ścigać;chase;5;M6 | 30. TV Shows
-okropny;horrible;5;M6 | 30. TV Shows
-królestwo;kingdom;5;M6 | 30. TV Shows
-książę;prince;5;M6 | 30. TV Shows
-opowieść, bajka;tale;5;M6 | 30. TV Shows
-nastolatek w wieku około 10–12 lat;tween;5;M6 | 30. TV Shows
-nieszczęśliwy, pechowy;unfortunate;5;M6 | 30. TV Shows
-rozwiązać, rozpracować;work out;5;M6 | 30. TV Shows
-być (be) — Past Simple (II forma);was;5;M6 | 31. Irregular Verbs
-znosić, dźwigać (bear) — Past Simple (II forma);bore;5;M6 | 31. Irregular Verbs
-bić, pokonywać (beat) — Past Simple (II forma);beat;5;M6 | 31. Irregular Verbs
-stawać się (become) — Past Simple (II forma);became;5;M6 | 31. Irregular Verbs
-zaczynać (begin) — Past Simple (II forma);began;5;M6 | 31. Irregular Verbs
-gryźć (bite) — Past Simple (II forma);bit;5;M6 | 31. Irregular Verbs
-dmuchać (blow) — Past Simple (II forma);blew;5;M6 | 31. Irregular Verbs
-łamać (break) — Past Simple (II forma);broke;5;M6 | 31. Irregular Verbs
-przynosić (bring) — Past Simple (II forma);brought;5;M6 | 31. Irregular Verbs
-budować (build) — Past Simple (II forma);built;5;M6 | 31. Irregular Verbs
-palić się (burn) — Past Simple (II forma);burnt | burned;5;M6 | 31. Irregular Verbs
-pękać, wybuchać (burst) — Past Simple (II forma);burst;5;M6 | 31. Irregular Verbs
-kupować (buy) — Past Simple (II forma);bought;5;M6 | 31. Irregular Verbs
-móc, potrafić (can) — Past Simple (II forma);could;5;M6 | 31. Irregular Verbs
-łapać (catch) — Past Simple (II forma);caught;5;M6 | 31. Irregular Verbs
-wybierać (choose) — Past Simple (II forma);chose;5;M6 | 31. Irregular Verbs
-przychodzić (come) — Past Simple (II forma);came;5;M6 | 31. Irregular Verbs
-kosztować (cost) — Past Simple (II forma);cost;5;M6 | 31. Irregular Verbs
-ciąć (cut) — Past Simple (II forma);cut;5;M6 | 31. Irregular Verbs
-radzić sobie, zajmować się (deal) — Past Simple (II forma);dealt;5;M6 | 31. Irregular Verbs
-kopać (dig) — Past Simple (II forma);dug;5;M6 | 31. Irregular Verbs
-robić (do) — Past Simple (II forma);did;5;M6 | 31. Irregular Verbs
-rysować (draw) — Past Simple (II forma);drew;5;M6 | 31. Irregular Verbs
-śnić, marzyć (dream) — Past Simple (II forma);dreamt | dreamed;5;M6 | 31. Irregular Verbs
-pić (drink) — Past Simple (II forma);drank;5;M6 | 31. Irregular Verbs
-prowadzić pojazd (drive) — Past Simple (II forma);drove;5;M6 | 31. Irregular Verbs
-jeść (eat) — Past Simple (II forma);ate;5;M6 | 31. Irregular Verbs
-upadać (fall) — Past Simple (II forma);fell;5;M6 | 31. Irregular Verbs
-karmić (feed) — Past Simple (II forma);fed;5;M6 | 31. Irregular Verbs
-czuć (feel) — Past Simple (II forma);felt;5;M6 | 31. Irregular Verbs
-walczyć (fight) — Past Simple (II forma);fought;5;M6 | 31. Irregular Verbs
-znajdować (find) — Past Simple (II forma);found;5;M6 | 31. Irregular Verbs
-latać (fly) — Past Simple (II forma);flew;5;M6 | 31. Irregular Verbs
-zabraniać (forbid) — Past Simple (II forma);forbade;5;M6 | 31. Irregular Verbs
-zapominać (forget) — Past Simple (II forma);forgot;5;M6 | 31. Irregular Verbs
-wybaczać (forgive) — Past Simple (II forma);forgave;5;M6 | 31. Irregular Verbs
-zamarzać (freeze) — Past Simple (II forma);froze;5;M6 | 31. Irregular Verbs
-dostawać (get) — Past Simple (II forma);got;5;M6 | 31. Irregular Verbs
-dawać (give) — Past Simple (II forma);gave;5;M6 | 31. Irregular Verbs
-iść, jechać (go) — Past Simple (II forma);went;5;M6 | 31. Irregular Verbs
-rosnąć (grow) — Past Simple (II forma);grew;5;M6 | 31. Irregular Verbs
-wieszać (hang) — Past Simple (II forma);hung;5;M6 | 31. Irregular Verbs
-mieć (have) — Past Simple (II forma);had;5;M6 | 31. Irregular Verbs
-słyszeć (hear) — Past Simple (II forma);heard;5;M6 | 31. Irregular Verbs
-ukrywać (hide) — Past Simple (II forma);hid;5;M6 | 31. Irregular Verbs
-uderzać (hit) — Past Simple (II forma);hit;5;M6 | 31. Irregular Verbs
-trzymać (hold) — Past Simple (II forma);held;5;M6 | 31. Irregular Verbs
-ranić (hurt) — Past Simple (II forma);hurt;5;M6 | 31. Irregular Verbs
-zachowywać, trzymać (keep) — Past Simple (II forma);kept;5;M6 | 31. Irregular Verbs
-wiedzieć, znać (know) — Past Simple (II forma);knew;5;M6 | 31. Irregular Verbs
-kłaść (lay) — Past Simple (II forma);laid;5;M6 | 31. Irregular Verbs
-prowadzić (lead) — Past Simple (II forma);led;5;M6 | 31. Irregular Verbs
-uczyć się (learn) — Past Simple (II forma);learnt | learned;5;M6 | 31. Irregular Verbs
-opuszczać, wychodzić (leave) — Past Simple (II forma);left;5;M6 | 31. Irregular Verbs
-pożyczać komuś (lend) — Past Simple (II forma);lent;5;M6 | 31. Irregular Verbs
-pozwalać (let) — Past Simple (II forma);let;5;M6 | 31. Irregular Verbs
-leżeć (lie) — Past Simple (II forma);lay;5;M6 | 31. Irregular Verbs
-zapalać (light) — Past Simple (II forma);lit;5;M6 | 31. Irregular Verbs
-tracić, przegrywać (lose) — Past Simple (II forma);lost;5;M6 | 31. Irregular Verbs
-robić, tworzyć (make) — Past Simple (II forma);made;5;M6 | 31. Irregular Verbs
-znaczyć (mean) — Past Simple (II forma);meant;5;M6 | 31. Irregular Verbs
-spotykać (meet) — Past Simple (II forma);met;5;M6 | 31. Irregular Verbs
-płacić (pay) — Past Simple (II forma);paid;5;M6 | 31. Irregular Verbs
-kłaść, umieszczać (put) — Past Simple (II forma);put;5;M6 | 31. Irregular Verbs
-czytać (read) — Past Simple (II forma);read;5;M6 | 31. Irregular Verbs
-jeździć (na rowerze lub koniu) (ride) — Past Simple (II forma);rode;5;M6 | 31. Irregular Verbs
-dzwonić (ring) — Past Simple (II forma);rang;5;M6 | 31. Irregular Verbs
-wznosić się (rise) — Past Simple (II forma);rose;5;M6 | 31. Irregular Verbs
-biegać (run) — Past Simple (II forma);ran;5;M6 | 31. Irregular Verbs
-mówić, powiedzieć (say) — Past Simple (II forma);said;5;M6 | 31. Irregular Verbs
-widzieć (see) — Past Simple (II forma);saw;5;M6 | 31. Irregular Verbs
-sprzedawać (sell) — Past Simple (II forma);sold;5;M6 | 31. Irregular Verbs
-wysyłać (send) — Past Simple (II forma);sent;5;M6 | 31. Irregular Verbs
-ustawiać (set) — Past Simple (II forma);set;5;M6 | 31. Irregular Verbs
-szyć (sew) — Past Simple (II forma);sewed;5;M6 | 31. Irregular Verbs
-potrząsać (shake) — Past Simple (II forma);shook;5;M6 | 31. Irregular Verbs
-świecić (shine) — Past Simple (II forma);shone;5;M6 | 31. Irregular Verbs
-strzelać (shoot) — Past Simple (II forma);shot;5;M6 | 31. Irregular Verbs
-pokazywać (show) — Past Simple (II forma);showed;5;M6 | 31. Irregular Verbs
-zamykać (shut) — Past Simple (II forma);shut;5;M6 | 31. Irregular Verbs
-śpiewać (sing) — Past Simple (II forma);sang;5;M6 | 31. Irregular Verbs
-siedzieć (sit) — Past Simple (II forma);sat;5;M6 | 31. Irregular Verbs
-spać (sleep) — Past Simple (II forma);slept;5;M6 | 31. Irregular Verbs
-pachnieć, czuć zapach (smell) — Past Simple (II forma);smelt | smelled;5;M6 | 31. Irregular Verbs
-mówić, rozmawiać (speak) — Past Simple (II forma);spoke;5;M6 | 31. Irregular Verbs
-literować (spell) — Past Simple (II forma);spelt | spelled;5;M6 | 31. Irregular Verbs
-spędzać, wydawać (spend) — Past Simple (II forma);spent;5;M6 | 31. Irregular Verbs
-stać (stand) — Past Simple (II forma);stood;5;M6 | 31. Irregular Verbs
-kraść (steal) — Past Simple (II forma);stole;5;M6 | 31. Irregular Verbs
-przyklejać, tkwić (stick) — Past Simple (II forma);stuck;5;M6 | 31. Irregular Verbs
-żądlić (sting) — Past Simple (II forma);stung;5;M6 | 31. Irregular Verbs
-przysięgać (swear) — Past Simple (II forma);swore;5;M6 | 31. Irregular Verbs
-zamiatać (sweep) — Past Simple (II forma);swept;5;M6 | 31. Irregular Verbs
-pływać (swim) — Past Simple (II forma);swam;5;M6 | 31. Irregular Verbs
-brać (take) — Past Simple (II forma);took;5;M6 | 31. Irregular Verbs
-uczyć kogoś (teach) — Past Simple (II forma);taught;5;M6 | 31. Irregular Verbs
-drzeć (tear) — Past Simple (II forma);tore;5;M6 | 31. Irregular Verbs
-opowiadać, mówić (tell) — Past Simple (II forma);told;5;M6 | 31. Irregular Verbs
-myśleć (think) — Past Simple (II forma);thought;5;M6 | 31. Irregular Verbs
-rzucać (throw) — Past Simple (II forma);threw;5;M6 | 31. Irregular Verbs
-rozumieć (understand) — Past Simple (II forma);understood;5;M6 | 31. Irregular Verbs
-budzić się (wake) — Past Simple (II forma);woke;5;M6 | 31. Irregular Verbs
-nosić ubranie (wear) — Past Simple (II forma);wore;5;M6 | 31. Irregular Verbs
-wygrywać (win) — Past Simple (II forma);won;5;M6 | 31. Irregular Verbs
-pisać (write) — Past Simple (II forma);wrote;5;M6 | 31. Irregular Verbs
-być (be) — Past Participle (III forma);been;5;M6 | 31. Irregular Verbs
-znosić, dźwigać (bear) — Past Participle (III forma);borne | born;5;M6 | 31. Irregular Verbs
-bić, pokonywać (beat) — Past Participle (III forma);beaten;5;M6 | 31. Irregular Verbs
-stawać się (become) — Past Participle (III forma);become;5;M6 | 31. Irregular Verbs
-zaczynać (begin) — Past Participle (III forma);begun;5;M6 | 31. Irregular Verbs
-gryźć (bite) — Past Participle (III forma);bitten;5;M6 | 31. Irregular Verbs
-dmuchać (blow) — Past Participle (III forma);blown;5;M6 | 31. Irregular Verbs
-łamać (break) — Past Participle (III forma);broken;5;M6 | 31. Irregular Verbs
-przynosić (bring) — Past Participle (III forma);brought;5;M6 | 31. Irregular Verbs
-budować (build) — Past Participle (III forma);built;5;M6 | 31. Irregular Verbs
-palić się (burn) — Past Participle (III forma);burnt | burned;5;M6 | 31. Irregular Verbs
-pękać, wybuchać (burst) — Past Participle (III forma);burst;5;M6 | 31. Irregular Verbs
-kupować (buy) — Past Participle (III forma);bought;5;M6 | 31. Irregular Verbs
-móc, potrafić (can) — Past Participle (III forma);been able to;5;M6 | 31. Irregular Verbs
-łapać (catch) — Past Participle (III forma);caught;5;M6 | 31. Irregular Verbs
-wybierać (choose) — Past Participle (III forma);chosen;5;M6 | 31. Irregular Verbs
-przychodzić (come) — Past Participle (III forma);come;5;M6 | 31. Irregular Verbs
-kosztować (cost) — Past Participle (III forma);cost;5;M6 | 31. Irregular Verbs
-ciąć (cut) — Past Participle (III forma);cut;5;M6 | 31. Irregular Verbs
-radzić sobie, zajmować się (deal) — Past Participle (III forma);dealt;5;M6 | 31. Irregular Verbs
-kopać (dig) — Past Participle (III forma);dug;5;M6 | 31. Irregular Verbs
-robić (do) — Past Participle (III forma);done;5;M6 | 31. Irregular Verbs
-rysować (draw) — Past Participle (III forma);drawn;5;M6 | 31. Irregular Verbs
-śnić, marzyć (dream) — Past Participle (III forma);dreamt | dreamed;5;M6 | 31. Irregular Verbs
-pić (drink) — Past Participle (III forma);drunk;5;M6 | 31. Irregular Verbs
-prowadzić pojazd (drive) — Past Participle (III forma);driven;5;M6 | 31. Irregular Verbs
-jeść (eat) — Past Participle (III forma);eaten;5;M6 | 31. Irregular Verbs
-upadać (fall) — Past Participle (III forma);fallen;5;M6 | 31. Irregular Verbs
-karmić (feed) — Past Participle (III forma);fed;5;M6 | 31. Irregular Verbs
-czuć (feel) — Past Participle (III forma);felt;5;M6 | 31. Irregular Verbs
-walczyć (fight) — Past Participle (III forma);fought;5;M6 | 31. Irregular Verbs
-znajdować (find) — Past Participle (III forma);found;5;M6 | 31. Irregular Verbs
-latać (fly) — Past Participle (III forma);flown;5;M6 | 31. Irregular Verbs
-zabraniać (forbid) — Past Participle (III forma);forbidden;5;M6 | 31. Irregular Verbs
-zapominać (forget) — Past Participle (III forma);forgotten;5;M6 | 31. Irregular Verbs
-wybaczać (forgive) — Past Participle (III forma);forgiven;5;M6 | 31. Irregular Verbs
-zamarzać (freeze) — Past Participle (III forma);frozen;5;M6 | 31. Irregular Verbs
-dostawać (get) — Past Participle (III forma);got;5;M6 | 31. Irregular Verbs
-dawać (give) — Past Participle (III forma);given;5;M6 | 31. Irregular Verbs
-iść, jechać (go) — Past Participle (III forma);gone;5;M6 | 31. Irregular Verbs
-rosnąć (grow) — Past Participle (III forma);grown;5;M6 | 31. Irregular Verbs
-wieszać (hang) — Past Participle (III forma);hung;5;M6 | 31. Irregular Verbs
-mieć (have) — Past Participle (III forma);had;5;M6 | 31. Irregular Verbs
-słyszeć (hear) — Past Participle (III forma);heard;5;M6 | 31. Irregular Verbs
-ukrywać (hide) — Past Participle (III forma);hidden;5;M6 | 31. Irregular Verbs
-uderzać (hit) — Past Participle (III forma);hit;5;M6 | 31. Irregular Verbs
-trzymać (hold) — Past Participle (III forma);held;5;M6 | 31. Irregular Verbs
-ranić (hurt) — Past Participle (III forma);hurt;5;M6 | 31. Irregular Verbs
-zachowywać, trzymać (keep) — Past Participle (III forma);kept;5;M6 | 31. Irregular Verbs
-wiedzieć, znać (know) — Past Participle (III forma);known;5;M6 | 31. Irregular Verbs
-kłaść (lay) — Past Participle (III forma);laid;5;M6 | 31. Irregular Verbs
-prowadzić (lead) — Past Participle (III forma);led;5;M6 | 31. Irregular Verbs
-uczyć się (learn) — Past Participle (III forma);learnt | learned;5;M6 | 31. Irregular Verbs
-opuszczać, wychodzić (leave) — Past Participle (III forma);left;5;M6 | 31. Irregular Verbs
-pożyczać komuś (lend) — Past Participle (III forma);lent;5;M6 | 31. Irregular Verbs
-pozwalać (let) — Past Participle (III forma);let;5;M6 | 31. Irregular Verbs
-leżeć (lie) — Past Participle (III forma);lain;5;M6 | 31. Irregular Verbs
-zapalać (light) — Past Participle (III forma);lit;5;M6 | 31. Irregular Verbs
-tracić, przegrywać (lose) — Past Participle (III forma);lost;5;M6 | 31. Irregular Verbs
-robić, tworzyć (make) — Past Participle (III forma);made;5;M6 | 31. Irregular Verbs
-znaczyć (mean) — Past Participle (III forma);meant;5;M6 | 31. Irregular Verbs
-spotykać (meet) — Past Participle (III forma);met;5;M6 | 31. Irregular Verbs
-płacić (pay) — Past Participle (III forma);paid;5;M6 | 31. Irregular Verbs
-kłaść, umieszczać (put) — Past Participle (III forma);put;5;M6 | 31. Irregular Verbs
-czytać (read) — Past Participle (III forma);read;5;M6 | 31. Irregular Verbs
-jeździć (na rowerze lub koniu) (ride) — Past Participle (III forma);ridden;5;M6 | 31. Irregular Verbs
-dzwonić (ring) — Past Participle (III forma);rung;5;M6 | 31. Irregular Verbs
-wznosić się (rise) — Past Participle (III forma);risen;5;M6 | 31. Irregular Verbs
-biegać (run) — Past Participle (III forma);run;5;M6 | 31. Irregular Verbs
-mówić, powiedzieć (say) — Past Participle (III forma);said;5;M6 | 31. Irregular Verbs
-widzieć (see) — Past Participle (III forma);seen;5;M6 | 31. Irregular Verbs
-sprzedawać (sell) — Past Participle (III forma);sold;5;M6 | 31. Irregular Verbs
-wysyłać (send) — Past Participle (III forma);sent;5;M6 | 31. Irregular Verbs
-ustawiać (set) — Past Participle (III forma);set;5;M6 | 31. Irregular Verbs
-szyć (sew) — Past Participle (III forma);sewn;5;M6 | 31. Irregular Verbs
-potrząsać (shake) — Past Participle (III forma);shaken;5;M6 | 31. Irregular Verbs
-świecić (shine) — Past Participle (III forma);shone;5;M6 | 31. Irregular Verbs
-strzelać (shoot) — Past Participle (III forma);shot;5;M6 | 31. Irregular Verbs
-pokazywać (show) — Past Participle (III forma);shown;5;M6 | 31. Irregular Verbs
-zamykać (shut) — Past Participle (III forma);shut;5;M6 | 31. Irregular Verbs
-śpiewać (sing) — Past Participle (III forma);sung;5;M6 | 31. Irregular Verbs
-siedzieć (sit) — Past Participle (III forma);sat;5;M6 | 31. Irregular Verbs
-spać (sleep) — Past Participle (III forma);slept;5;M6 | 31. Irregular Verbs
-pachnieć, czuć zapach (smell) — Past Participle (III forma);smelt | smelled;5;M6 | 31. Irregular Verbs
-mówić, rozmawiać (speak) — Past Participle (III forma);spoken;5;M6 | 31. Irregular Verbs
-literować (spell) — Past Participle (III forma);spelt | spelled;5;M6 | 31. Irregular Verbs
-spędzać, wydawać (spend) — Past Participle (III forma);spent;5;M6 | 31. Irregular Verbs
-stać (stand) — Past Participle (III forma);stood;5;M6 | 31. Irregular Verbs
-kraść (steal) — Past Participle (III forma);stolen;5;M6 | 31. Irregular Verbs
-przyklejać, tkwić (stick) — Past Participle (III forma);stuck;5;M6 | 31. Irregular Verbs
-żądlić (sting) — Past Participle (III forma);stung;5;M6 | 31. Irregular Verbs
-przysięgać (swear) — Past Participle (III forma);sworn;5;M6 | 31. Irregular Verbs
-zamiatać (sweep) — Past Participle (III forma);swept;5;M6 | 31. Irregular Verbs
-pływać (swim) — Past Participle (III forma);swum;5;M6 | 31. Irregular Verbs
-brać (take) — Past Participle (III forma);taken;5;M6 | 31. Irregular Verbs
-uczyć kogoś (teach) — Past Participle (III forma);taught;5;M6 | 31. Irregular Verbs
-drzeć (tear) — Past Participle (III forma);torn;5;M6 | 31. Irregular Verbs
-opowiadać, mówić (tell) — Past Participle (III forma);told;5;M6 | 31. Irregular Verbs
-myśleć (think) — Past Participle (III forma);thought;5;M6 | 31. Irregular Verbs
-rzucać (throw) — Past Participle (III forma);thrown;5;M6 | 31. Irregular Verbs
-rozumieć (understand) — Past Participle (III forma);understood;5;M6 | 31. Irregular Verbs
-budzić się (wake) — Past Participle (III forma);woken;5;M6 | 31. Irregular Verbs
-nosić ubranie (wear) — Past Participle (III forma);worn;5;M6 | 31. Irregular Verbs
-wygrywać (win) — Past Participle (III forma);won;5;M6 | 31. Irregular Verbs
-pisać (write) — Past Participle (III forma);written;5;M6 | 31. Irregular Verbs
+# Kodowanie UTF-8. Na GitHubie podmien tylko data/klasa-6.txt.
+pracownia plastyczna;art room;6;M1 | 01. School areas
+sala lekcyjna;classroom;6;M1 | 01. School areas
+pracownia komputerowa;computer lab;6;M1 | 01. School areas
+sala gimnastyczna;gym;6;M1 | 01. School areas
+gabinet dyrektora szkoły;headteacher's office;6;M1 | 01. School areas
+biblioteka;library;6;M1 | 01. School areas
+sala muzyczna;music room;6;M1 | 01. School areas
+gabinet pielęgniarki;nurse's office;6;M1 | 01. School areas
+plac zabaw;playground;6;M1 | 01. School areas
+korytarz szkolny;school corridor;6;M1 | 01. School areas
+pracownia przyrodnicza;science lab;6;M1 | 01. School areas
+pokój nauczycielski;staff room;6;M1 | 01. School areas
+zgadywać;guess;6;M1 | 01. School areas
+opuszczać, wychodzić;leave;6;M1 | 01. School areas
+zdejmować;take off;6;M1 | 01. School areas
+sprzątać, porządkować;tidy up;6;M1 | 01. School areas
+niezdrowy;unhealthy;6;M1 | 01. School areas
+sprzątać ze stołu;clear the table;6;M1 | 02. Chores
+kosić trawę;cut the grass;6;M1 | 02. Chores
+zmywać naczynia;do the washing-up;6;M1 | 02. Chores
+ścierać kurze z mebli;dust the furniture;6;M1 | 02. Chores
+prasować ubrania;iron the clothes;6;M1 | 02. Chores
+wkładać pranie do pralki;load the washing machine;6;M1 | 02. Chores
+ścielić łóżko;make my bed;6;M1 | 02. Chores
+myć podłogę mopem;mop the floor;6;M1 | 02. Chores
+nakrywać do stołu;set the table;6;M1 | 02. Chores
+sprzątać swój pokój;tidy my room;6;M1 | 02. Chores
+odkurzać dywany;vacuum the carpets;6;M1 | 02. Chores
+podlewać rośliny;water the plants;6;M1 | 02. Chores
+trudny;difficult;6;M1 | 02. Chores
+hałas;noise;6;M1 | 02. Chores
+po drodze;on the way;6;M1 | 02. Chores
+podnosić;pick up;6;M1 | 02. Chores
+cichy;quiet;6;M1 | 02. Chores
+broda;beard;6;M1 | 03. Appearance
+blond, jasnowłosy;blonde;6;M1 | 03. Appearance
+kręcony;curly;6;M1 | 03. Appearance
+jasny (np. o włosach);fair;6;M1 | 03. Appearance
+okulary;glasses;6;M1 | 03. Appearance
+długi;long;6;M1 | 03. Appearance
+wąsy;moustache;6;M1 | 03. Appearance
+krótki;short;6;M1 | 03. Appearance
+szczupły;slim;6;M1 | 03. Appearance
+prosty;straight;6;M1 | 03. Appearance
+wysoki;tall;6;M1 | 03. Appearance
+szczupły, chudy;thin;6;M1 | 03. Appearance
+falowany;wavy;6;M1 | 03. Appearance
+dobrze zbudowany;well-built;6;M1 | 03. Appearance
+nosić;carry;6;M1 | 03. Appearance
+każdy;each;6;M1 | 03. Appearance
+gen;gene;6;M1 | 03. Appearance
+informacja;information;6;M1 | 03. Appearance
+skóra;skin;6;M1 | 03. Appearance
+badminton;badminton;6;M1 | 04. Sports
+krykiet;cricket;6;M1 | 04. Sports
+golf;golf;6;M1 | 04. Sports
+hokej na lodzie;ice hockey;6;M1 | 04. Sports
+narciarstwo;skiing;6;M1 | 04. Sports
+pływanie;swimming;6;M1 | 04. Sports
+piłka;ball;6;M1 | 04. Sports
+kij sportowy (np. do krykieta);bat;6;M1 | 04. Sports
+kij golfowy;club;6;M1 | 04. Sports
+rękawice;gloves;6;M1 | 04. Sports
+gogle;goggles;6;M1 | 04. Sports
+kask;helmet;6;M1 | 04. Sports
+ochraniacz;pad;6;M1 | 04. Sports
+kijek narciarski;pole;6;M1 | 04. Sports
+krążek hokejowy;puck;6;M1 | 04. Sports
+rakieta (sportowa);racquet;6;M1 | 04. Sports
+lotka (do badmintona);shuttlecock;6;M1 | 04. Sports
+narta;ski;6;M1 | 04. Sports
+kij (np. hokejowy);stick;6;M1 | 04. Sports
+czepek pływacki;swimming cap;6;M1 | 04. Sports
+strój kąpielowy;swimsuit;6;M1 | 04. Sports
+zbierać;collect;6;M1 | 04. Sports
+ciemność;dark;6;M1 | 04. Sports
+trawa;grass;6;M1 | 04. Sports
+ziemia, grunt;ground;6;M1 | 04. Sports
+wzgórze;hill;6;M1 | 04. Sports
+sportowcy;sportspeople;6;M1 | 04. Sports
+wieś;village;6;M1 | 04. Sports
+odważny;brave;6;M1 | 05. Character
+ostrożny;careful;6;M1 | 05. Character
+miły, życzliwy;kind;6;M1 | 05. Character
+leniwy;lazy;6;M1 | 05. Character
+nieporządny;messy;6;M1 | 05. Character
+hałaśliwy;noisy;6;M1 | 05. Character
+cierpliwy;patient;6;M1 | 05. Character
+cichy, spokojny;quiet;6;M1 | 05. Character
+poważny;serious;6;M1 | 05. Character
+zgadzać się;agree;6;M1 | 05. Character
+znakomicie, świetnie;brilliantly;6;M1 | 05. Character
+działalność charytatywna;charity;6;M1 | 05. Character
+zbierać;collect;6;M1 | 05. Character
+głodny;hungry;6;M1 | 05. Character
+powód;reason;6;M1 | 05. Character
+kupować pamiątki;buy souvenirs;6;M2 | 06. Holiday activities I
+jeździć na rowerze;go cycling;6;M2 | 06. Holiday activities I
+wybrać się na wycieczkę łodzią;go on a boat trip;6;M2 | 06. Holiday activities I
+wybrać się na zwiedzanie;go on a tour;6;M2 | 06. Holiday activities I
+zwiedzać;go sightseeing;6;M2 | 06. Holiday activities I
+nurkować z rurką;go snorkelling;6;M2 | 06. Holiday activities I
+uprawiać windsurfing;go windsurfing;6;M2 | 06. Holiday activities I
+próbować lokalnych potraw;try local dishes;6;M2 | 06. Holiday activities I
+No dalej!, Daj spokój!;Oh, come on;6;M2 | 06. Holiday activities I
+dobrze się bawić;have a good time;6;M2 | 06. Holiday activities I
+tęsknić (za kimś), brakować;miss;6;M2 | 06. Holiday activities I
+część;part;6;M2 | 06. Holiday activities I
+właściwy, prawidłowy;right;6;M2 | 06. Holiday activities I
+wysyłać;send;6;M2 | 06. Holiday activities I
+budować zamek z piasku;build a sandcastle;6;M2 | 07. Holiday activities II
+puszczać latawiec;fly a kite;6;M2 | 07. Holiday activities II
+jeździć na łyżwach;go ice skating;6;M2 | 07. Holiday activities II
+pływać kajakiem;go kayaking;6;M2 | 07. Holiday activities II
+wybrać się w podróż samochodem;go on a road trip;6;M2 | 07. Holiday activities II
+jeździć na rolkach;go rollerblading;6;M2 | 07. Holiday activities II
+jeździć na snowboardzie;go snowboarding;6;M2 | 07. Holiday activities II
+jeździć na osiołku;ride a donkey;6;M2 | 07. Holiday activities II
+sam, samotny;alone;6;M2 | 07. Holiday activities II
+wierzyć w siebie;believe in myself;6;M2 | 07. Holiday activities II
+poddawać się;give up;6;M2 | 07. Holiday activities II
+przyroda;nature;6;M2 | 07. Holiday activities II
+szanować;respect;6;M2 | 07. Holiday activities II
+gwiazda;star;6;M2 | 07. Holiday activities II
+burza;storm;6;M2 | 07. Holiday activities II
+apteczka pierwszej pomocy;first aid kit;6;M2 | 08. Holiday equipment
+nóż;knife;6;M2 | 08. Holiday equipment
+zapalniczka;lighter;6;M2 | 08. Holiday equipment
+mapa;map;6;M2 | 08. Holiday equipment
+zapałka;match;6;M2 | 08. Holiday equipment
+lina;rope;6;M2 | 08. Holiday equipment
+latarka;torch;6;M2 | 08. Holiday equipment
+gwizdek;whistle;6;M2 | 08. Holiday equipment
+jagoda, owoc jagodowy;berry;6;M2 | 08. Holiday equipment
+ptak;bird;6;M2 | 08. Holiday equipment
+most;bridge;6;M2 | 08. Holiday equipment
+odkrywać, badać;explore;6;M2 | 08. Holiday equipment
+szukać;look for;6;M2 | 08. Holiday equipment
+zaginiony, brakujący;missing;6;M2 | 08. Holiday equipment
+uważać, zwracać uwagę;pay attention;6;M2 | 08. Holiday equipment
+uświadamiać sobie;realise;6;M2 | 08. Holiday equipment
+świecić;shine;6;M2 | 08. Holiday equipment
+prowadzić (pojazd);drive;6;M2 | 09. Transport verbs
+latać;fly;6;M2 | 09. Transport verbs
+wysiadać (z pojazdu);get off;6;M2 | 09. Transport verbs
+wsiadać (do pojazdu);get on;6;M2 | 09. Transport verbs
+wynajmować;hire;6;M2 | 09. Transport verbs
+lądować;land;6;M2 | 09. Transport verbs
+spóźnić się na (środek transportu);miss;6;M2 | 09. Transport verbs
+jeździć (np. na rowerze);ride;6;M2 | 09. Transport verbs
+wiosłować;row;6;M2 | 09. Transport verbs
+żeglować;sail;6;M2 | 09. Transport verbs
+jechać (pociągiem, taksówką itp.);take a train | take a taxi | take (a train/taxi, etc);6;M2 | 09. Transport verbs
+startować (o samolocie);take off;6;M2 | 09. Transport verbs
+rozbić się, zderzyć się;crash;6;M2 | 09. Transport verbs
+tworzyć;create;6;M2 | 09. Transport verbs
+poddawać się;give up;6;M2 | 09. Transport verbs
+wynaleźć;invent;6;M2 | 09. Transport verbs
+prowadzić firmę;run a business;6;M2 | 09. Transport verbs
+odnieść sukces;succeed;6;M2 | 09. Transport verbs
+zdezorientowany;confused;6;M2 | 10. Feelings
+przestraszony;frightened;6;M2 | 10. Feelings
+zadowolony;glad;6;M2 | 10. Feelings
+zazdrosny;jealous;6;M2 | 10. Feelings
+zadowolony, usatysfakcjonowany;pleased;6;M2 | 10. Feelings
+dumny;proud;6;M2 | 10. Feelings
+zrelaksowany;relaxed;6;M2 | 10. Feelings
+zdenerwowany, przygnębiony;upset;6;M2 | 10. Feelings
+złapać;catch;6;M2 | 10. Feelings
+błąd;mistake;6;M2 | 10. Feelings
+przeziębienie;a cold;6;M3 | 11. Illnesses
+kaszel;a cough;6;M3 | 11. Illnesses
+ból głowy;a headache;6;M3 | 11. Illnesses
+katar;a runny nose;6;M3 | 11. Illnesses
+ból gardła;a sore throat;6;M3 | 11. Illnesses
+ból brzucha;a stomach ache;6;M3 | 11. Illnesses
+gorączka;a temperature | fever | a fever;6;M3 | 11. Illnesses
+ból ucha;an earache;6;M3 | 11. Illnesses
+ból zęba;toothache;6;M3 | 11. Illnesses
+chory;ill;6;M3 | 11. Illnesses
+lekarstwo;medicine;6;M3 | 11. Illnesses
+poważny;serious;6;M3 | 11. Illnesses
+chory;sick;6;M3 | 11. Illnesses
+trzymać się z daleka;stay away;6;M3 | 11. Illnesses
+objawy;symptoms;6;M3 | 11. Illnesses
+uderzyć;bang;6;M3 | 12. Injuries
+złamać;break;6;M3 | 12. Injuries
+oparzyć;burn;6;M3 | 12. Injuries
+skaleczyć;cut;6;M3 | 12. Injuries
+skręcić (np. kostkę);sprain;6;M3 | 12. Injuries
+skręcić, wykręcić;twist;6;M3 | 12. Injuries
+kostka (u nogi);ankle;6;M3 | 12. Injuries
+palec (u ręki);finger;6;M3 | 12. Injuries
+dłoń;hand;6;M3 | 12. Injuries
+noga;leg;6;M3 | 12. Injuries
+nadgarstek;wrist;6;M3 | 12. Injuries
+wypadek;accident;6;M3 | 12. Injuries
+bandaż;bandage;6;M3 | 12. Injuries
+koncentrować się;concentrate;6;M3 | 12. Injuries
+dekoracje, ozdoby;decorations;6;M3 | 12. Injuries
+klej;glue;6;M3 | 12. Injuries
+wieszać;hang up;6;M3 | 12. Injuries
+głupi, niemądry;silly;6;M3 | 12. Injuries
+drabina rozstawna;stepladder;6;M3 | 12. Injuries
+zdejmować;take off;6;M3 | 12. Injuries
+myć zęby;brush your teeth;6;M3 | 13. Personal hygiene
+zakrywać usta;cover your mouth;6;M3 | 13. Personal hygiene
+wycierać ręce;dry your hands;6;M3 | 13. Personal hygiene
+utrzymywać skaleczenia w czystości;keep cuts clean;6;M3 | 13. Personal hygiene
+dzielić się rzeczami;share things;6;M3 | 13. Personal hygiene
+zostawać w domu;stay home;6;M3 | 13. Personal hygiene
+brać prysznic;take a shower;6;M3 | 13. Personal hygiene
+dotykać twarzy;touch your face;6;M3 | 13. Personal hygiene
+myć ręce;wash your hands;6;M3 | 13. Personal hygiene
+nosić czyste ubrania;wear clean clothes;6;M3 | 13. Personal hygiene
+bakterie;bacteria;6;M3 | 13. Personal hygiene
+szmatka, ściereczka;cloth;6;M3 | 13. Personal hygiene
+klamka;door handle;6;M3 | 13. Personal hygiene
+zarazek;germ;6;M3 | 13. Personal hygiene
+włącznik światła;light switch;6;M3 | 13. Personal hygiene
+przekazywać coś sobie nawzajem;pass (sth) around | pass something around;6;M3 | 13. Personal hygiene
+podnosić;pick up;6;M3 | 13. Personal hygiene
+malutki;tiny;6;M3 | 13. Personal hygiene
+wózek;trolley;6;M3 | 13. Personal hygiene
+wycierać;wipe;6;M3 | 13. Personal hygiene
+awokado;avocado;6;M3 | 14. Food
+borówki;blueberries;6;M3 | 14. Food
+brokuły;broccoli;6;M3 | 14. Food
+ugotowany;cooked;6;M3 | 14. Food
+świeży;fresh;6;M3 | 14. Food
+czosnek;garlic;6;M3 | 14. Food
+winogrona;grapes;6;M3 | 14. Food
+zielony groszek;green peas;6;M3 | 14. Food
+grillowany;grilled;6;M3 | 14. Food
+ananas;pineapple;6;M3 | 14. Food
+rodzynka;raisin;6;M3 | 14. Food
+surowy;raw;6;M3 | 14. Food
+łosoś;salmon;6;M3 | 14. Food
+krewetka;shrimp;6;M3 | 14. Food
+tuńczyk;tuna;6;M3 | 14. Food
+indyk;turkey;6;M3 | 14. Food
+arbuz;watermelon;6;M3 | 14. Food
+kąpiel;bath;6;M3 | 14. Food
+produkty mleczne;dairy products;6;M3 | 14. Food
+uszkadzać;damage;6;M3 | 14. Food
+ćwiczenia, aktywność fizyczna;exercise;6;M3 | 14. Food
+futro, sierść;fur;6;M3 | 14. Food
+paznokieć;nail;6;M3 | 14. Food
+wybielacz;bleach;6;M3 | 15. Accidents at home
+upuścić;drop;6;M3 | 15. Accidents at home
+spaść ze schodów;fall down (stairs) | fall down stairs;6;M3 | 15. Accidents at home
+spaść z drabiny;fall off (ladder) | fall off a ladder;6;M3 | 15. Accidents at home
+opuszczać, wychodzić;leave;6;M3 | 15. Accidents at home
+poślizgnąć się;slip;6;M3 | 15. Accidents at home
+wzniecić ogień;start a fire;6;M3 | 15. Accidents at home
+potknąć się o coś;trip over sth;6;M3 | 15. Accidents at home
+mokry;wet;6;M3 | 15. Accidents at home
+w zasięgu dziecka;within child's reach;6;M3 | 15. Accidents at home
+frytki;chips;6;M3 | 15. Accidents at home
+koc gaśniczy;fire blanket;6;M3 | 15. Accidents at home
+zgasnąć (o ogniu);go out (of fire) | go out;6;M3 | 15. Accidents at home
+chwycić;grab;6;M3 | 15. Accidents at home
+patelnia;pan;6;M3 | 15. Accidents at home
+bawełna;cotton;6;M4 | 16. Materials
+dżins, materiał dżinsowy;denim;6;M4 | 16. Materials
+skóra;leather;6;M4 | 16. Materials
+len;linen;6;M4 | 16. Materials
+nylon;nylon;6;M4 | 16. Materials
+plastik, tworzywo sztuczne;plastic;6;M4 | 16. Materials
+guma;rubber;6;M4 | 16. Materials
+jedwab;silk;6;M4 | 16. Materials
+aksamit;velvet;6;M4 | 16. Materials
+wełniany;woollen;6;M4 | 16. Materials
+pasek;belt;6;M4 | 16. Materials
+kurtka;jacket;6;M4 | 16. Materials
+krawat;tie;6;M4 | 16. Materials
+kalosze;wellies;6;M4 | 16. Materials
+sklep charytatywny;charity shop;6;M4 | 16. Materials
+działalność charytatywna;charity;6;M4 | 16. Materials
+przekazywać na cele charytatywne;donate;6;M4 | 16. Materials
+oddawać (za darmo);give away;6;M4 | 16. Materials
+używany, z drugiej ręki;second-hand;6;M4 | 16. Materials
+sprzedawać;sell;6;M4 | 16. Materials
+brzydki;ugly;6;M4 | 16. Materials
+zbudować kompostownik;build a compost bin;6;M4 | 17. Green activities
+wspólnie dojeżdżać samochodem;carpool;6;M4 | 17. Green activities
+przekazywać na cele charytatywne;donate;6;M4 | 17. Green activities
+zbierać śmieci;pick up (litter) | pick up litter;6;M4 | 17. Green activities
+poddawać recyklingowi;recycle;6;M4 | 17. Green activities
+wyłączać (światła, komputery itp.);switch off (lights/computers, etc) | switch off the lights;6;M4 | 17. Green activities
+używać własnych toreb na zakupy;use your own shopping bags;6;M4 | 17. Green activities
+jeździć na rowerze;cycle;6;M4 | 17. Green activities
+styl życia;lifestyle;6;M4 | 17. Green activities
+podnosić;lift;6;M4 | 17. Green activities
+północ;midnight;6;M4 | 17. Green activities
+obietnica;promise;6;M4 | 17. Green activities
+transport publiczny;public transport;6;M4 | 17. Green activities
+oszczędzać, ratować;save;6;M4 | 17. Green activities
+nakrętka od butelki;bottle top;6;M4 | 18. Recycling materials
+kartonowe pudełko;cardboard box;6;M4 | 18. Recycling materials
+pudełko po płatkach śniadaniowych;cereal box;6;M4 | 18. Recycling materials
+tacka na jedzenie;food tray;6;M4 | 18. Recycling materials
+szkło;glass;6;M4 | 18. Recycling materials
+słoik po dżemie;jam jar;6;M4 | 18. Recycling materials
+czasopismo;magazine;6;M4 | 18. Recycling materials
+metal;metal;6;M4 | 18. Recycling materials
+gazeta;newspaper;6;M4 | 18. Recycling materials
+puszka po farbie;paint tin;6;M4 | 18. Recycling materials
+papier;paper;6;M4 | 18. Recycling materials
+plastik;plastic;6;M4 | 18. Recycling materials
+puszka po napoju gazowanym;soda can;6;M4 | 18. Recycling materials
+wazon;vase;6;M4 | 18. Recycling materials
+kubeczek po jogurcie;yoghurt pot;6;M4 | 18. Recycling materials
+przeciętny;average;6;M4 | 18. Recycling materials
+kosz (na śmieci);bin;6;M4 | 18. Recycling materials
+ziemia, grunt;ground;6;M4 | 18. Recycling materials
+zanieczyszczenie;pollution;6;M4 | 18. Recycling materials
+produkt;product;6;M4 | 18. Recycling materials
+śmieci;rubbish;6;M4 | 18. Recycling materials
+rozkładać coś na części;take (sth) apart | take something apart;6;M4 | 18. Recycling materials
+wyrzucać;throw away;6;M4 | 18. Recycling materials
+zamieniać w;turn into;6;M4 | 18. Recycling materials
+goryl;gorilla;6;M4 | 19. Endangered animals
+łuskowiec;pangolin;6;M4 | 19. Endangered animals
+papuga żako;African grey parrot;6;M4 | 19. Endangered animals
+nosorożec;rhino;6;M4 | 19. Endangered animals
+żółw morski;sea turtle;6;M4 | 19. Endangered animals
+słoń afrykański;African elephant;6;M4 | 19. Endangered animals
+dziób;beak;6;M4 | 19. Endangered animals
+pazur;claw;6;M4 | 19. Endangered animals
+pióro;feather;6;M4 | 19. Endangered animals
+futro, sierść;fur;6;M4 | 19. Endangered animals
+kopyto;hoof;6;M4 | 19. Endangered animals
+róg;horn;6;M4 | 19. Endangered animals
+łapa;paw;6;M4 | 19. Endangered animals
+łuski;scales;6;M4 | 19. Endangered animals
+skorupa;shell;6;M4 | 19. Endangered animals
+trąba (słonia);trunk;6;M4 | 19. Endangered animals
+kieł;tusk;6;M4 | 19. Endangered animals
+wąsy (zwierzęcia);whiskers;6;M4 | 19. Endangered animals
+zagrożony wyginięciem;endangered;6;M4 | 19. Endangered animals
+samica, żeński;female;6;M4 | 19. Endangered animals
+sieć rybacka;fishing net;6;M4 | 19. Endangered animals
+polować;hunt;6;M4 | 19. Endangered animals
+myśliwy;hunter;6;M4 | 19. Endangered animals
+na wolności;in the wild;6;M4 | 19. Endangered animals
+kość słoniowa;ivory;6;M4 | 19. Endangered animals
+meduza;jellyfish;6;M4 | 19. Endangered animals
+biżuteria;jewellery;6;M4 | 19. Endangered animals
+zabijać;kill;6;M4 | 19. Endangered animals
+składać jaja;lay eggs;6;M4 | 19. Endangered animals
+dywanik;rug;6;M4 | 19. Endangered animals
+pułapka;trap;6;M4 | 19. Endangered animals
+szukać gniazd;look for nests;6;M4 | 20. Eco-friendly activities
+brać udział w sprzątaniu plaż;participate in beach clean-ups;6;M4 | 20. Eco-friendly activities
+patrolować plaże;patrol beaches;6;M4 | 20. Eco-friendly activities
+sadzić drzewa;plant trees;6;M4 | 20. Eco-friendly activities
+ratować zwierzęta;rescue animals;6;M4 | 20. Eco-friendly activities
+pracować na gospodarstwie ekologicznym;work on an organic farm;6;M4 | 20. Eco-friendly activities
+bambus;bamboo;6;M4 | 20. Eco-friendly activities
+rezerwować;book;6;M4 | 20. Eco-friendly activities
+chronić, oszczędzać;conserve;6;M4 | 20. Eco-friendly activities
+przyjazny środowisku;eco-friendly;6;M4 | 20. Eco-friendly activities
+blender;blender;6;M5 | 21. Appliances
+kuchenka;cooker;6;M5 | 21. Appliances
+zmywarka;dishwasher;6;M5 | 21. Appliances
+lodówka;fridge;6;M5 | 21. Appliances
+żelazko;iron;6;M5 | 21. Appliances
+czajnik;kettle;6;M5 | 21. Appliances
+kuchenka mikrofalowa;microwave;6;M5 | 21. Appliances
+mikser;mixer;6;M5 | 21. Appliances
+piekarnik;oven;6;M5 | 21. Appliances
+toster;toaster;6;M5 | 21. Appliances
+odkurzacz;vacuum cleaner;6;M5 | 21. Appliances
+pralka;washing machine;6;M5 | 21. Appliances
+piec;bake;6;M5 | 21. Appliances
+gotować (we wrzątku);boil;6;M5 | 21. Appliances
+gotować;cook;6;M5 | 21. Appliances
+podgrzewać;heat up;6;M5 | 21. Appliances
+prasować;iron;6;M5 | 21. Appliances
+utrzymywać jedzenie w chłodzie;keep (food cool) | keep food cool;6;M5 | 21. Appliances
+mieszać;mix;6;M5 | 21. Appliances
+opiekać chleb;toast (bread) | toast bread;6;M5 | 21. Appliances
+odkurzać;vacuum;6;M5 | 21. Appliances
+myć, prać;wash;6;M5 | 21. Appliances
+aplikacja;app;6;M5 | 21. Appliances
+kontrolować;control;6;M5 | 21. Appliances
+czekać, zaczekać;hold on;6;M5 | 21. Appliances
+włącznik światła;light switch;6;M5 | 21. Appliances
+punktualnie;on time;6;M5 | 21. Appliances
+włączać;switch on;6;M5 | 21. Appliances
+włączać;turn on;6;M5 | 21. Appliances
+budzik;alarm clock;6;M5 | 22. Gadgets
+aparat cyfrowy;digital camera;6;M5 | 22. Gadgets
+szczoteczka elektryczna;electric toothbrush;6;M5 | 22. Gadgets
+konsola do gier;games console;6;M5 | 22. Gadgets
+suszarka do włosów;hairdryer;6;M5 | 22. Gadgets
+odtwarzacz MP3;MP3 player;6;M5 | 22. Gadgets
+ładowarka do telefonu;phone charger;6;M5 | 22. Gadgets
+pilot (do urządzenia);remote control;6;M5 | 22. Gadgets
+wentylator kolumnowy;tower fan;6;M5 | 22. Gadgets
+kamera wideo;video camera;6;M5 | 22. Gadgets
+eksperyment;experiment;6;M5 | 22. Gadgets
+ucichnąć, zamilknąć;go silent;6;M5 | 22. Gadgets
+góra lodowa;iceberg;6;M5 | 22. Gadgets
+wynalazca;inventor;6;M5 | 22. Gadgets
+rozświetlić, zapalić się;light up;6;M5 | 22. Gadgets
+na pokładzie;on board;6;M5 | 22. Gadgets
+operator;operator;6;M5 | 22. Gadgets
+fala radiowa;radio wave;6;M5 | 22. Gadgets
+ratować;rescue;6;M5 | 22. Gadgets
+badania naukowe;research;6;M5 | 22. Gadgets
+szacunek;respect;6;M5 | 22. Gadgets
+sygnał;signal;6;M5 | 22. Gadgets
+tonąć;sink;6;M5 | 22. Gadgets
+dostarczać, zaopatrywać;supply;6;M5 | 22. Gadgets
+zewnętrzny dysk twardy;external hard drive;6;M5 | 23. Computer parts
+klawiatura;keyboard;6;M5 | 23. Computer parts
+mysz (komputerowa);mouse;6;M5 | 23. Computer parts
+drukarka;printer;6;M5 | 23. Computer parts
+router;router;6;M5 | 23. Computer parts
+ekran;screen;6;M5 | 23. Computer parts
+głośniki;speakers;6;M5 | 23. Computer parts
+obudowa komputera (wieża);tower;6;M5 | 23. Computer parts
+pamięć USB, pendrive;USB stick;6;M5 | 23. Computer parts
+kamerka internetowa;webcam;6;M5 | 23. Computer parts
+klikać na;click on;6;M5 | 23. Computer parts
+łączyć, podłączać;connect;6;M5 | 23. Computer parts
+trzymać;hold;6;M5 | 23. Computer parts
+drukować;print;6;M5 | 23. Computer parts
+zapisywać;save;6;M5 | 23. Computer parts
+pisać na klawiaturze;type;6;M5 | 23. Computer parts
+mózg;brain;6;M5 | 23. Computer parts
+ukazać się, wyjść;come out;6;M5 | 23. Computer parts
+oprócz, z wyjątkiem;except;6;M5 | 23. Computer parts
+dane wejściowe;input;6;M5 | 23. Computer parts
+pamięć;memory;6;M5 | 23. Computer parts
+dane wyjściowe;output;6;M5 | 23. Computer parts
+naciskać;press;6;M5 | 23. Computer parts
+przetwarzać;process;6;M5 | 23. Computer parts
+programista;programmer;6;M5 | 23. Computer parts
+przechowywać;store;6;M5 | 23. Computer parts
+drukarka 3D;3D printer;6;M5 | 24. Hi-tech gadgets in classrooms
+słuchawki;headphones;6;M5 | 24. Hi-tech gadgets in classrooms
+tablica interaktywna;IWB;6;M5 | 24. Hi-tech gadgets in classrooms
+kserokopiarka;photocopier;6;M5 | 24. Hi-tech gadgets in classrooms
+projektor;projector;6;M5 | 24. Hi-tech gadgets in classrooms
+skaner;scanner;6;M5 | 24. Hi-tech gadgets in classrooms
+tablet;tablet;6;M5 | 24. Hi-tech gadgets in classrooms
+gogle do rzeczywistości wirtualnej;virtual reality headset;6;M5 | 24. Hi-tech gadgets in classrooms
+ocena szkolna;grade;6;M5 | 24. Hi-tech gadgets in classrooms
+przygotowywać;prepare;6;M5 | 24. Hi-tech gadgets in classrooms
+pchać, naciskać;push;6;M5 | 24. Hi-tech gadgets in classrooms
+rysik;stylus;6;M5 | 24. Hi-tech gadgets in classrooms
+wózek;trolley;6;M5 | 24. Hi-tech gadgets in classrooms
+astronauta;astronaut;6;M5 | 25. Jobs
+budowniczy, pracownik budowlany;builder;6;M5 | 25. Jobs
+biznesmen / bizneswoman;businessman | businesswoman;6;M5 | 25. Jobs
+programista komputerowy;computer programmer;6;M5 | 25. Jobs
+strażak;firefighter;6;M5 | 25. Jobs
+dziennikarz;journalist;6;M5 | 25. Jobs
+hydraulik;plumber;6;M5 | 25. Jobs
+sekretarz, sekretarka;secretary;6;M5 | 25. Jobs
+kelner / kelnerka;waiter | waitress;6;M5 | 25. Jobs
+youtuber, twórca internetowy;YouTuber;6;M5 | 25. Jobs
+odbierać telefon;answer (phone) | answer the phone;6;M5 | 25. Jobs
+budować;build;6;M5 | 25. Jobs
+tworzyć;create;6;M5 | 25. Jobs
+dowiadywać się, odkrywać;find out;6;M5 | 25. Jobs
+naprawiać;fix;6;M5 | 25. Jobs
+gasić (ogień);put out;6;M5 | 25. Jobs
+prowadzić firmę;run (a company) | run a company;6;M5 | 25. Jobs
+obsługiwać, podawać;serve;6;M5 | 25. Jobs
+przesyłać do internetu;upload;6;M5 | 25. Jobs
+pracować;work;6;M5 | 25. Jobs
+pisać;write;6;M5 | 25. Jobs
+gra przygodowa;adventure game;6;M5 | 25. Jobs
+uroczy;cute;6;M5 | 25. Jobs
+szminka;lipstick;6;M5 | 25. Jobs
+główny bohater;main character;6;M5 | 25. Jobs
+pilot;pilot;6;M5 | 25. Jobs
+umiejętność;skill;6;M5 | 25. Jobs
+uczestniczyć w koncercie;attend a concert;6;M6 | 26. Festival activities
+tańczyć do muzyki tradycyjnej;dance to traditional music;6;M6 | 26. Festival activities
+malować sobie twarz;paint your face;6;M6 | 26. Festival activities
+występować na scenie;perform on stage;6;M6 | 26. Festival activities
+odpalać fajerwerki;let off fireworks;6;M6 | 26. Festival activities
+brać udział w konkursach;take part in competitions;6;M6 | 26. Festival activities
+oglądać paradę uliczną;watch a street parade;6;M6 | 26. Festival activities
+nosić tradycyjne stroje;wear traditional costumes;6;M6 | 26. Festival activities
+zakwaterowanie;accommodation;6;M6 | 26. Festival activities
+sztuki piękne;arts;6;M6 | 26. Festival activities
+zespół muzyczny;band;6;M6 | 26. Festival activities
+rezerwować;book;6;M6 | 26. Festival activities
+kultura;culture;6;M6 | 26. Festival activities
+daleko;far away;6;M6 | 26. Festival activities
+w internecie;online;6;M6 | 26. Festival activities
+organizować;organise;6;M6 | 26. Festival activities
+występować;perform;6;M6 | 26. Festival activities
+odbywać się;take place;6;M6 | 26. Festival activities
+namiot;tent;6;M6 | 26. Festival activities
+bilet;ticket;6;M6 | 26. Festival activities
+film akcji;action film;6;M6 | 27. Types of films
+film przygodowy;adventure film;6;M6 | 27. Types of films
+film animowany;animated film;6;M6 | 27. Types of films
+komedia;comedy;6;M6 | 27. Types of films
+film fantasy;fantasy film;6;M6 | 27. Types of films
+horror;horror film;6;M6 | 27. Types of films
+film science fiction;science-fiction film;6;M6 | 27. Types of films
+thriller;thriller;6;M6 | 27. Types of films
+western;western;6;M6 | 27. Types of films
+reżyserować;direct;6;M6 | 27. Types of films
+zakończenie;ending;6;M6 | 27. Types of films
+olbrzym;giant;6;M6 | 27. Types of films
+polecać;recommend;6;M6 | 27. Types of films
+całkowita kontrola;total control;6;M6 | 27. Types of films
+wiolonczela;cello;6;M6 | 28. Musical instruments
+instrument dęty blaszany;brass instrument;6;M6 | 28. Musical instruments
+perkusja;drums;6;M6 | 28. Musical instruments
+gitara elektryczna;electric guitar;6;M6 | 28. Musical instruments
+flet;flute;6;M6 | 28. Musical instruments
+pianino, fortepian;piano;6;M6 | 28. Musical instruments
+instrument perkusyjny;percussion instrument;6;M6 | 28. Musical instruments
+saksofon;saxophone;6;M6 | 28. Musical instruments
+instrument strunowy;string instrument;6;M6 | 28. Musical instruments
+trąbka;trumpet;6;M6 | 28. Musical instruments
+skrzypce;violin;6;M6 | 28. Musical instruments
+instrument dęty drewniany;woodwind instrument;6;M6 | 28. Musical instruments
+tło;background;6;M6 | 28. Musical instruments
+przerażający, upiorny;creepy;6;M6 | 28. Musical instruments
+być pełnym (czegoś);be full of;6;M6 | 28. Musical instruments
+scena (w filmie);scene;6;M6 | 28. Musical instruments
+styl;style;6;M6 | 28. Musical instruments
+melodia;tune;6;M6 | 28. Musical instruments
+włamanie;burglary;6;M6 | 29. Minor crimes
+kradzież samochodu;car theft;6;M6 | 29. Minor crimes
+przejeżdżanie na czerwonym świetle;going through a red light;6;M6 | 29. Minor crimes
+rabunek;robbery;6;M6 | 29. Minor crimes
+kradzież sklepowa;shoplifting;6;M6 | 29. Minor crimes
+przekraczanie dozwolonej prędkości;speeding;6;M6 | 29. Minor crimes
+wskazówka, poszlaka;clue;6;M6 | 29. Minor crimes
+przestępstwo;crime;6;M6 | 29. Minor crimes
+dekorować;decorate;6;M6 | 29. Minor crimes
+gwiazda filmowa;film star;6;M6 | 29. Minor crimes
+zgadywać;guess;6;M6 | 29. Minor crimes
+zaproszenie;invitation;6;M6 | 29. Minor crimes
+Oscar (nagroda filmowa);Oscar;6;M6 | 29. Minor crimes
+nagroda;prize;6;M6 | 29. Minor crimes
+rozwiązywać;solve;6;M6 | 29. Minor crimes
+kraść;steal;6;M6 | 29. Minor crimes
+temat, motyw przewodni;theme;6;M6 | 29. Minor crimes
+kreskówka, film animowany;cartoon;6;M6 | 30. TV Shows
+program kulinarny;cookery show;6;M6 | 30. TV Shows
+film dokumentalny;documentary;6;M6 | 30. TV Shows
+teleturniej;quiz show;6;M6 | 30. TV Shows
+program typu reality show;reality show;6;M6 | 30. TV Shows
+serial komediowy;sitcom;6;M6 | 30. TV Shows
+program sportowy;sports programme;6;M6 | 30. TV Shows
+wiadomości;the news;6;M6 | 30. TV Shows
+grać (rolę), występować;act;6;M6 | 30. TV Shows
+być opartym na;be based on;6;M6 | 30. TV Shows
+ścigać;chase;6;M6 | 30. TV Shows
+okropny;horrible;6;M6 | 30. TV Shows
+królestwo;kingdom;6;M6 | 30. TV Shows
+książę;prince;6;M6 | 30. TV Shows
+opowieść, bajka;tale;6;M6 | 30. TV Shows
+nastolatek w wieku około 10–12 lat;tween;6;M6 | 30. TV Shows
+nieszczęśliwy, pechowy;unfortunate;6;M6 | 30. TV Shows
+rozwiązać, rozpracować;work out;6;M6 | 30. TV Shows
+być (be) — Past Simple (II forma);was;6;M6 | 31. Irregular Verbs
+znosić, dźwigać (bear) — Past Simple (II forma);bore;6;M6 | 31. Irregular Verbs
+bić, pokonywać (beat) — Past Simple (II forma);beat;6;M6 | 31. Irregular Verbs
+stawać się (become) — Past Simple (II forma);became;6;M6 | 31. Irregular Verbs
+zaczynać (begin) — Past Simple (II forma);began;6;M6 | 31. Irregular Verbs
+gryźć (bite) — Past Simple (II forma);bit;6;M6 | 31. Irregular Verbs
+dmuchać (blow) — Past Simple (II forma);blew;6;M6 | 31. Irregular Verbs
+łamać (break) — Past Simple (II forma);broke;6;M6 | 31. Irregular Verbs
+przynosić (bring) — Past Simple (II forma);brought;6;M6 | 31. Irregular Verbs
+budować (build) — Past Simple (II forma);built;6;M6 | 31. Irregular Verbs
+palić się (burn) — Past Simple (II forma);burnt | burned;6;M6 | 31. Irregular Verbs
+pękać, wybuchać (burst) — Past Simple (II forma);burst;6;M6 | 31. Irregular Verbs
+kupować (buy) — Past Simple (II forma);bought;6;M6 | 31. Irregular Verbs
+móc, potrafić (can) — Past Simple (II forma);could;6;M6 | 31. Irregular Verbs
+łapać (catch) — Past Simple (II forma);caught;6;M6 | 31. Irregular Verbs
+wybierać (choose) — Past Simple (II forma);chose;6;M6 | 31. Irregular Verbs
+przychodzić (come) — Past Simple (II forma);came;6;M6 | 31. Irregular Verbs
+kosztować (cost) — Past Simple (II forma);cost;6;M6 | 31. Irregular Verbs
+ciąć (cut) — Past Simple (II forma);cut;6;M6 | 31. Irregular Verbs
+radzić sobie, zajmować się (deal) — Past Simple (II forma);dealt;6;M6 | 31. Irregular Verbs
+kopać (dig) — Past Simple (II forma);dug;6;M6 | 31. Irregular Verbs
+robić (do) — Past Simple (II forma);did;6;M6 | 31. Irregular Verbs
+rysować (draw) — Past Simple (II forma);drew;6;M6 | 31. Irregular Verbs
+śnić, marzyć (dream) — Past Simple (II forma);dreamt | dreamed;6;M6 | 31. Irregular Verbs
+pić (drink) — Past Simple (II forma);drank;6;M6 | 31. Irregular Verbs
+prowadzić pojazd (drive) — Past Simple (II forma);drove;6;M6 | 31. Irregular Verbs
+jeść (eat) — Past Simple (II forma);ate;6;M6 | 31. Irregular Verbs
+upadać (fall) — Past Simple (II forma);fell;6;M6 | 31. Irregular Verbs
+karmić (feed) — Past Simple (II forma);fed;6;M6 | 31. Irregular Verbs
+czuć (feel) — Past Simple (II forma);felt;6;M6 | 31. Irregular Verbs
+walczyć (fight) — Past Simple (II forma);fought;6;M6 | 31. Irregular Verbs
+znajdować (find) — Past Simple (II forma);found;6;M6 | 31. Irregular Verbs
+latać (fly) — Past Simple (II forma);flew;6;M6 | 31. Irregular Verbs
+zabraniać (forbid) — Past Simple (II forma);forbade;6;M6 | 31. Irregular Verbs
+zapominać (forget) — Past Simple (II forma);forgot;6;M6 | 31. Irregular Verbs
+wybaczać (forgive) — Past Simple (II forma);forgave;6;M6 | 31. Irregular Verbs
+zamarzać (freeze) — Past Simple (II forma);froze;6;M6 | 31. Irregular Verbs
+dostawać (get) — Past Simple (II forma);got;6;M6 | 31. Irregular Verbs
+dawać (give) — Past Simple (II forma);gave;6;M6 | 31. Irregular Verbs
+iść, jechać (go) — Past Simple (II forma);went;6;M6 | 31. Irregular Verbs
+rosnąć (grow) — Past Simple (II forma);grew;6;M6 | 31. Irregular Verbs
+wieszać (hang) — Past Simple (II forma);hung;6;M6 | 31. Irregular Verbs
+mieć (have) — Past Simple (II forma);had;6;M6 | 31. Irregular Verbs
+słyszeć (hear) — Past Simple (II forma);heard;6;M6 | 31. Irregular Verbs
+ukrywać (hide) — Past Simple (II forma);hid;6;M6 | 31. Irregular Verbs
+uderzać (hit) — Past Simple (II forma);hit;6;M6 | 31. Irregular Verbs
+trzymać (hold) — Past Simple (II forma);held;6;M6 | 31. Irregular Verbs
+ranić (hurt) — Past Simple (II forma);hurt;6;M6 | 31. Irregular Verbs
+zachowywać, trzymać (keep) — Past Simple (II forma);kept;6;M6 | 31. Irregular Verbs
+wiedzieć, znać (know) — Past Simple (II forma);knew;6;M6 | 31. Irregular Verbs
+kłaść (lay) — Past Simple (II forma);laid;6;M6 | 31. Irregular Verbs
+prowadzić (lead) — Past Simple (II forma);led;6;M6 | 31. Irregular Verbs
+uczyć się (learn) — Past Simple (II forma);learnt | learned;6;M6 | 31. Irregular Verbs
+opuszczać, wychodzić (leave) — Past Simple (II forma);left;6;M6 | 31. Irregular Verbs
+pożyczać komuś (lend) — Past Simple (II forma);lent;6;M6 | 31. Irregular Verbs
+pozwalać (let) — Past Simple (II forma);let;6;M6 | 31. Irregular Verbs
+leżeć (lie) — Past Simple (II forma);lay;6;M6 | 31. Irregular Verbs
+zapalać (light) — Past Simple (II forma);lit;6;M6 | 31. Irregular Verbs
+tracić, przegrywać (lose) — Past Simple (II forma);lost;6;M6 | 31. Irregular Verbs
+robić, tworzyć (make) — Past Simple (II forma);made;6;M6 | 31. Irregular Verbs
+znaczyć (mean) — Past Simple (II forma);meant;6;M6 | 31. Irregular Verbs
+spotykać (meet) — Past Simple (II forma);met;6;M6 | 31. Irregular Verbs
+płacić (pay) — Past Simple (II forma);paid;6;M6 | 31. Irregular Verbs
+kłaść, umieszczać (put) — Past Simple (II forma);put;6;M6 | 31. Irregular Verbs
+czytać (read) — Past Simple (II forma);read;6;M6 | 31. Irregular Verbs
+jeździć (na rowerze lub koniu) (ride) — Past Simple (II forma);rode;6;M6 | 31. Irregular Verbs
+dzwonić (ring) — Past Simple (II forma);rang;6;M6 | 31. Irregular Verbs
+wznosić się (rise) — Past Simple (II forma);rose;6;M6 | 31. Irregular Verbs
+biegać (run) — Past Simple (II forma);ran;6;M6 | 31. Irregular Verbs
+mówić, powiedzieć (say) — Past Simple (II forma);said;6;M6 | 31. Irregular Verbs
+widzieć (see) — Past Simple (II forma);saw;6;M6 | 31. Irregular Verbs
+sprzedawać (sell) — Past Simple (II forma);sold;6;M6 | 31. Irregular Verbs
+wysyłać (send) — Past Simple (II forma);sent;6;M6 | 31. Irregular Verbs
+ustawiać (set) — Past Simple (II forma);set;6;M6 | 31. Irregular Verbs
+szyć (sew) — Past Simple (II forma);sewed;6;M6 | 31. Irregular Verbs
+potrząsać (shake) — Past Simple (II forma);shook;6;M6 | 31. Irregular Verbs
+świecić (shine) — Past Simple (II forma);shone;6;M6 | 31. Irregular Verbs
+strzelać (shoot) — Past Simple (II forma);shot;6;M6 | 31. Irregular Verbs
+pokazywać (show) — Past Simple (II forma);showed;6;M6 | 31. Irregular Verbs
+zamykać (shut) — Past Simple (II forma);shut;6;M6 | 31. Irregular Verbs
+śpiewać (sing) — Past Simple (II forma);sang;6;M6 | 31. Irregular Verbs
+siedzieć (sit) — Past Simple (II forma);sat;6;M6 | 31. Irregular Verbs
+spać (sleep) — Past Simple (II forma);slept;6;M6 | 31. Irregular Verbs
+pachnieć, czuć zapach (smell) — Past Simple (II forma);smelt | smelled;6;M6 | 31. Irregular Verbs
+mówić, rozmawiać (speak) — Past Simple (II forma);spoke;6;M6 | 31. Irregular Verbs
+literować (spell) — Past Simple (II forma);spelt | spelled;6;M6 | 31. Irregular Verbs
+spędzać, wydawać (spend) — Past Simple (II forma);spent;6;M6 | 31. Irregular Verbs
+stać (stand) — Past Simple (II forma);stood;6;M6 | 31. Irregular Verbs
+kraść (steal) — Past Simple (II forma);stole;6;M6 | 31. Irregular Verbs
+przyklejać, tkwić (stick) — Past Simple (II forma);stuck;6;M6 | 31. Irregular Verbs
+żądlić (sting) — Past Simple (II forma);stung;6;M6 | 31. Irregular Verbs
+przysięgać (swear) — Past Simple (II forma);swore;6;M6 | 31. Irregular Verbs
+zamiatać (sweep) — Past Simple (II forma);swept;6;M6 | 31. Irregular Verbs
+pływać (swim) — Past Simple (II forma);swam;6;M6 | 31. Irregular Verbs
+brać (take) — Past Simple (II forma);took;6;M6 | 31. Irregular Verbs
+uczyć kogoś (teach) — Past Simple (II forma);taught;6;M6 | 31. Irregular Verbs
+drzeć (tear) — Past Simple (II forma);tore;6;M6 | 31. Irregular Verbs
+opowiadać, mówić (tell) — Past Simple (II forma);told;6;M6 | 31. Irregular Verbs
+myśleć (think) — Past Simple (II forma);thought;6;M6 | 31. Irregular Verbs
+rzucać (throw) — Past Simple (II forma);threw;6;M6 | 31. Irregular Verbs
+rozumieć (understand) — Past Simple (II forma);understood;6;M6 | 31. Irregular Verbs
+budzić się (wake) — Past Simple (II forma);woke;6;M6 | 31. Irregular Verbs
+nosić ubranie (wear) — Past Simple (II forma);wore;6;M6 | 31. Irregular Verbs
+wygrywać (win) — Past Simple (II forma);won;6;M6 | 31. Irregular Verbs
+pisać (write) — Past Simple (II forma);wrote;6;M6 | 31. Irregular Verbs
+być (be) — Past Participle (III forma);been;6;M6 | 31. Irregular Verbs
+znosić, dźwigać (bear) — Past Participle (III forma);borne | born;6;M6 | 31. Irregular Verbs
+bić, pokonywać (beat) — Past Participle (III forma);beaten;6;M6 | 31. Irregular Verbs
+stawać się (become) — Past Participle (III forma);become;6;M6 | 31. Irregular Verbs
+zaczynać (begin) — Past Participle (III forma);begun;6;M6 | 31. Irregular Verbs
+gryźć (bite) — Past Participle (III forma);bitten;6;M6 | 31. Irregular Verbs
+dmuchać (blow) — Past Participle (III forma);blown;6;M6 | 31. Irregular Verbs
+łamać (break) — Past Participle (III forma);broken;6;M6 | 31. Irregular Verbs
+przynosić (bring) — Past Participle (III forma);brought;6;M6 | 31. Irregular Verbs
+budować (build) — Past Participle (III forma);built;6;M6 | 31. Irregular Verbs
+palić się (burn) — Past Participle (III forma);burnt | burned;6;M6 | 31. Irregular Verbs
+pękać, wybuchać (burst) — Past Participle (III forma);burst;6;M6 | 31. Irregular Verbs
+kupować (buy) — Past Participle (III forma);bought;6;M6 | 31. Irregular Verbs
+móc, potrafić (can) — Past Participle (III forma);been able to;6;M6 | 31. Irregular Verbs
+łapać (catch) — Past Participle (III forma);caught;6;M6 | 31. Irregular Verbs
+wybierać (choose) — Past Participle (III forma);chosen;6;M6 | 31. Irregular Verbs
+przychodzić (come) — Past Participle (III forma);come;6;M6 | 31. Irregular Verbs
+kosztować (cost) — Past Participle (III forma);cost;6;M6 | 31. Irregular Verbs
+ciąć (cut) — Past Participle (III forma);cut;6;M6 | 31. Irregular Verbs
+radzić sobie, zajmować się (deal) — Past Participle (III forma);dealt;6;M6 | 31. Irregular Verbs
+kopać (dig) — Past Participle (III forma);dug;6;M6 | 31. Irregular Verbs
+robić (do) — Past Participle (III forma);done;6;M6 | 31. Irregular Verbs
+rysować (draw) — Past Participle (III forma);drawn;6;M6 | 31. Irregular Verbs
+śnić, marzyć (dream) — Past Participle (III forma);dreamt | dreamed;6;M6 | 31. Irregular Verbs
+pić (drink) — Past Participle (III forma);drunk;6;M6 | 31. Irregular Verbs
+prowadzić pojazd (drive) — Past Participle (III forma);driven;6;M6 | 31. Irregular Verbs
+jeść (eat) — Past Participle (III forma);eaten;6;M6 | 31. Irregular Verbs
+upadać (fall) — Past Participle (III forma);fallen;6;M6 | 31. Irregular Verbs
+karmić (feed) — Past Participle (III forma);fed;6;M6 | 31. Irregular Verbs
+czuć (feel) — Past Participle (III forma);felt;6;M6 | 31. Irregular Verbs
+walczyć (fight) — Past Participle (III forma);fought;6;M6 | 31. Irregular Verbs
+znajdować (find) — Past Participle (III forma);found;6;M6 | 31. Irregular Verbs
+latać (fly) — Past Participle (III forma);flown;6;M6 | 31. Irregular Verbs
+zabraniać (forbid) — Past Participle (III forma);forbidden;6;M6 | 31. Irregular Verbs
+zapominać (forget) — Past Participle (III forma);forgotten;6;M6 | 31. Irregular Verbs
+wybaczać (forgive) — Past Participle (III forma);forgiven;6;M6 | 31. Irregular Verbs
+zamarzać (freeze) — Past Participle (III forma);frozen;6;M6 | 31. Irregular Verbs
+dostawać (get) — Past Participle (III forma);got;6;M6 | 31. Irregular Verbs
+dawać (give) — Past Participle (III forma);given;6;M6 | 31. Irregular Verbs
+iść, jechać (go) — Past Participle (III forma);gone;6;M6 | 31. Irregular Verbs
+rosnąć (grow) — Past Participle (III forma);grown;6;M6 | 31. Irregular Verbs
+wieszać (hang) — Past Participle (III forma);hung;6;M6 | 31. Irregular Verbs
+mieć (have) — Past Participle (III forma);had;6;M6 | 31. Irregular Verbs
+słyszeć (hear) — Past Participle (III forma);heard;6;M6 | 31. Irregular Verbs
+ukrywać (hide) — Past Participle (III forma);hidden;6;M6 | 31. Irregular Verbs
+uderzać (hit) — Past Participle (III forma);hit;6;M6 | 31. Irregular Verbs
+trzymać (hold) — Past Participle (III forma);held;6;M6 | 31. Irregular Verbs
+ranić (hurt) — Past Participle (III forma);hurt;6;M6 | 31. Irregular Verbs
+zachowywać, trzymać (keep) — Past Participle (III forma);kept;6;M6 | 31. Irregular Verbs
+wiedzieć, znać (know) — Past Participle (III forma);known;6;M6 | 31. Irregular Verbs
+kłaść (lay) — Past Participle (III forma);laid;6;M6 | 31. Irregular Verbs
+prowadzić (lead) — Past Participle (III forma);led;6;M6 | 31. Irregular Verbs
+uczyć się (learn) — Past Participle (III forma);learnt | learned;6;M6 | 31. Irregular Verbs
+opuszczać, wychodzić (leave) — Past Participle (III forma);left;6;M6 | 31. Irregular Verbs
+pożyczać komuś (lend) — Past Participle (III forma);lent;6;M6 | 31. Irregular Verbs
+pozwalać (let) — Past Participle (III forma);let;6;M6 | 31. Irregular Verbs
+leżeć (lie) — Past Participle (III forma);lain;6;M6 | 31. Irregular Verbs
+zapalać (light) — Past Participle (III forma);lit;6;M6 | 31. Irregular Verbs
+tracić, przegrywać (lose) — Past Participle (III forma);lost;6;M6 | 31. Irregular Verbs
+robić, tworzyć (make) — Past Participle (III forma);made;6;M6 | 31. Irregular Verbs
+znaczyć (mean) — Past Participle (III forma);meant;6;M6 | 31. Irregular Verbs
+spotykać (meet) — Past Participle (III forma);met;6;M6 | 31. Irregular Verbs
+płacić (pay) — Past Participle (III forma);paid;6;M6 | 31. Irregular Verbs
+kłaść, umieszczać (put) — Past Participle (III forma);put;6;M6 | 31. Irregular Verbs
+czytać (read) — Past Participle (III forma);read;6;M6 | 31. Irregular Verbs
+jeździć (na rowerze lub koniu) (ride) — Past Participle (III forma);ridden;6;M6 | 31. Irregular Verbs
+dzwonić (ring) — Past Participle (III forma);rung;6;M6 | 31. Irregular Verbs
+wznosić się (rise) — Past Participle (III forma);risen;6;M6 | 31. Irregular Verbs
+biegać (run) — Past Participle (III forma);run;6;M6 | 31. Irregular Verbs
+mówić, powiedzieć (say) — Past Participle (III forma);said;6;M6 | 31. Irregular Verbs
+widzieć (see) — Past Participle (III forma);seen;6;M6 | 31. Irregular Verbs
+sprzedawać (sell) — Past Participle (III forma);sold;6;M6 | 31. Irregular Verbs
+wysyłać (send) — Past Participle (III forma);sent;6;M6 | 31. Irregular Verbs
+ustawiać (set) — Past Participle (III forma);set;6;M6 | 31. Irregular Verbs
+szyć (sew) — Past Participle (III forma);sewn;6;M6 | 31. Irregular Verbs
+potrząsać (shake) — Past Participle (III forma);shaken;6;M6 | 31. Irregular Verbs
+świecić (shine) — Past Participle (III forma);shone;6;M6 | 31. Irregular Verbs
+strzelać (shoot) — Past Participle (III forma);shot;6;M6 | 31. Irregular Verbs
+pokazywać (show) — Past Participle (III forma);shown;6;M6 | 31. Irregular Verbs
+zamykać (shut) — Past Participle (III forma);shut;6;M6 | 31. Irregular Verbs
+śpiewać (sing) — Past Participle (III forma);sung;6;M6 | 31. Irregular Verbs
+siedzieć (sit) — Past Participle (III forma);sat;6;M6 | 31. Irregular Verbs
+spać (sleep) — Past Participle (III forma);slept;6;M6 | 31. Irregular Verbs
+pachnieć, czuć zapach (smell) — Past Participle (III forma);smelt | smelled;6;M6 | 31. Irregular Verbs
+mówić, rozmawiać (speak) — Past Participle (III forma);spoken;6;M6 | 31. Irregular Verbs
+literować (spell) — Past Participle (III forma);spelt | spelled;6;M6 | 31. Irregular Verbs
+spędzać, wydawać (spend) — Past Participle (III forma);spent;6;M6 | 31. Irregular Verbs
+stać (stand) — Past Participle (III forma);stood;6;M6 | 31. Irregular Verbs
+kraść (steal) — Past Participle (III forma);stolen;6;M6 | 31. Irregular Verbs
+przyklejać, tkwić (stick) — Past Participle (III forma);stuck;6;M6 | 31. Irregular Verbs
+żądlić (sting) — Past Participle (III forma);stung;6;M6 | 31. Irregular Verbs
+przysięgać (swear) — Past Participle (III forma);sworn;6;M6 | 31. Irregular Verbs
+zamiatać (sweep) — Past Participle (III forma);swept;6;M6 | 31. Irregular Verbs
+pływać (swim) — Past Participle (III forma);swum;6;M6 | 31. Irregular Verbs
+brać (take) — Past Participle (III forma);taken;6;M6 | 31. Irregular Verbs
+uczyć kogoś (teach) — Past Participle (III forma);taught;6;M6 | 31. Irregular Verbs
+drzeć (tear) — Past Participle (III forma);torn;6;M6 | 31. Irregular Verbs
+opowiadać, mówić (tell) — Past Participle (III forma);told;6;M6 | 31. Irregular Verbs
+myśleć (think) — Past Participle (III forma);thought;6;M6 | 31. Irregular Verbs
+rzucać (throw) — Past Participle (III forma);thrown;6;M6 | 31. Irregular Verbs
+rozumieć (understand) — Past Participle (III forma);understood;6;M6 | 31. Irregular Verbs
+budzić się (wake) — Past Participle (III forma);woken;6;M6 | 31. Irregular Verbs
+nosić ubranie (wear) — Past Participle (III forma);worn;6;M6 | 31. Irregular Verbs
+wygrywać (win) — Past Participle (III forma);won;6;M6 | 31. Irregular Verbs
+pisać (write) — Past Participle (III forma);written;6;M6 | 31. Irregular Verbs
