@@ -1,55 +1,458 @@
-# FiMova - KLASA 1 - 50 fiszek, 5 rozdzialow
-# Format: polski;angielski | alternatywa;klasa;rozdzial
-# Material demonstracyjny. Wymaga dostosowania do podrecznika szkoly.
-# UTF-8. Edytuj tylko ten plik, aby zmienic material wybranej klasy.
+# FiMova: iWonder 1 — oficjalny slowniczek angielsko-polski EGIS / Express Publishing
+# Zrodlo: dostarczony przez uzytkownika 1_iwonder_1_glossary.pdf
+# Format: polski;angielski;klasa;rozdzial
+# Sekcje CLIL, Wonder Skills, Sounds & Words oraz opowiadania dolaczono do odpowiednich modulow.
+# Zachowano wszystkie pozycje z PDF; identyczne duplikaty w tym samym rozdziale scalono.
+# Oczywiste bledy w polskim tlumaczeniu (2 w iWonder 1 / 1 w iWonder 3) skorygowano jawnie.
+# Patrz RAPORT-KONTROLI.txt oraz audyt CSV w paczce.
 
-cześć;hello | hi;1;1. Powitania i zwroty
-dzień dobry;good morning;1;1. Powitania i zwroty
-do widzenia;goodbye | bye;1;1. Powitania i zwroty
-dobranoc;good night;1;1. Powitania i zwroty
-proszę;please;1;1. Powitania i zwroty
-dziękuję;thank you | thanks;1;1. Powitania i zwroty
-przepraszam;sorry;1;1. Powitania i zwroty
-tak;yes;1;1. Powitania i zwroty
-nie;no;1;1. Powitania i zwroty
-jak masz na imię?;what's your name?;1;1. Powitania i zwroty
-czerwony;red;1;2. Kolory i liczby
-niebieski;blue;1;2. Kolory i liczby
-zielony;green;1;2. Kolory i liczby
-żółty;yellow;1;2. Kolory i liczby
-pomarańczowy;orange;1;2. Kolory i liczby
-różowy;pink;1;2. Kolory i liczby
-czarny;black;1;2. Kolory i liczby
-biały;white;1;2. Kolory i liczby
-jeden;one;1;2. Kolory i liczby
-dwa;two;1;2. Kolory i liczby
-mama;mum | mom | mother;1;3. Rodzina
-tata;dad | father;1;3. Rodzina
-siostra;sister;1;3. Rodzina
-brat;brother;1;3. Rodzina
-babcia;grandma | grandmother;1;3. Rodzina
-dziadek;grandpa | grandfather;1;3. Rodzina
-rodzina;family;1;3. Rodzina
-dziecko;child;1;3. Rodzina
-dziewczynka;girl;1;3. Rodzina
-chłopiec;boy;1;3. Rodzina
-pies;dog;1;4. Zwierzęta
-kot;cat;1;4. Zwierzęta
-ryba;fish;1;4. Zwierzęta
-ptak;bird;1;4. Zwierzęta
-krowa;cow;1;4. Zwierzęta
-świnia;pig;1;4. Zwierzęta
-koń;horse;1;4. Zwierzęta
-owca;sheep;1;4. Zwierzęta
-mysz;mouse;1;4. Zwierzęta
-żaba;frog;1;4. Zwierzęta
-książka;book;1;5. Szkoła i zabawki
-długopis;pen;1;5. Szkoła i zabawki
-ołówek;pencil;1;5. Szkoła i zabawki
-gumka;rubber | eraser;1;5. Szkoła i zabawki
-linijka;ruler;1;5. Szkoła i zabawki
-plecak;schoolbag | backpack;1;5. Szkoła i zabawki
-krzesło;chair;1;5. Szkoła i zabawki
-stół;table;1;5. Szkoła i zabawki
-piłka;ball;1;5. Szkoła i zabawki
-lalka;doll;1;5. Szkoła i zabawki
+jeden;one;1;0. Let’s start!
+dwa;two;1;0. Let’s start!
+trzy;three;1;0. Let’s start!
+cztery;four;1;0. Let’s start!
+pięć;five;1;0. Let’s start!
+sześć;six;1;0. Let’s start!
+siedem;seven;1;0. Let’s start!
+osiem;eight;1;0. Let’s start!
+dziewięć;nine;1;0. Let’s start!
+dziesięć;ten;1;0. Let’s start!
+Cześć, jestem Elsa.;Hello, I'm Elsa.;1;0. Let’s start!
+To jest Cody.;This is Cody.;1;0. Let’s start!
+Jak masz na imię?;What's your name?;1;0. Let’s start!
+Cześć, jestem Tara.;Hi, I'm Tara.;1;0. Let’s start!
+Ile masz lat?;How old are you?;1;0. Let’s start!
+po;after;1;1. Colours
+przed;before;1;1. Colours
+niebieski;blue;1;1. Colours
+książka;book;1;1. Colours
+klasa;classroom;1;1. Colours
+zamknij książkę;close your book;1;1. Colours
+wejść;come in;1;1. Colours
+ławka;desk;1;1. Colours
+gra;game;1;1. Colours
+ogród;garden;1;1. Colours
+zielony;green;1;1. Colours
+Ile jest kolorów?;How many colours are there?;1;1. Colours
+indygo;indigo;1;1. Colours
+Pobawmy się w ogrodzie!;Let's play in the garden!;1;1. Colours
+zrobić, wykonać;make;1;1. Colours
+otwórz tornister/ szkolny plecak;open your schoolbag;1;1. Colours
+pomarańczowy;orange;1;1. Colours
+długopis, pióro;pen;1;1. Colours
+piórnik;pencil case;1;1. Colours
+ołówek;pencil;1;1. Colours
+bawić się;play;1;1. Colours
+wskazywać na drzwi;point to the door;1;1. Colours
+podstawowy;primary;1;1. Colours
+fioletowy, purpurowy;purple;1;1. Colours
+podnieś rękę;put up your hand;1;1. Colours
+deszcz;rain;1;1. Colours
+tęcza;rainbow;1;1. Colours
+Kolor czerwony z żółtym dają pomarańczowy!;Red and yellow make orange!;1;1. Colours
+czerwony;red;1;1. Colours
+robot;robot;1;1. Colours
+gumka do mazania;rubber;1;1. Colours
+linijka;ruler;1;1. Colours
+tornister, szkolny plecak;schoolbag;1;1. Colours
+średni;secondary;1;1. Colours
+Simon mówi;Simon says;1;1. Colours
+Simon mówi: Otwórzcie swoje książki!;Simon says: Open your books!;1;1. Colours
+usiądź;sit down;1;1. Colours
+wstań;stand up;1;1. Colours
+wyjmij książkę;take out your book;1;1. Colours
+melodia;tune;1;1. Colours
+fioletowy;violet;1;1. Colours
+Jakiego koloru jest Twój tornister?;What colour is your schoolbag?;1;1. Colours
+Jaki jest Twój ulubiony kolor?;What's your favourite colour?;1;1. Colours
+świat;world;1;1. Colours
+żółty;yellow;1;1. Colours
+Niebieski, zielony i fioletowy to zimne kolory.;Blue, green and purple are cool colours.;1;1. Colours
+chłodny, zimny;cool;1;1. Colours
+kolaż wykonany z obrysu dłoni;hand collage;1;1. Colours
+Kwadrat ma cztery boki.;A square has got four sides.;1;2. Shapes all around!
+abstrakcyjny;abstract;1;2. Shapes all around!
+duży;big;1;2. Shapes all around!
+koło, okrąg;circle;1;2. Shapes all around!
+róg;corner;1;2. Shapes all around!
+kredka;crayon;1;2. Shapes all around!
+romb;diamond;1;2. Shapes all around!
+osiemnaście;eighteen;1;2. Shapes all around!
+jedenaście;eleven;1;2. Shapes all around!
+piętnaście;fifteen;1;2. Shapes all around!
+czternaście;fourteen;1;2. Shapes all around!
+dać;give;1;2. Shapes all around!
+Daj mi kwadrat!;Give me the square!;1;2. Shapes all around!
+pomagać;help;1;2. Shapes all around!
+Proszę.;Here you are!;1;2. Shapes all around!
+Ile jest kwadratów?;How many squares are there?;1;2. Shapes all around!
+To jest trójkąt!;It's a triangle!;1;2. Shapes all around!
+Mam (trzy) boki. Czym jestem?;I've got (three) sides. What am I?;1;2. Shapes all around!
+linia;line;1;2. Shapes all around!
+długi;long;1;2. Shapes all around!
+pisak, mazak;marker;1;2. Shapes all around!
+nowy;new;1;2. Shapes all around!
+dziewiętnaście;nineteen;1;2. Shapes all around!
+owal;oval;1;2. Shapes all around!
+farbka;paint;1;2. Shapes all around!
+obraz, malowidło;painting;1;2. Shapes all around!
+obrazki;pictures;1;2. Shapes all around!
+realistyczny;realistic;1;2. Shapes all around!
+prostokąt;rectangle;1;2. Shapes all around!
+siedemnaście;seventeen;1;2. Shapes all around!
+krótki;short;1;2. Shapes all around!
+bok;side;1;2. Shapes all around!
+szesnaście;sixteen;1;2. Shapes all around!
+mały;small;1;2. Shapes all around!
+kwadrat;square;1;2. Shapes all around!
+Są cztery długie linie.;There are four long lines.;1;2. Shapes all around!
+Są cztery krótkie linie.;There are four short lines.;1;2. Shapes all around!
+Są trzy koła.;There are three circles.;1;2. Shapes all around!
+Są trzy małe kwadraty.;There are three small squares.;1;2. Shapes all around!
+Jest jedno duże koło.;There's one big circle.;1;2. Shapes all around!
+trzynaście;thirteen;1;2. Shapes all around!
+trójkąt;triangle;1;2. Shapes all around!
+dwanaście;twelve;1;2. Shapes all around!
+dwadzieścia;twenty;1;2. Shapes all around!
+ściana;wall;1;2. Shapes all around!
+Co to jest?;What's this?;1;2. Shapes all around!
+Jesteś trójkątem!;You're a triangle!;1;2. Shapes all around!
+podwójny;double;1;2. Shapes all around!
+Dwa razy jeden równa się dwa.;Double one is two.;1;2. Shapes all around!
+połowa;half;1;2. Shapes all around!
+Połowa z sześciu to trzy.;Half of six is three.;1;2. Shapes all around!
+sześć;six;1;2. Shapes all around!
+piękny;beautiful;1;2. Shapes all around!
+kolory;colours;1;2. Shapes all around!
+ryba;fish;1;2. Shapes all around!
+szary;grey;1;2. Shapes all around!
+Chcę czerwony!;I want red!;1;2. Shapes all around!
+dorosły;adult;1;3. Growing up
+ciocia;aunt;1;3. Growing up
+dziecko, tu: mała panda;baby;1;3. Growing up
+brat;brother;1;3. Growing up
+Czy potrafisz raczkować? Tak, potrafię./ Nie, nie potrafię.;Can you crawl? Yes, I can./ No, I can't.;1;3. Growing up
+dziecko;child;1;3. Growing up
+wspinać się;climb;1;3. Growing up
+Mama Cody’ego potrafi się wspinać.;Cody's mum can climb.;1;3. Growing up
+wrócić;come back;1;3. Growing up
+kuzyn, kuzynka;cousin;1;3. Growing up
+pełzać, raczkować;crawl;1;3. Growing up
+płakać;cry;1;3. Growing up
+tata;dad;1;3. Growing up
+tańczyć;dance;1;3. Growing up
+rysować;draw;1;3. Growing up
+pić mleko;drink milk;1;3. Growing up
+latać;fly;1;3. Growing up
+panda wielka;giant panda;1;3. Growing up
+babcia;grandma;1;3. Growing up
+dziadek;grandpa;1;3. Growing up
+kapelusz;hat;1;3. Growing up
+Pomocy! Ciągnijcie wszyscy!;Help! Pull everyone!;1;3. Growing up
+Rosnę i zmieniam się.;I'm growing and I'm changing.;1;3. Growing up
+Dorastam!;I'm growing up!;1;3. Growing up
+skakać;jump;1;3. Growing up
+Stańcie w rzędzie!;Line up!;1;3. Growing up
+mama;mum;1;3. Growing up
+mamusia;mummy;1;3. Growing up
+Mój tata.;My dad.;1;3. Growing up
+ciągnąć;pull;1;3. Growing up
+gumka do mazania;rubber;1;3. Growing up
+biegać;run;1;3. Growing up
+śpiewać;sing;1;3. Growing up
+siostra;sister;1;3. Growing up
+skakać na skakance;skip;1;3. Growing up
+pływać;swim;1;3. Growing up
+mówić;talk;1;3. Growing up
+wujek;uncle;1;3. Growing up
+Jak on ma na imię?;What's his name?;1;3. Growing up
+Kim jestem? Potrafię biegać.;Who am I? I can run.;1;3. Growing up
+Kto to jest?;Who's this?;1;3. Growing up
+piłka;ball;1;4. Toys
+samochód;car;1;4. Toys
+lalka;doll;1;4. Toys
+twardy;hard;1;4. Toys
+robot;robot;1;4. Toys
+hulajnoga;scooter;1;4. Toys
+miękki;soft;1;4. Toys
+pluszowy miś;teddy bear;1;4. Toys
+klocek;toy brick;1;4. Toys
+pociąg;train;1;4. Toys
+przyjść;come;1;4. Toys
+bawić się;play;1;4. Toys
+zabawka;toy;1;4. Toys
+koło (np. samochodu);wheel;1;4. Toys
+Co ja mam?;What have I got?;1;4. Toys
+Masz hulajnogę!;You've got a scooter!;1;4. Toys
+tu: Mam./Wiem.;Got it!;1;4. Toys
+Świetnie!;Well done!;1;4. Toys
+biały;white;1;4. Toys
+Jest niebieski i miękki.;It's blue and it's soft!;1;4. Toys
+Ma cztery koła.;It's got four wheels!;1;4. Toys
+łazienka;bathroom;1;4. Toys
+sypialnia;bedroom;1;4. Toys
+ogród;garden;1;4. Toys
+hol;hall;1;4. Toys
+kuchnia;kitchen;1;4. Toys
+salon, pokój dzienny;living room;1;4. Toys
+łóżko;bed;1;4. Toys
+krzesło;chair;1;4. Toys
+biurko;desk;1;4. Toys
+pudło na zabawki;toy box;1;4. Toys
+sklep z zabawkami;toy shop;1;4. Toys
+Gdzie jest Cody? Jest w kuchni.;Where is Cody? He's in the kitchen.;1;4. Toys
+Gdzie są ROLO i Chico? Są w sypialni.;Where are ROLO and Chico? They're in the bedroom.;1;4. Toys
+materiał, tkanina;fabric;1;4. Toys
+metal;metal;1;4. Toys
+plastik;plastic;1;4. Toys
+drewno;wood;1;4. Toys
+projekt, wzornictwo;design;1;4. Toys
+świetny, super;super;1;4. Toys
+koło (np. w hulajnodze, rowerze, samochodzie itd.);wheel;1;4. Toys
+Ta hulajnoga jest duża.;This scooter is big.;1;4. Toys
+Te piłki są twarde.;These balls are hard.;1;4. Toys
+Z czego to jest zrobione?;What is it made of?;1;4. Toys
+To jest zrobione z drewna.;It is made of wood.;1;4. Toys
+łódka;boat;1;4. Toys
+unosić się na powierzchni wody;float;1;4. Toys
+To potrafi/ nie potrafi unosić się na powierzchni wody.;It can/can't float.;1;4. Toys
+papier;paper;1;4. Toys
+basen;pool;1;4. Toys
+tonąć;sink;1;4. Toys
+pudełko;box;1;4. Toys
+kot;cat;1;4. Toys
+zabawa;fun;1;4. Toys
+mokry;wet;1;4. Toys
+owoc;fruit;1;4. Toys
+Wygląda jak (Nemo).;It looks like (Nemo).;1;4. Toys
+Jest jak gwiazda.;It's like a star.;1;4. Toys
+Spójrz na to drzewo!;Look at this tree!;1;4. Toys
+skała, kamień;rock;1;4. Toys
+ślimak;snail;1;4. Toys
+Ta ryba jest jak kwadrat.;This fish is like a square.;1;4. Toys
+drzewo;tree;1;4. Toys
+arbuz;watermelon;1;4. Toys
+Ananas to owoc. Rośnie na roślinie.;A pineapple is a fruit. It grows on a plant.;1;5. Fruit and Vegetables
+jabłko;apple;1;5. Fruit and Vegetables
+Czy są jakieś banany?/ Tak, jest kilka bananów. / Nie, nie ma żadnych bananów.;Are there any bananas? Yes, there are some bananas./ No, there aren't any bananas.;1;5. Fruit and Vegetables
+banan;banana;1;5. Fruit and Vegetables
+brokuły;broccoli;1;5. Fruit and Vegetables
+tu: myć zęby;brush;1;5. Fruit and Vegetables
+ciastko;cake;1;5. Fruit and Vegetables
+marchewka;carrot;1;5. Fruit and Vegetables
+ser;cheese;1;5. Fruit and Vegetables
+kurczak;chicken;1;5. Fruit and Vegetables
+czekolada;chocolate;1;5. Fruit and Vegetables
+cola;cola;1;5. Fruit and Vegetables
+Czy lubisz sok? Tak, lubię./Nie, nie lubię.;Do you like juice? Yes, I do./ No, I don't.;1;5. Fruit and Vegetables
+jajko;egg;1;5. Fruit and Vegetables
+w dobrej formie, sprawny;fit;1;5. Fruit and Vegetables
+owoc;fruit;1;5. Fruit and Vegetables
+ziemia, gleba;ground;1;5. Fruit and Vegetables
+szczęśliwy, radosny;happy;1;5. Fruit and Vegetables
+zdrowy;healthy;1;5. Fruit and Vegetables
+Proszę. (Używa się, gdy coś komuś podajemy.);Here you are.;1;5. Fruit and Vegetables
+Nie lubię gruszek.;I don't like pears.;1;5. Fruit and Vegetables
+Lubię jabłka.;I like apples.;1;5. Fruit and Vegetables
+lody;ice cream;1;5. Fruit and Vegetables
+dżem;jam;1;5. Fruit and Vegetables
+sok;juice;1;5. Fruit and Vegetables
+mleko;milk;1;5. Fruit and Vegetables
+cebula;onion;1;5. Fruit and Vegetables
+pomarańcza;orange;1;5. Fruit and Vegetables
+gruszka;pear;1;5. Fruit and Vegetables
+ananas;pineapple;1;5. Fruit and Vegetables
+roślina;plant;1;5. Fruit and Vegetables
+ziemniak;potato;1;5. Fruit and Vegetables
+dookoła;round and round;1;5. Fruit and Vegetables
+smutny;sad;1;5. Fruit and Vegetables
+koszyk na zakupy;shopping basket;1;5. Fruit and Vegetables
+koktajl owocowy;smoothie;1;5. Fruit and Vegetables
+cukierek;sweet;1;5. Fruit and Vegetables
+Słodycze są złe dla moich zębów.;Sweets are bad for my teeth.;1;5. Fruit and Vegetables
+zęby;teeth;1;5. Fruit and Vegetables
+pomidor;tomato;1;5. Fruit and Vegetables
+drzewo;tree;1;5. Fruit and Vegetables
+w górę i w dół;up and down;1;5. Fruit and Vegetables
+warzywo;vegetable;1;5. Fruit and Vegetables
+woda;water;1;5. Fruit and Vegetables
+noga;leg;1;5. Fruit and Vegetables
+furgonetka;van;1;5. Fruit and Vegetables
+jojo;yo-yo;1;5. Fruit and Vegetables
+zjeżdżalnia w kształcie banana;banana slide;1;6. Places around
+Chico jest tutaj!;Chico is here!;1;6. Places around
+Czy idziesz pływać w piątki? Tak./Nie.;Do you go swimming on Fridays? Yes, I do./ No, I don't.;1;6. Places around
+daleko od;far from;1;6. Places around
+znaleźć;find;1;6. Places around
+piątek;Friday;1;6. Places around
+plac zabaw;fun park;1;6. Places around
+wesołe miasteczko;funfair;1;6. Places around
+pójść popływać;go swimming;1;6. Places around
+pomagać;help;1;6. Places around
+Czy Chico jest tutaj?;Is Chico here?;1;6. Places around
+Jest poniedziałek. Jeżdżę na rowerze.;It's Monday. I ride my bike.;1;6. Places around
+Chodźmy do parku.;Let's go to the park.;1;6. Places around
+poniedziałek;Monday;1;6. Places around
+moja okolica/dzielnica;my neighbourhood;1;6. Places around
+blisko;near;1;6. Places around
+O tak! Świetny pomysł!;Oh, yes! Great idea!;1;6. Places around
+na lewo;on the left;1;6. Places around
+na prawo;on the right;1;6. Places around
+park;park;1;6. Places around
+sklep zoologiczny;pet shop;1;6. Places around
+grać w gry komputerowe;play computer games;1;6. Places around
+grać w piłkę nożną;play football;1;6. Places around
+bawić się w chowanego;play hide-and-seek;1;6. Places around
+grać na gitarze;play the guitar;1;6. Places around
+jeździć na rowerze;ride my bike;1;6. Places around
+biec;run;1;6. Places around
+sobota;Saturday;1;6. Places around
+Przepraszam, nie! Nie mogę!;Sorry, no! I can't.;1;6. Places around
+Przepraszam, nie! Zobacz w sklepie z zabawkami.;Sorry, no! Look in the toy shop.;1;6. Places around
+niedziela;Sunday;1;6. Places around
+sklep ze słodyczami;sweet shop;1;6. Places around
+brać;take;1;6. Places around
+czwartek;Thursday;1;6. Places around
+sklep z zabawkami;toy shop;1;6. Places around
+wtorek;Tuesday;1;6. Places around
+oglądać telewizję;watch TV;1;6. Places around
+środa;Wednesday;1;6. Places around
+Co znajduje się blisko/daleko od Twojego domu?;What is near/far from your house?;1;6. Places around
+Co znajduje się po lewej/prawej stronie?;What is there on the left/on the right?;1;6. Places around
+zoo;zoo;1;6. Places around
+powietrze;air;1;6. Places around
+rower;bike;1;6. Places around
+łódka;boat;1;6. Places around
+autobus;bus;1;6. Places around
+rowerem;by bike;1;6. Places around
+autobusem;by bus;1;6. Places around
+samochodem;by car;1;6. Places around
+szkolnym autobusem;by school bus;1;6. Places around
+samochód;car;1;6. Places around
+Jak docierasz do szkoły? Autobusem.;How do you go to school? By bus.;1;6. Places around
+ląd;land;1;6. Places around
+pieszo;on foot;1;6. Places around
+samolot;plane;1;6. Places around
+rakieta;rocket;1;6. Places around
+szkolny autobus;school bus;1;6. Places around
+statek;ship;1;6. Places around
+pociąg;train;1;6. Places around
+woda;water;1;6. Places around
+koala;koala;1;6. Places around
+kołdra;quilt;1;6. Places around
+zamek błyskawiczny;zip;1;6. Places around
+mrówka;ant;1;6. Places around
+świerszcz;cricket;1;6. Places around
+głodny;hungry;1;6. Places around
+leniwy;lazy;1;6. Places around
+pracować;work;1;6. Places around
+ciało;body;1;7. Wild Animals
+kot;cat;1;7. Wild Animals
+pies;dog;1;7. Wild Animals
+Nie martw się. Proszę.;Don't worry. Here you are.;1;7. Wild Animals
+ucho;ear;1;7. Wild Animals
+Słonie mają wielkie ciało.;Elephants have got a big body.;1;7. Wild Animals
+ryba;fish;1;7. Wild Animals
+ogród;garden;1;7. Wild Animals
+żyrafa;giraffe;1;7. Wild Animals
+Czy on ma wąsy? Tak, ma./ Nie, nie ma.;Has it got whiskers? Yes, it has. / No, it hasn't.;1;7. Wild Animals
+głowa;head;1;7. Wild Animals
+hipopotam;hippo;1;7. Wild Animals
+w wodzie;in water;1;7. Wild Animals
+Ma żółte uszy.;It's got yellow ears.;1;7. Wild Animals
+dżungla;jungle;1;7. Wild Animals
+noga;leg;1;7. Wild Animals
+lew;lion;1;7. Wild Animals
+mieszkać, żyć;live;1;7. Wild Animals
+małpa;monkey;1;7. Wild Animals
+mysz;mouse;1;7. Wild Animals
+tu: pysk;mouth;1;7. Wild Animals
+nos;nose;1;7. Wild Animals
+na lądzie;on land;1;7. Wild Animals
+panda;panda;1;7. Wild Animals
+papuga;parrot;1;7. Wild Animals
+sklep zoologiczny;pet shop;1;7. Wild Animals
+uśmiechać się;smile;1;7. Wild Animals
+Uśmiechnijcie się wszyscy!;Smile, everyone!;1;7. Wild Animals
+pająk;spider;1;7. Wild Animals
+ogon;tail;1;7. Wild Animals
+zrobić zdjęcie;take a picture;1;7. Wild Animals
+wysoki;tall;1;7. Wild Animals
+zęby;teeth;1;7. Wild Animals
+wąsy;whiskers;1;7. Wild Animals
+dzikie zwierzę;wild animal;1;7. Wild Animals
+zebra;zebra;1;7. Wild Animals
+zoo;zoo;1;7. Wild Animals
+pszczoła;bee;1;7. Wild Animals
+zimny;cold;1;7. Wild Animals
+krowa;cow;1;7. Wild Animals
+kaczka;duck;1;7. Wild Animals
+jajko;egg;1;7. Wild Animals
+pióro ptaka;feather;1;7. Wild Animals
+dawać;give;1;7. Wild Animals
+koza;goat;1;7. Wild Animals
+Kozy dają wełnę i mleko.;Goats give us wool and milk.;1;7. Wild Animals
+kask;helmet;1;7. Wild Animals
+kura;hen;1;7. Wild Animals
+miód;honey;1;7. Wild Animals
+gorący;hot;1;7. Wild Animals
+Jest zimno.;It's cold.;1;7. Wild Animals
+mleko;milk;1;7. Wild Animals
+różowy;pink;1;7. Wild Animals
+deszczowy;rainy;1;7. Wild Animals
+owca;sheep;1;7. Wild Animals
+śnieżny;snowy;1;7. Wild Animals
+słoneczny;sunny;1;7. Wild Animals
+Jaka jest pogoda?;What's the weather like?;1;7. Wild Animals
+wietrzny;windy;1;7. Wild Animals
+wełna;wool;1;7. Wild Animals
+buty (za kostkę), kozaki;boots;1;8. Weather
+sukienka;dress;1;8. Weather
+pić;drink;1;8. Weather
+jeść;eat;1;8. Weather
+rękawiczki;gloves;1;8. Weather
+kapelusz;hat;1;8. Weather
+On ma na sobie podkoszulek.;He's wearing a T-shirt.;1;8. Weather
+gorąca czekolada;hot chocolate;1;8. Weather
+lody;ice cream;1;8. Weather
+Pływam.;I'm swimming.;1;8. Weather
+Dziś mam na sobie krótkie spodenki.;I'm wearing my shorts today.;1;8. Weather
+Dziś jest gorąco i słonecznie.;It's hot and sunny today.;1;8. Weather
+kurtka;jacket;1;8. Weather
+dżinsy;jeans;1;8. Weather
+latawiec;kite;1;8. Weather
+Puszczajmy latawce!;Let's fly our kites!;1;8. Weather
+zrobić;make;1;8. Weather
+nowy;new;1;8. Weather
+gotowy;ready;1;8. Weather
+zamek z piasku;sandcastle;1;8. Weather
+buty;shoes;1;8. Weather
+szorty, krótkie spodenki;shorts;1;8. Weather
+spódnica;skirt;1;8. Weather
+bałwan;snowman;1;8. Weather
+pływać;swim;1;8. Weather
+podkoszulek;T-shirt;1;8. Weather
+nosić na sobie;wear;1;8. Weather
+jesień;autumn;1;8. Weather
+nietoperz;bat;1;8. Weather
+niedźwiedź;bear;1;8. Weather
+Niedźwiedzie śpią w jamie.;Bears sleep in a cave.;1;8. Weather
+jaskinia, jama;cave;1;8. Weather
+żaba;frog;1;8. Weather
+biedronka;ladybird;1;8. Weather
+spać;sleep;1;8. Weather
+ślimak;snail;1;8. Weather
+wąż;snake;1;8. Weather
+wiosna;spring;1;8. Weather
+wiewiórka;squirrel;1;8. Weather
+lato;summer;1;8. Weather
+żółw;turtle;1;8. Weather
+zima;winter;1;8. Weather
+czekolada;chocolate;1;8. Weather
+Popatrz na ten wielki sklep z zabawkami!;Look at this big toy shop!;1;8. Weather
+makaron;pasta;1;8. Weather
+wakacje;summer holidays;1;9. Happy Holidays!
+gotować;cook;1;9. Happy Holidays!
+obiad;dinner;1;9. Happy Holidays!
+jeść;eat;1;9. Happy Holidays!
+zapałki;matches;1;9. Happy Holidays!
+Szczęśliwych wakacji wszystkim!;Happy holidays, everyone!;1;9. Happy Holidays!

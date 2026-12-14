@@ -1,55 +1,567 @@
-# FiMova - KLASA 3 - 50 fiszek, 5 rozdzialow
-# Format: polski;angielski | alternatywa;klasa;rozdzial
-# Material demonstracyjny. Wymaga dostosowania do podrecznika szkoly.
-# UTF-8. Edytuj tylko ten plik, aby zmienic material wybranej klasy.
+# FiMova: iWonder 3 — oficjalny slowniczek angielsko-polski EGIS / Express Publishing
+# Zrodlo: dostarczony przez uzytkownika 1_iwonder_3_glossary.pdf
+# Format: polski;angielski;klasa;rozdzial
+# Sekcje CLIL, Wonder Skills, Sounds & Words oraz opowiadania dolaczono do odpowiednich modulow.
+# Zachowano wszystkie pozycje z PDF; identyczne duplikaty w tym samym rozdziale scalono.
+# Oczywiste bledy w polskim tlumaczeniu (2 w iWonder 1 / 1 w iWonder 3) skorygowano jawnie.
+# Patrz RAPORT-KONTROLI.txt oraz audyt CSV w paczce.
 
-budzić się;wake up;3;1. Mój dzień
-wstawać;get up;3;1. Mój dzień
-jeść śniadanie;have breakfast | eat breakfast;3;1. Mój dzień
-iść do szkoły;go to school;3;1. Mój dzień
-odrabiać lekcje;do homework;3;1. Mój dzień
-jeść obiad;have lunch | eat lunch;3;1. Mój dzień
-bawić się;play;3;1. Mój dzień
-czytać;read;3;1. Mój dzień
-oglądać telewizję;watch TV | watch television;3;1. Mój dzień
-iść spać;go to bed;3;1. Mój dzień
-słońce;sun;3;2. Pogoda i pory roku
-deszcz;rain;3;2. Pogoda i pory roku
-śnieg;snow;3;2. Pogoda i pory roku
-wiatr;wind;3;2. Pogoda i pory roku
-chmura;cloud;3;2. Pogoda i pory roku
-burza;storm;3;2. Pogoda i pory roku
-wiosna;spring;3;2. Pogoda i pory roku
-lato;summer;3;2. Pogoda i pory roku
-jesień;autumn | fall;3;2. Pogoda i pory roku
-zima;winter;3;2. Pogoda i pory roku
-ulica;street;3;3. Miasto i transport
-sklep;shop | store;3;3. Miasto i transport
-park;park;3;3. Miasto i transport
-biblioteka;library;3;3. Miasto i transport
-szkoła;school;3;3. Miasto i transport
-autobus;bus;3;3. Miasto i transport
-samochód;car;3;3. Miasto i transport
-rower;bike | bicycle;3;3. Miasto i transport
-pociąg;train;3;3. Miasto i transport
-przystanek autobusowy;bus stop;3;3. Miasto i transport
-drzewo;tree;3;4. Przyroda
-kwiat;flower;3;4. Przyroda
-las;forest;3;4. Przyroda
-rzeka;river;3;4. Przyroda
-jezioro;lake;3;4. Przyroda
-góra;mountain;3;4. Przyroda
-morze;sea;3;4. Przyroda
-łąka;meadow;3;4. Przyroda
-motyl;butterfly;3;4. Przyroda
-pszczoła;bee;3;4. Przyroda
-rysować;draw;3;5. Hobby i uczucia
-śpiewać;sing;3;5. Hobby i uczucia
-tańczyć;dance;3;5. Hobby i uczucia
-pływać;swim;3;5. Hobby i uczucia
-jeździć na rowerze;ride a bike | cycle;3;5. Hobby i uczucia
-szczęśliwy;happy;3;5. Hobby i uczucia
-smutny;sad;3;5. Hobby i uczucia
-zmęczony;tired;3;5. Hobby i uczucia
-przestraszony;scared | afraid;3;5. Hobby i uczucia
-podekscytowany;excited;3;5. Hobby i uczucia
+sześćdziesiąt;sixty;3;0. Hello Again!
+siedemdziesiąt;seventy;3;0. Hello Again!
+osiemdziesiąt;eighty;3;0. Hello Again!
+dziewięćdziesiąt;ninety;3;0. Hello Again!
+sto;a hundred;3;0. Hello Again!
+podwójny;double;3;0. Hello Again!
+dodać;plus;3;0. Hello Again!
+minuta;minute;3;0. Hello Again!
+godzina;hour;3;0. Hello Again!
+odjąć;minus;3;0. Hello Again!
+adres;address;3;0. Hello Again!
+regał na książki;bookcase;3;0. Hello Again!
+komputer;computer;3;0. Hello Again!
+zasłony;curtains;3;0. Hello Again!
+szafa;wardrobe;3;0. Hello Again!
+poduszka ozdobna;cushion;3;0. Hello Again!
+wrotki;roller skates;3;0. Hello Again!
+gitara;guitar;3;0. Hello Again!
+telefon komórkowy;mobile phone;3;0. Hello Again!
+odtwarzacz CD;CD player;3;0. Hello Again!
+postać z bajki;storybook character;3;1. Storybook Characters
+stworzony w oparciu o;is based;3;1. Storybook Characters
+opowieść, historia;story;3;1. Storybook Characters
+ulubiony;favourite;3;1. Storybook Characters
+mieć miejsce;take place;3;1. Storybook Characters
+zamek;castle;3;1. Storybook Characters
+las;forest;3;1. Storybook Characters
+Kopciuszek;Cinderella;3;1. Storybook Characters
+książę;prince;3;1. Storybook Characters
+macocha;stepmother;3;1. Storybook Characters
+olbrzym;giant;3;1. Storybook Characters
+żona;wife;3;1. Storybook Characters
+szklany pantofelek;glass slipper;3;1. Storybook Characters
+koszyk;basket;3;1. Storybook Characters
+kaptur;hood;3;1. Storybook Characters
+miotła;broom;3;1. Storybook Characters
+krowa;cow;3;1. Storybook Characters
+chata;cottage;3;1. Storybook Characters
+piękny;beautiful;3;1. Storybook Characters
+brzydki;ugly;3;1. Storybook Characters
+stary;old;3;1. Storybook Characters
+młody;young;3;1. Storybook Characters
+odważny;brave;3;1. Storybook Characters
+biedny;poor;3;1. Storybook Characters
+miły;kind;3;1. Storybook Characters
+gruby;fat;3;1. Storybook Characters
+chudy;thin;3;1. Storybook Characters
+wysoki;tall;3;1. Storybook Characters
+niski;short;3;1. Storybook Characters
+Zgadza się!;That's right!;3;1. Storybook Characters
+król;king;3;1. Storybook Characters
+korona;crown;3;1. Storybook Characters
+kurczak;chicken;3;1. Storybook Characters
+Światowy Dzień Książki;World Book Day;3;1. Storybook Characters
+mały;small;3;1. Storybook Characters
+sprytny, mądry;clever;3;1. Storybook Characters
+długie włosy;long hair;3;1. Storybook Characters
+On jest tam.;He's over there.;3;1. Storybook Characters
+kucharz;chef;3;1. Storybook Characters
+książka kucharska;cookbook;3;1. Storybook Characters
+ciemne włosy;dark hair;3;1. Storybook Characters
+jasne włosy;fair hair;3;1. Storybook Characters
+proste włosy;straight hair;3;1. Storybook Characters
+kręcone włosy;curly hair;3;1. Storybook Characters
+kucyk (rodzaj fryzury);ponytail;3;1. Storybook Characters
+szpiczaste uszy;pointed ears;3;1. Storybook Characters
+wąsy;moustache;3;1. Storybook Characters
+broda;beard;3;1. Storybook Characters
+piegi;freckles;3;1. Storybook Characters
+okulary;glasses;3;1. Storybook Characters
+Jak on wygląda?;What does he look like?;3;1. Storybook Characters
+Jaki on jest?;What is he like?;3;1. Storybook Characters
+księżniczka;princess;3;1. Storybook Characters
+lód;ice;3;1. Storybook Characters
+pirat;pirate;3;1. Storybook Characters
+żeglować, płynąć statkiem;sail a boat;3;1. Storybook Characters
+flet;flute;3;1. Storybook Characters
+nosić, dźwigać;carry;3;1. Storybook Characters
+ciężki;heavy;3;1. Storybook Characters
+wieża;tower;3;1. Storybook Characters
+interpunkcja;punctuation;3;1. Storybook Characters
+wielka litera;capital letter;3;1. Storybook Characters
+kropka;full stop;3;1. Storybook Characters
+pytajnik;question mark;3;1. Storybook Characters
+wykrzyknik;exclamation mark;3;1. Storybook Characters
+uczucie, emocja;feeling;3;1. Storybook Characters
+zaskoczenie;surprise;3;1. Storybook Characters
+złość;anger;3;1. Storybook Characters
+ruszać się;move;3;1. Storybook Characters
+masło;butter;3;1. Storybook Characters
+wierzgać, kopać;kick;3;1. Storybook Characters
+stopy;feet;3;1. Storybook Characters
+but (za kostkę);boot;3;1. Storybook Characters
+korzeń;root;3;1. Storybook Characters
+podłoga;floor;3;1. Storybook Characters
+księżyc;moon;3;1. Storybook Characters
+basen;pool;3;1. Storybook Characters
+drewno;wood;3;1. Storybook Characters
+komar;mosquito;3;2. Camping
+spać;sleep;3;2. Camping
+pojechać na kemping;go camping;3;2. Camping
+łowić ryby;fish (v);3;2. Camping
+robić grilla;have a barbecue;3;2. Camping
+sowa;owl;3;2. Camping
+wóz strażacki;fire engine;3;2. Camping
+rzeka;river;3;2. Camping
+radio;radio;3;2. Camping
+wiatr;wind;3;2. Camping
+dźwięk;sound;3;2. Camping
+naturalny;natural;3;2. Camping
+wytworzony przez człowieka;man-made;3;2. Camping
+lina;rope;3;2. Camping
+śpiwór;sleeping bag;3;2. Camping
+plecak;rucksack;3;2. Camping
+lornetka;binoculars;3;2. Camping
+latarka;torch;3;2. Camping
+płaszcz przeciwdeszczowy;raincoat;3;2. Camping
+mapa;map;3;2. Camping
+kompas;compass;3;2. Camping
+pakować (się);pack;3;2. Camping
+wyjechać na wakacje;get away;3;2. Camping
+wycieczka;trip;3;2. Camping
+Upewnij się, że…;Make sure ...;3;2. Camping
+Zwolnij!;Slow down!;3;2. Camping
+szybko;fast;3;2. Camping
+bałagan;mess;3;2. Camping
+prawie;nearly;3;2. Camping
+O co chodzi?;What's the matter?;3;2. Camping
+Rozumiem!;Got it!;3;2. Camping
+karmić dzikie zwierzęta;feed wild animals;3;2. Camping
+rozbijać namiot;put up a tent;3;2. Camping
+zrywać dzikie owoce;pick wild fruit;3;2. Camping
+hałasować;make noise;3;2. Camping
+śmiecić;drop litter;3;2. Camping
+rozpalić ognisko;light a campfire;3;2. Camping
+Zimno mi.;I'm cold.;3;2. Camping
+Dobry pomysł!;Good idea!;3;2. Camping
+butelka;bottle;3;2. Camping
+kosz na śmieci;bin;3;2. Camping
+czarna jagoda;berry;3;2. Camping
+nie zbliżać się, trzymać się z daleka;stay away;3;2. Camping
+Co to za zasada?;What's the rule?;3;2. Camping
+bezpieczny;safe;3;2. Camping
+woda butelkowana;bottled water;3;2. Camping
+wieszać;hang;3;2. Camping
+wewnątrz;inside;3;2. Camping
+samotnie;alone;3;2. Camping
+okolica;area;3;2. Camping
+u stóp, na dole;at the bottom;3;2. Camping
+wzgórze;hill;3;2. Camping
+twarde podłoże;hard ground;3;2. Camping
+na szczycie;at the top;3;2. Camping
+miękkie podłoże;soft ground;3;2. Camping
+dworzec kolejowy;train station;3;2. Camping
+telefon;telephone;3;2. Camping
+pole namiotowe;camping area;3;2. Camping
+punkt informacyjny;information point;3;2. Camping
+szlak;footpath;3;2. Camping
+miejsce piknikowe;picnic area;3;2. Camping
+strefa dla rowerów;cycling area;3;2. Camping
+parking;parking area;3;2. Camping
+wygrać;win;3;2. Camping
+brać;take;3;2. Camping
+zaczynać;start;3;2. Camping
+płakać;cry;3;2. Camping
+wyrzucać;drop;3;2. Camping
+przegrać;lose;3;2. Camping
+dzbanek;pot;3;2. Camping
+pęknięcie;crack;3;2. Camping
+spadać;fall;3;2. Camping
+droga;road;3;2. Camping
+Chiny;China;3;2. Camping
+przydatny;useful;3;2. Camping
+trzymać;hold;3;2. Camping
+bezużyteczny;no use;3;2. Camping
+podlewać;water (v);3;2. Camping
+strona;side;3;2. Camping
+ważny;important;3;2. Camping
+zadowolony;glad;3;2. Camping
+wilk;wolf;3;3. Family Life
+rodzice;parents;3;3. Family Life
+dzieci;children;3;3. Family Life
+wujek;uncle;3;3. Family Life
+ciocia;aunty;3;3. Family Life
+rodzina dwupokoleniowa;nuclear family;3;3. Family Life
+rodzina wielopokoleniowa;extended family;3;3. Family Life
+za piętnaście, kwadrans do …;quarter to ...;3;3. Family Life
+piętnaście po, kwadrans po …;quarter past ...;3;3. Family Life
+w pół do …;half past ...;3;3. Family Life
+zmywać naczynia;do the dishes;3;3. Family Life
+karmić rybki;feed the fish;3;3. Family Life
+ścielić łóżko;make my bed;3;3. Family Life
+nakrywać do stołu;set the table;3;3. Family Life
+wyprowadzać psa;walk the dog;3;3. Family Life
+wynosić śmieci;take out the rubbish;3;3. Family Life
+podlewać rośliny;water the plants;3;3. Family Life
+robić zakupy;do the shopping;3;3. Family Life
+zapracowany;busy;3;3. Family Life
+wschód słońca;sunrise;3;3. Family Life
+zachód słońca;sundown;3;3. Family Life
+robić śniadanie;make breakfast;3;3. Family Life
+W porządku.;It's alright.;3;3. Family Life
+worek na śmieci;rubbish bag;3;3. Family Life
+Dobra robota!;Well done!;3;3. Family Life
+brać prysznic;have a shower;3;3. Family Life
+odrabiać zadanie domowe;do my homework;3;3. Family Life
+sprzątać pokój;tidy my room;3;3. Family Life
+gotować;cook;3;3. Family Life
+słuchać muzyki;listen to music;3;3. Family Life
+jeździć konno;ride a horse;3;3. Family Life
+iść pobiegać;go jogging;3;3. Family Life
+odwiedzić dziadków;visit my grandparents;3;3. Family Life
+punktualnie;on time;3;3. Family Life
+budzik;alarm clock;3;3. Family Life
+but;shoe;3;3. Family Life
+zasnąć;fall asleep;3;3. Family Life
+chory;sick;3;3. Family Life
+myć;wash;3;3. Family Life
+wyrzucać;throw;3;3. Family Life
+troskliwy;caring;3;3. Family Life
+dzielący się (obowiązkami);sharing;3;3. Family Life
+zająć się;take care of;3;3. Family Life
+czas na zabawę;playtime;3;3. Family Life
+jazda;ride (n);3;3. Family Life
+wychodzić;leave;3;3. Family Life
+uczyć;teach;3;3. Family Life
+łapać;catch;3;3. Family Life
+chcieć, życzyć sobie;wish;3;3. Family Life
+uczyć się;study;3;3. Family Life
+oglądać;watch (v);3;3. Family Life
+całować;kiss;3;3. Family Life
+roślina;plant;3;4. Our Food
+tost;toast;3;4. Our Food
+dżem;jam;3;4. Our Food
+płatki śniadaniowe;cereal;3;4. Our Food
+kiełbasa;sausage;3;4. Our Food
+ogórek;cucumber;3;4. Our Food
+makaron;pasta;3;4. Our Food
+kukurydza;corn;3;4. Our Food
+masło;butter;3;4. Our Food
+stek, befsztyk;steak;3;4. Our Food
+jogurt;yogurt;3;4. Our Food
+sałata;lettuce;3;4. Our Food
+chleb;bread;3;4. Our Food
+tuńczyk;tuna;3;4. Our Food
+omlet;omelette;3;4. Our Food
+kanapka;sandwich;3;4. Our Food
+sos;sauce;3;4. Our Food
+Chciałbym… / Poproszę…;I'd like ...;3;4. Our Food
+Proszę bardzo!;Here you are!;3;4. Our Food
+funt;pound;3;4. Our Food
+pens;pence;3;4. Our Food
+Nie ma za co!;You're welcome!;3;4. Our Food
+przygotować się;get ready;3;4. Our Food
+program;programme;3;4. Our Food
+Co dalej?;What's next?;3;4. Our Food
+lodówka;fridge;3;4. Our Food
+sprawdzić;check;3;4. Our Food
+lista;list;3;4. Our Food
+Bez obaw!;Don't worry!;3;4. Our Food
+Szybciej!;Hurry!;3;4. Our Food
+Coś jeszcze?;Anything else?;3;4. Our Food
+herbata;tea;3;4. Our Food
+groszek, groch;peas;3;4. Our Food
+winogrona;grapes;3;4. Our Food
+fasola;beans;3;4. Our Food
+kokos;coconut;3;4. Our Food
+hot dog;hot dog;3;4. Our Food
+mąka;flour;3;4. Our Food
+wiśnie;cherries;3;4. Our Food
+mango;mango;3;4. Our Food
+frytki;chips;3;4. Our Food
+lista zakupów;shopping list;3;4. Our Food
+potrzebować;need;3;4. Our Food
+danie;dish;3;4. Our Food
+dzienniczek posiłków;food diary;3;4. Our Food
+brokuły;broccoli;3;4. Our Food
+ryż;rice;3;4. Our Food
+cebula;onion;3;4. Our Food
+nabiał;dairy;3;4. Our Food
+rolnik;farmer;3;4. Our Food
+hodować;keep;3;4. Our Food
+trawa;grass;3;4. Our Food
+siano;hay;3;4. Our Food
+żołądek;stomach;3;4. Our Food
+pokarm;cud;3;4. Our Food
+przeżuwać;chew;3;4. Our Food
+guma do żucia;gum;3;4. Our Food
+owca;sheep;3;4. Our Food
+tłuszcz;fat (n);3;4. Our Food
+koza;goat;3;4. Our Food
+osioł;donkey;3;4. Our Food
+skóra;skin;3;4. Our Food
+bawół indyjski;water buffalo;3;4. Our Food
+mięso;meat;3;4. Our Food
+pszenica;wheat;3;4. Our Food
+smarować;spread;3;4. Our Food
+uprawiać magię;do magic;3;4. Our Food
+prawdziwy;real;3;4. Our Food
+Kanada;Canada;3;4. Our Food
+mieć dzień wolny;have the day off;3;4. Our Food
+obowiązki domowe;chores;3;4. Our Food
+czerpać przyjemność, cieszyć się;enjoy;3;4. Our Food
+jeździć na wrotkach;skate;3;4. Our Food
+na zewnątrz;outdoors;3;4. Our Food
+Holandia;Netherlands;3;4. Our Food
+granulki (czekolady);sprinkles;3;4. Our Food
+koktajl mleczny;milkshake;3;4. Our Food
+kubek;cup;3;4. Our Food
+Tajwan;Taiwan;3;4. Our Food
+smak;flavour;3;4. Our Food
+ul;beehive;3;5. Animal Homes
+natura;nature;3;5. Animal Homes
+legowisko, nora;den;3;5. Animal Homes
+dziupla;tree hollow;3;5. Animal Homes
+stajnia;stable;3;5. Animal Homes
+buda;kennel;3;5. Animal Homes
+kurnik;coop;3;5. Animal Homes
+szopa;shed;3;5. Animal Homes
+gniazdo;nest;3;5. Animal Homes
+jama, nora;burrow;3;5. Animal Homes
+powolny żółw;a slow tortoise;3;5. Animal Homes
+hałaśliwa kaczka;a noisy duck;3;5. Animal Homes
+straszny rekin;a scary shark;3;5. Animal Homes
+ciężka krowa;a heavy cow;3;5. Animal Homes
+szybki jeleń;a fast deer;3;5. Animal Homes
+zabawna wiewiórka;a funny squirrel;3;5. Animal Homes
+małpa;monkey;3;5. Animal Homes
+ogon;tail;3;5. Animal Homes
+hipopotam;hippo;3;5. Animal Homes
+żyrafa;giraffe;3;5. Animal Homes
+meduza;jellyfish;3;5. Animal Homes
+ośmiornica;octopus;3;5. Animal Homes
+głośny;loud;3;5. Animal Homes
+królik;rabbit;3;5. Animal Homes
+dziura;hole;3;5. Animal Homes
+uroczy;cute;3;5. Animal Homes
+pustynia;desert;3;5. Animal Homes
+wielbłąd;camel;3;5. Animal Homes
+jaszczurka;lizard;3;5. Animal Homes
+ocean;ocean;3;5. Animal Homes
+wieloryb;whale;3;5. Animal Homes
+delfin;dolphin;3;5. Animal Homes
+dżungla;jungle;3;5. Animal Homes
+goryl;gorilla;3;5. Animal Homes
+pyton;python;3;5. Animal Homes
+strefa podbiegunowa;polar region;3;5. Animal Homes
+niedźwiedź polarny;polar bear;3;5. Animal Homes
+pingwin;penguin;3;5. Animal Homes
+składać jaja;lay eggs;3;5. Animal Homes
+Afryka;Africa;3;5. Animal Homes
+kaczka;duck;3;5. Animal Homes
+łatwy;easy;3;5. Animal Homes
+Arktyka;the Arctic;3;5. Animal Homes
+nurkować;dive;3;5. Animal Homes
+niesamowity;amazing;3;5. Animal Homes
+przyjazny;friendly;3;5. Animal Homes
+żwawy;playful;3;5. Animal Homes
+mocny;strong;3;5. Animal Homes
+surfować;surf;3;5. Animal Homes
+mięsożerca;carnivore;3;5. Animal Homes
+roślinożerca;herbivore;3;5. Animal Homes
+wszystkożerca;omnivore;3;5. Animal Homes
+miasto;city;3;6. Where We Live
+wieś;village;3;6. Where We Live
+blok mieszkalny;block of flats;3;6. Where We Live
+sklep;shop (n);3;6. Where We Live
+sygnalizacja świetlna;traffic lights;3;6. Where We Live
+gospodarstwo rolne;farm;3;6. Where We Live
+rynek, plac;square;3;6. Where We Live
+sąsiad;neighbour;3;6. Where We Live
+szpital;hospital;3;6. Where We Live
+ośrodek sportowy;sports centre;3;6. Where We Live
+bank;bank;3;6. Where We Live
+sklep mięsny;butcher's;3;6. Where We Live
+piekarnia;baker's;3;6. Where We Live
+muzeum;museum;3;6. Where We Live
+hotel;hotel;3;6. Where We Live
+biblioteka;library;3;6. Where We Live
+targ;market;3;6. Where We Live
+poczta;post office;3;6. Where We Live
+sąsiedztwo, okolica;neighbourhood;3;6. Where We Live
+Chodźmy pobiegać!;Let's go for a run!;3;6. Where We Live
+znaleźć;find;3;6. Where We Live
+po całym mieście;all around the town;3;6. Where We Live
+pokazać;show (v);3;6. Where We Live
+głodny;hungry;3;6. Where We Live
+Na koniec, …;Last of all, ...;3;6. Where We Live
+las;forest;3;6. Where We Live
+góra;mountain;3;6. Where We Live
+jezioro;lake;3;6. Where We Live
+rzeka;river;3;6. Where We Live
+wyspa;island;3;6. Where We Live
+plaża;beach;3;6. Where We Live
+piasek;sand;3;6. Where We Live
+weekend;weekend;3;6. Where We Live
+basen;swimming pool;3;6. Where We Live
+wspomnienie;memory;3;6. Where We Live
+wycieczka szkolna;school trip;3;6. Where We Live
+wesoła przygoda, miło spędzony czas;fun time;3;6. Where We Live
+używać;use;3;6. Where We Live
+blisko;near;3;6. Where We Live
+kosz do segregacji odpadów;recycle bin;3;6. Where We Live
+organizować dzień sprzątania śmieci;have a Clean-Up day;3;6. Where We Live
+sadzić;plant (v);3;6. Where We Live
+ściana, mur;wall;3;6. Where We Live
+kompost;compost;3;6. Where We Live
+wrona;crow;3;6. Where We Live
+łabędź;swan;3;6. Where We Live
+paw;peacock;3;6. Where We Live
+Grecja;Greece;3;6. Where We Live
+piękny;lovely;3;6. Where We Live
+kolorowy;colourful;3;6. Where We Live
+pióro;feather;3;6. Where We Live
+wolny;free;3;6. Where We Live
+kilometr;kilometre;3;7. In the past
+kreda;chalk;3;7. In the past
+tablica;blackboard;3;7. In the past
+liczydło;abacus;3;7. In the past
+tabliczka do pisania;writing slate;3;7. In the past
+tablica suchościeralna;whiteboard;3;7. In the past
+kalkulator;calculator;3;7. In the past
+tablet;tablet;3;7. In the past
+zeszyt;notebook;3;7. In the past
+podróżować;travel;3;7. In the past
+żeglować;sail;3;7. In the past
+malować;paint;3;7. In the past
+polować;hunt;3;7. In the past
+łyżka;spoon;3;7. In the past
+widelec;fork;3;7. In the past
+jaskinia;cave;3;7. In the past
+kamienny dom;stone house;3;7. In the past
+kuchenka;cooker;3;7. In the past
+skóra zwierzęca;animal skin;3;7. In the past
+łódź wikingów;long boat;3;7. In the past
+ubrania;clothes;3;7. In the past
+dawno temu;long ago;3;7. In the past
+ogień;fire;3;7. In the past
+dinozaur;dinosaur;3;7. In the past
+kreskówka;cartoon;3;7. In the past
+odkrywca;explorer;3;7. In the past
+atleta;athlete;3;7. In the past
+malarz;painter;3;7. In the past
+tancerz;dancer;3;7. In the past
+astronauta;astronaut;3;7. In the past
+aktor;actor;3;7. In the past
+muzyk;musician;3;7. In the past
+pisarz;writer;3;7. In the past
+oliwki;olives;3;7. In the past
+nosić;wear;3;7. In the past
+Podróż do przeszłości!;Back in time!;3;7. In the past
+willa;villa;3;7. In the past
+starożytny;ancient;3;7. In the past
+historia;History;3;7. In the past
+telegraf;telegraph;3;7. In the past
+trzepaczka do dywanów;carpet beater;3;7. In the past
+świeca;candle;3;7. In the past
+koń i karoca;horse and carriage;3;7. In the past
+żelazny piecyk na drewno;wood stove;3;7. In the past
+gramofon;phonograph;3;7. In the past
+światło elektryczne;electric light;3;7. In the past
+odkurzacz;vacuum cleaner;3;7. In the past
+detektyw;detective;3;7. In the past
+nowoczesny;modern;3;7. In the past
+rydwan;chariot;3;7. In the past
+harfa;harp;3;7. In the past
+zegar słoneczny;sundial;3;7. In the past
+gra wideo;video game;3;7. In the past
+konik na biegunach;rocking horse;3;7. In the past
+piłkarz;footballer;3;7. In the past
+piosenkarz;singer;3;7. In the past
+żeglarz;sailor;3;7. In the past
+wynalazca;inventor;3;7. In the past
+autobus wodny;floating bus;3;8. Getting Around
+na lądzie;on land;3;8. Getting Around
+przystanek autobusowy;bus stop;3;8. Getting Around
+lotnisko;airport;3;8. Getting Around
+stacja kolejowa;railway station;3;8. Getting Around
+port;port;3;8. Getting Around
+wsiadać (do);get on;3;8. Getting Around
+kolejka linowa;cable car;3;8. Getting Around
+balon na ogrzane powietrze;hot-air balloon;3;8. Getting Around
+autokar;coach;3;8. Getting Around
+tramwaj;tram;3;8. Getting Around
+motocykl;motorbike;3;8. Getting Around
+helikopter;helicopter;3;8. Getting Around
+jacht;yacht;3;8. Getting Around
+prom;ferry;3;8. Getting Around
+jechać;drive;3;8. Getting Around
+Francja;France;3;8. Getting Around
+Rzym;Rome;3;8. Getting Around
+samodzielnie;on my own;3;8. Getting Around
+widoki, miejsca godne zobaczenia;sights;3;8. Getting Around
+pamiątka;souvenir;3;8. Getting Around
+Baw się dobrze!;Have a great time!;3;8. Getting Around
+francuski;French;3;8. Getting Around
+w drodze;on the way;3;8. Getting Around
+siedzenie, miejsce siedzące;seat;3;8. Getting Around
+fala;wave;3;8. Getting Around
+Nie mam nic przeciwko. / Mniejsza z tym.;I don't mind.;3;8. Getting Around
+Nie czuję się dobrze!;I don't feel well!;3;8. Getting Around
+To dobre wieści!;That's good news!;3;8. Getting Around
+Wspaniale!;Excellent!;3;8. Getting Around
+Nie mogę się doczekać!;I can't wait!;3;8. Getting Around
+kostium kąpielowy;swimsuit;3;8. Getting Around
+krem przeciwsłoneczny;suncream;3;8. Getting Around
+okulary przeciwsłoneczne;sunglasses;3;8. Getting Around
+opalać się;sunbathe;3;8. Getting Around
+ręcznik;towel;3;8. Getting Around
+kąpielówki;swimming trunks;3;8. Getting Around
+robić zdjęcia;take photos;3;8. Getting Around
+pójść na pieszą wycieczkę;go hiking;3;8. Getting Around
+walizka;suitcase;3;8. Getting Around
+sandały;sandals;3;8. Getting Around
+twarz;face;3;8. Getting Around
+ciało;body;3;8. Getting Around
+chronić;protect;3;8. Getting Around
+Paryż;Paris;3;8. Getting Around
+Polska;Poland;3;8. Getting Around
+Egipt;Egypt;3;8. Getting Around
+Meksyk;Mexico;3;8. Getting Around
+Kraków;Krakow;3;8. Getting Around
+taco (rodzaj meksykańskiej potrawy);tacos;3;8. Getting Around
+stolica;capital city;3;8. Getting Around
+Kair;Cairo;3;8. Getting Around
+piramida;pyramid;3;8. Getting Around
+kontynent;continent;3;8. Getting Around
+państwo;country;3;8. Getting Around
+Azja;Asia;3;8. Getting Around
+Australia;Australia;3;8. Getting Around
+Europa;Europe;3;8. Getting Around
+Ameryka Północna;North America;3;8. Getting Around
+Ameryka Południowa;South America;3;8. Getting Around
+tradycyjny;traditional;3;8. Getting Around
+słynny;famous;3;8. Getting Around
+pogoda;weather;3;8. Getting Around
+Włochy;Italy;3;8. Getting Around
+kraj słynący z;land of;3;8. Getting Around
+turysta pieszy;walker;3;8. Getting Around
+obozowicz;camper;3;8. Getting Around
+igła;needle;3;8. Getting Around
+wskazywać;point;3;8. Getting Around
+północ;north;3;8. Getting Around
+wschód;east;3;8. Getting Around
+skręt, obrót;turn (n);3;8. Getting Around
+na twoje prawo;to your right;3;8. Getting Around
+zachód;west;3;8. Getting Around
+na twoje lewo;to your left;3;8. Getting Around
+południe;south;3;8. Getting Around
+przeciwny kierunek;opposite direction;3;8. Getting Around
+budować;build;3;8. Getting Around
+ogromny;huge;3;8. Getting Around
+planeta;planet;3;8. Getting Around
+dziób;beak;3;8. Getting Around
+krab;crab;3;8. Getting Around
+serce;heart;3;8. Getting Around
+surfować;go surfing;3;8. Getting Around
+nurkować;go diving;3;8. Getting Around
+iść na ryby;go fishing;3;8. Getting Around
