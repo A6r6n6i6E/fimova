@@ -436,7 +436,9 @@
     try {
       navigator.serviceWorker.addEventListener("message", e => {
         if (e.data?.app === "fimova" && e.data?.type === "READY") {
-          status.textContent = e.data.ready ? "Gotowe offline. Po połączeniu z internetem sprawdzimy aktualizacje." : "Tryb online. Kopia offline nie jest jeszcze gotowa.";
+          status.textContent = e.data.ready
+  ? ""
+  : "Tryb online. Kopia offline nie jest jeszcze gotowa.";
         }
       });
       navigator.serviceWorker.addEventListener("controllerchange", () => {
