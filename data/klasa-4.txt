@@ -1,14 +1,6 @@
-# FiMova, klasa 4 - Word List + Irregular Verbs, #English 1 (Jenny Dooley), s. 136-140, 143.
-# Opracowano na podstawie dostarczonych fotografii, nie z pierwotnej bazy tematycznej.
-# W kazdym Unit uwzgledniono rowniez odpowiednia ramke More words.
-# Wpisy bez identycznych powtorzen w jednym Unit; powtorzenia w roznych Unit pozostaja.
-# Polskie znaczenia opracowane na potrzeby aplikacji - na fotografiach nie ma tlumaczen.
-# Format: polski;angielski | wariant;klasa;rozdzial
-# Material: 6 modulow, 30 Unit + 31. Irregular Verbs (tabela z s. 143).
-# Pronunciation oraz American English/British English nie sa tu wliczone.
-# Rozdzial 31: w pytaniu widzisz polskie znaczenie i bezokolicznik w nawiasie,
-# w odpowiedzi wpisujesz forme przeszla Past Simple (alternatywy z tabeli akceptowane).
+# FiMova, klasa 4 - Word List + Irregular Verbs, #English 1 (Jenny Dooley)
 # Polskie znaczenia czasownikow nieregularnych opracowano na potrzeby FiMova.
+
 ciocia;aunt;4;M1 | 01. Family
 brat;brother;4;M1 | 01. Family
 tata;dad;4;M1 | 01. Family

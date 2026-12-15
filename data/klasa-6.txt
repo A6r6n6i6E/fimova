@@ -1,11 +1,6 @@
-# FiMova - KLASA 6 - #English 2 (Jenny Dooley, Express Publishing)
-# Zrodlo: zdjecia Word List s. 136-141 (Unit 1-30 i More words), Irregular Verbs s. 144.
-# Word List w tej ksiazce ma te same hasla, ktore wczesniej opracowano jako klase 7.
-# 569 fiszek z Unit 1-30, plus 105 II form i 105 III form czasownikow nieregularnych.
-# Pytanie o Past Simple / Past Participle wskazuje odpowiednia forme.
-# Polskie znaczenia: opracowanie do FiMova na podstawie angielskiej listy z ksiazki.
-# Format: polski;angielski | alternatywa;klasa;rozdzial
-# Kodowanie UTF-8. Na GitHubie podmien tylko data/klasa-6.txt.
+# FiMova, klasa 6 - Word List + Irregular Verbs, #English 2 (Jenny Dooley)
+# Polskie znaczenia czasownikow nieregularnych opracowano na potrzeby FiMova.
+
 pracownia plastyczna;art room;6;M1 | 01. School areas
 sala lekcyjna;classroom;6;M1 | 01. School areas
 pracownia komputerowa;computer lab;6;M1 | 01. School areas

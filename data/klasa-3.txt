@@ -1,10 +1,4 @@
 # FiMova: iWonder 3 — oficjalny slowniczek angielsko-polski EGIS / Express Publishing
-# Zrodlo: dostarczony przez uzytkownika 1_iwonder_3_glossary.pdf
-# Format: polski;angielski;klasa;rozdzial
-# Sekcje CLIL, Wonder Skills, Sounds & Words oraz opowiadania dolaczono do odpowiednich modulow.
-# Zachowano wszystkie pozycje z PDF; identyczne duplikaty w tym samym rozdziale scalono.
-# Oczywiste bledy w polskim tlumaczeniu (2 w iWonder 1 / 1 w iWonder 3) skorygowano jawnie.
-# Patrz RAPORT-KONTROLI.txt oraz audyt CSV w paczce.
 
 sześćdziesiąt;sixty;3;0. Hello Again!
 siedemdziesiąt;seventy;3;0. Hello Again!

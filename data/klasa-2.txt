@@ -1,7 +1,4 @@
-# FiMova - KLASA 2 - 466 fiszek, 9 rozdzialow
-# Format: polski;angielski | alternatywa;klasa;rozdzial
-# iWonder 2, Jenny Dooley/Bob Obee; kompletny zestaw ze slowniczka PDF dostarczonego przez uzytkownika: 466 fiszek z 489 pozycji zrodlowych po scaleniu powtorzen.
-# UTF-8. Edytuj tylko ten plik, aby zmienic material wybranej klasy.
+# FiMova: iWonder 2 — oficjalny slowniczek angielsko-polski EGIS / Express Publishing
 
 dziesięć;ten;2;0. Welcome back!
 dwadzieścia;twenty;2;0. Welcome back!
