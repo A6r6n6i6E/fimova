@@ -1,10 +1,5 @@
-# FiMova 1.5 - KLASA 8 - Repetytorium Osmoklasisty, czesc 2
-# Zrodlo: Repetytorium_Osmoklasisty_cz2_Wordlists_functions_bank.pdf
-# Zestaw: Unit 9-14 + FUNCTIONS BANK (odrebny ostatni rozdzial).
-# Zawartosc: caly Word List i 150 zwrotow z Functions Bank; bez stron z poradami do pisania i tabelami gramatycznymi.
-# Polskie tlumaczenia ze zrodla. W odpowiedziach slow z ukośnikami rozpisano naturalne warianty pisowni.
-# Format: polski;angielski | wariant;klasa;rozdzial
-# Kodowanie: UTF-8. 4 pola oddzielone srednikiem.
+# FiMova - KLASA 8 - Repetytorium Osmoklasisty, czesc 2
+
 aktorstwo, gra aktorska;acting;8;09. Kultura
 aktor/ aktorka;actor | actress;8;09. Kultura
 autor;author;8;09. Kultura

@@ -1,10 +1,5 @@
-# FiMova 1.5 - KLASA 7 - Repetytorium Osmoklasisty, czesc 1
-# Zrodlo: Repetytorium_Osmoklasisty_cz1_Wordlists_functions_bank.pdf
-# Zestaw: Unit 1-8 + FUNCTIONS BANK (odrebny ostatni rozdzial).
-# Zawartosc: caly Word List i 150 zwrotow z Functions Bank; bez stron z poradami do pisania i tabelami gramatycznymi.
-# Polskie tlumaczenia ze zrodla. W odpowiedziach slow z ukośnikami rozpisano naturalne warianty pisowni.
-# Format: polski;angielski | wariant;klasa;rozdzial
-# Kodowanie: UTF-8. 4 pola oddzielone srednikiem.
+# FiMova - KLASA 7 - Repetytorium Osmoklasisty, czesc 1
+
 panna młoda;bride;7;01. Człowiek
 zaręczyć się/pobrać się;get engaged | get married;7;01. Człowiek
 iść na bal maturalny;go to your school prom;7;01. Człowiek
