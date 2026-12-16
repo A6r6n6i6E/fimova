@@ -8,7 +8,7 @@
   "use strict";
   const GRADES = [1, 2, 3, 4, 5, 6, 7, 8];
   const APP = "fimova";
-  const MAX_WORDS = 5000;
+  const MAX_WORDS = 10000;
   const BADGES = Object.freeze([
     { id: "star10", threshold: 10, icon: "⭐", label: "Pierwsza gwiazdka", copy: "Opanowano 10 słówek." },
     { id: "medal25", threshold: 25, icon: "🏅", label: "Medal FiMova", copy: "Opanowano 25 słówek." },
