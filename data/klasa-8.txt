@@ -1,4 +1,920 @@
-# FiMova - KLASA 8 - brak klasy 8 w roku szkolnym 2026/2027
-
-w toku;in progress;8;1. test
-
+# FiMova 1.5 - KLASA 8 - Repetytorium Osmoklasisty, czesc 2
+# Zrodlo: Repetytorium_Osmoklasisty_cz2_Wordlists_functions_bank.pdf
+# Zestaw: Unit 9-14 + FUNCTIONS BANK (odrebny ostatni rozdzial).
+# Zawartosc: caly Word List i 150 zwrotow z Functions Bank; bez stron z poradami do pisania i tabelami gramatycznymi.
+# Polskie tlumaczenia ze zrodla. W odpowiedziach slow z ukośnikami rozpisano naturalne warianty pisowni.
+# Format: polski;angielski | wariant;klasa;rozdzial
+# Kodowanie: UTF-8. 4 pola oddzielone srednikiem.
+aktorstwo, gra aktorska;acting;8;09. Kultura
+aktor/ aktorka;actor | actress;8;09. Kultura
+autor;author;8;09. Kultura
+zespół/grupa;band | group;8;09. Kultura
+pędzel;brush;8;09. Kultura
+obsada;cast;8;09. Kultura
+kino;cinema;8;09. Kultura
+klasyczny;classical;8;09. Kultura
+koncert;concert;8;09. Kultura
+tancerz;dancer;8;09. Kultura
+projektować, projekt;design;8;09. Kultura
+reżyser;director;8;09. Kultura
+rysować;draw;8;09. Kultura
+rysunek;drawing;8;09. Kultura
+projektant (mody);designer | fashion designer;8;09. Kultura
+ilustracje;illustrations;8;09. Kultura
+instrument;instrument;8;09. Kultura
+główny (pierwszoplanowy) aktor;lead actor;8;09. Kultura
+główny bohater;main character;8;09. Kultura
+muzyk;musician;8;09. Kultura
+powieść;novel;8;09. Kultura
+orkiestra;orchestra;8;09. Kultura
+malować;paint;8;09. Kultura
+malarz;painter;8;09. Kultura
+obraz;painting;8;09. Kultura
+występować;perform;8;09. Kultura
+fotografia;photography;8;09. Kultura
+fabuła;plot;8;09. Kultura
+wiersz;poem;8;09. Kultura
+poeta;poet;8;09. Kultura
+pop (rodzaj muzyki);pop;8;09. Kultura
+portret;portrait;8;09. Kultura
+wystawiać (sztukę, przedstawienie);put on;8;09. Kultura
+rock (rodzaj muzyki);rock;8;09. Kultura
+science fiction;science fiction;8;09. Kultura
+opowiadanie;short story;8;09. Kultura
+śpiewać;sing;8;09. Kultura
+szkic;sketch;8;09. Kultura
+piosenka;song;8;09. Kultura
+ścieżka dźwiękowa do filmu;soundtrack;8;09. Kultura
+scena (np. w teatrze);stage;8;09. Kultura
+melodia;tune;8;09. Kultura
+pisać;write;8;09. Kultura
+pisarz;writer;8;09. Kultura
+Występuje w nim…;It stars;8;09. Kultura
+To jest o…/To jest na temat…;It's about;8;09. Kultura
+Jest zatytułowany…;It's called;8;09. Kultura
+Został wyreżyserowany przez…;It's directed by;8;09. Kultura
+Akcja rozgrywa się w…;It's set in;8;09. Kultura
+Został napisany przez…;It's written by;8;09. Kultura
+On/Ona gra…;He plays | She plays;8;09. Kultura
+galeria sztuki;art gallery;8;09. Kultura
+atrakcja;attraction;8;09. Kultura
+widownia, publiczność;audience;8;09. Kultura
+namiot cyrkowy;big top;8;09. Kultura
+sztuczka karciana;card trick;8;09. Kultura
+karnawał;carnival;8;09. Kultura
+znana osoba, celebryta;celebrity;8;09. Kultura
+cyrk;circus;8;09. Kultura
+targ, jarmark;fair;8;09. Kultura
+pokaz mody;fashion show;8;09. Kultura
+festiwal;festival;8;09. Kultura
+żongler;juggler;8;09. Kultura
+głośniki;speakers | loudspeakers;8;09. Kultura
+pokaz magii;magic show;8;09. Kultura
+mikrofon;microphone;8;09. Kultura
+model;model;8;09. Kultura
+koncert na świeżym powietrzu;outdoor concert;8;09. Kultura
+parada;parade;8;09. Kultura
+występ;performance;8;09. Kultura
+prezenter;presenter;8;09. Kultura
+królik;rabbit;8;09. Kultura
+wybieg (na pokazie mody);runway;8;09. Kultura
+ekran;screen;8;09. Kultura
+kolekcja (wiosenna);collection | spring collection;8;09. Kultura
+trapez (drążek gimnastyczny);trapeze;8;09. Kultura
+dzieło sztuki;work of art;8;09. Kultura
+reklama;advertisement | advert;8;09. Kultura
+artykuł;article;8;09. Kultura
+kreskówka;cartoon;8;09. Kultura
+kanał;channel;8;09. Kultura
+komiks;comic;8;09. Kultura
+program kulinarny;cooking show;8;09. Kultura
+serial kryminalny;crime series;8;09. Kultura
+film dokumentalny;documentary;8;09. Kultura
+ściągać, pobierać;download;8;09. Kultura
+nagłówek (tytuł artykułu prasowego);headline;8;09. Kultura
+obraz (ilustracje, pliki graficzne);image;8;09. Kultura
+osoba przeprowadzająca wywiad;interviewer;8;09. Kultura
+dziennikarz;journalist;8;09. Kultura
+gazeta ogólnokrajowa;national newspaper;8;09. Kultura
+publikować;post;8;09. Kultura
+reality show;reality show;8;09. Kultura
+udostępniać w sieci;share online;8;09. Kultura
+subskrybować (coś);subscribe to sth;8;09. Kultura
+czasopismo dla nastolatków;teen magazine;8;09. Kultura
+program podróżniczy;travel show;8;09. Kultura
+wysyłać (np. pliki na serwer internetowy);upload;8;09. Kultura
+strona internetowa;website;8;09. Kultura
+mieć talent, zdolności (w jakiejś dziedzinie);be talented at | be talented at doing;8;09. Kultura
+próba;rehearsal;8;09. Kultura
+rola;role;8;09. Kultura
+scena (np. w filmie);scene;8;09. Kultura
+świecić, błyszczeć;shine;8;09. Kultura
+grać główną rolę;star;8;09. Kultura
+dubler;understudy;8;09. Kultura
+wstęp;admission;8;09. Kultura
+strzała;arrow;8;09. Kultura
+łuk;bow;8;09. Kultura
+panna młoda;bride;8;09. Kultura
+wychowywać;bring up;8;09. Kultura
+wiadro;bucket;8;09. Kultura
+kolekcjoner;collector;8;09. Kultura
+prezentować;display;8;09. Kultura
+ofiarowywać, przekazywać pieniądze;donate;8;09. Kultura
+wejście;entrance;8;09. Kultura
+wystawa;exhibit;8;09. Kultura
+zakładać, fundować (np. instytucję);found;8;09. Kultura
+zranić się;get hurt;8;09. Kultura
+pan młody;groom;8;09. Kultura
+rozdawać;hand out;8;09. Kultura
+szczęśliwe zakończenie;happy ending;8;09. Kultura
+zabawa w chowanego;hide and seek;8;09. Kultura
+wywierać na kimś wrażenie, imponować komuś;impress;8;09. Kultura
+rzecz, artykuł, przedmiot;item;8;09. Kultura
+tekst piosenki;lyrics;8;09. Kultura
+farby;paints;8;09. Kultura
+przekonywać;persuade;8;09. Kultura
+kręcić, filmować;shoot;8;09. Kultura
+śmierdzący;smelly;8;09. Kultura
+węże i drabiny (gra planszowa);snakes and ladders;8;09. Kultura
+krawat;tie;8;09. Kultura
+lekkoatletyka;athletics;8;10. Sport
+baseball;baseball;8;10. Sport
+boks;boxing;8;10. Sport
+kajakarstwo;canoeing;8;10. Sport
+wspinaczka;climbing;8;10. Sport
+krykiet;cricket;8;10. Sport
+kolarstwo;cycling;8;10. Sport
+nurkowanie;diving;8;10. Sport
+piłka nożna;football;8;10. Sport
+golf;golf;8;10. Sport
+gimnastyka;gymnastics;8;10. Sport
+jazda konna, jeździectwo;horse-riding;8;10. Sport
+hokej na lodzie;ice hockey;8;10. Sport
+łyżwiarswo;ice-skating;8;10. Sport
+jazda na łyżworolkach;rollerblading;8;10. Sport
+rugby;rugby;8;10. Sport
+bieganie;running;8;10. Sport
+jazda na deskorolce;skateboarding;8;10. Sport
+narciarstwo;skiing;8;10. Sport
+jazda na snowboardzie;snowboarding;8;10. Sport
+squash;squash;8;10. Sport
+surfing;surfing;8;10. Sport
+pływanie;swimming;8;10. Sport
+tenis stołowy;table tennis;8;10. Sport
+tenis ziemny;tennis;8;10. Sport
+siatkówka (plażowa);volleyball | beach volleyball;8;10. Sport
+podnoszenie ciężarów;weightlifting;8;10. Sport
+zapasy;wrestling;8;10. Sport
+piłka;ball;8;10. Sport
+kij (do baseballa, krykieta);bat;8;10. Sport
+deska;board;8;10. Sport
+buty (np. korki);boots;8;10. Sport
+kij golfowy;club;8;10. Sport
+strój kąpielowy/kąpielówki;costume | trunks;8;10. Sport
+bramka;goal;8;10. Sport
+gogle, okulary ochronne;goggles;8;10. Sport
+kask;helmet;8;10. Sport
+siatka, kosz (w koszykówce);net;8;10. Sport
+rakieta;racket;8;10. Sport
+narty;skis;8;10. Sport
+strój sportowca;strip;8;10. Sport
+pianka do nurkowania;wetsuit;8;10. Sport
+stadion lekkoatletyczny/ sportowy;athletics stadium | sports stadium;8;10. Sport
+ring (bokserski);ring | boxing ring;8;10. Sport
+(sztuczny) stok (narciarski);ski slope | dry ski slope | slope;8;10. Sport
+boisko do piłki nożnej/rugby;football pitch | rugby pitch;8;10. Sport
+klub fitness/ sportowy;health and fitness centre | sports centre;8;10. Sport
+lodowisko;rink | ice-skating rink;8;10. Sport
+basen (olimpijski/pływacki);swimming pool | Olympic-size swimming pool | pool;8;10. Sport
+kort tenisowy/boisko do koszykówki;tennis court | basketball court;8;10. Sport
+lekkoatleta;athlete;8;10. Sport
+bokser;boxer;8;10. Sport
+kolarz;cyclist;8;10. Sport
+nurek;diver;8;10. Sport
+piłkarz;footballer;8;10. Sport
+gimnastyk;gymnast;8;10. Sport
+biegacz;runner;8;10. Sport
+pływak;swimmer;8;10. Sport
+sztangista;weightlifter;8;10. Sport
+wysportowany;athletic;8;10. Sport
+pokonać, wygrać z kimś;beat;8;10. Sport
+kapitan;captain;8;10. Sport
+złapać;catch;8;10. Sport
+mistrz;champion;8;10. Sport
+wiwatować, wznosić okrzyki;cheer;8;10. Sport
+trener;coach;8;10. Sport
+konkurować;compete;8;10. Sport
+zremisować, remis;draw;8;10. Sport
+brać udział (w zawodach);enter;8;10. Sport
+uderzyć;hit;8;10. Sport
+przyłączyć się;join;8;10. Sport
+kopnąć;kick;8;10. Sport
+przegrać;lose;8;10. Sport
+chybić, nie trafić;miss;8;10. Sport
+gracz;player;8;10. Sport
+pozycja;position;8;10. Sport
+ćwiczyć;practise;8;10. Sport
+strzelać gole;score goals;8;10. Sport
+kibicować;support;8;10. Sport
+zespół, drużyna;team;8;10. Sport
+rzucać;throw;8;10. Sport
+trenować;train;8;10. Sport
+instruktor, trener;trainer;8;10. Sport
+wygrywać;win;8;10. Sport
+turniej;tournament;8;10. Sport
+zawodowy sportowiec;professional athlete;8;10. Sport
+kibic;supporter;8;10. Sport
+sędzia (np. w piłce nożnej);referee;8;10. Sport
+pobrudzić się błotem;get muddy;8;10. Sport
+komplet, zestaw;kit;8;10. Sport
+okrążenie (np. wokół stadionu);lap;8;10. Sport
+chronić;protect;8;10. Sport
+potknąć się;trip;8;10. Sport
+pobić rekord;break a record;8;10. Sport
+brązowy medal;bronze medal;8;10. Sport
+zająć drugie miejsce;come second;8;10. Sport
+wpaść na kogoś;crash into sb;8;10. Sport
+skoncentrowany, skupiony;focused;8;10. Sport
+zranić się;get hurt;8;10. Sport
+ważny moment;highlight;8;10. Sport
+niezwykły;incredible;8;10. Sport
+obejmować;involve;8;10. Sport
+przeciwnik;opponent;8;10. Sport
+kara, punkty karne, karny;penalty;8;10. Sport
+rekordzista;record holder;8;10. Sport
+reguła, zasada (gry);rule;8;10. Sport
+obóz sportowy;sports camp;8;10. Sport
+etap;stage;8;10. Sport
+taktyka;tactics;8;10. Sport
+zmieniać się;take turns;8;10. Sport
+kostka, staw skokowy;ankle;8;11. Zdrowie
+policzek;cheek;8;11. Zdrowie
+broda, podbródek;chin;8;11. Zdrowie
+łokieć;elbow;8;11. Zdrowie
+twarz;face;8;11. Zdrowie
+czoło;forehead;8;11. Zdrowie
+kolano;knee;8;11. Zdrowie
+szyja;neck;8;11. Zdrowie
+ramię;shoulder;8;11. Zdrowie
+brzuch;stomach;8;11. Zdrowie
+talia;waist;8;11. Zdrowie
+nadgarstek;wrist;8;11. Zdrowie
+być optymistą;be positive;8;11. Zdrowie
+ciśnienie krwi;blood pressure;8;11. Zdrowie
+oddychać;breathe;8;11. Zdrowie
+nowotwór, rak;cancer;8;11. Zdrowie
+choroba;disease;8;11. Zdrowie
+pić dużo wody;drink lots of water;8;11. Zdrowie
+jeść owoce i warzywa;eat fruit and vegetables;8;11. Zdrowie
+przebywać na świeżym powietrzu;get fresh air;8;11. Zdrowie
+spać dużo, wysypiać się;get lots of sleep;8;11. Zdrowie
+badać się regularnie;get regular check-ups;8;11. Zdrowie
+mieć zbilansowaną/ zdrową dietę;have a balanced diet | have a healthy diet;8;11. Zdrowie
+mieć bliskie relacje z rodziną / przyjaciółmi;have close relationships with family | have close relationships with friends;8;11. Zdrowie
+tętno;heart rate;8;11. Zdrowie
+układ immunologiczny (odpornościowy);immune system;8;11. Zdrowie
+poprawiać zdrowie;improve your health;8;11. Zdrowie
+obniżać;lower;8;11. Zdrowie
+zapobiegać chorobom;prevent illnesses;8;11. Zdrowie
+wykonywać ćwiczenia fizyczne;exercise;8;11. Zdrowie
+boleć;ache;8;11. Zdrowie
+trądzik;acne;8;11. Zdrowie
+alergia, uczulenie;allergy;8;11. Zdrowie
+astma;asthma;8;11. Zdrowie
+ból pleców;back pain;8;11. Zdrowie
+złamanie kości;broken bone;8;11. Zdrowie
+siniak, stłuczenie;bruise;8;11. Zdrowie
+przeziębić się;catch a cold;8;11. Zdrowie
+badanie kontrolne;check-up;8;11. Zdrowie
+kaszel;cough;8;11. Zdrowie
+ból ucha;earache;8;11. Zdrowie
+zemdleć;faint;8;11. Zdrowie
+mieć zawroty głowy;feel dizzy;8;11. Zdrowie
+czuć się źle;feel poor | feel unwell;8;11. Zdrowie
+grypa;flu;8;11. Zdrowie
+zdrowieć;get better;8;11. Zdrowie
+katar sienny;hay fever;8;11. Zdrowie
+ból głowy;headache;8;11. Zdrowie
+wysoka gorączka;high temperature;8;11. Zdrowie
+zranić się;hurt;8;11. Zdrowie
+infekcja;infection;8;11. Zdrowie
+krwawienie z nosa;nosebleed;8;11. Zdrowie
+ból;pain;8;11. Zdrowie
+recepta;prescription;8;11. Zdrowie
+powracać do zdrowia;recover;8;11. Zdrowie
+katar;runny nose;8;11. Zdrowie
+kichać;sneeze;8;11. Zdrowie
+ból gardła;sore throat;8;11. Zdrowie
+pryszcze, krosty;spots;8;11. Zdrowie
+skręcony stawskokowy;sprained ankle;8;11. Zdrowie
+użądlenie;sting;8;11. Zdrowie
+ból brzucha;stomach ache;8;11. Zdrowie
+cierpieć (na coś, z jakiegoś powodu);suffer from;8;11. Zdrowie
+chory, niezdrowy;unwell;8;11. Zdrowie
+wirus;virus;8;11. Zdrowie
+antybiotyki;antibiotics;8;11. Zdrowie
+stosować, używać;apply;8;11. Zdrowie
+używać kremu do pielęgnacji skóry;apply a skin cream;8;11. Zdrowie
+bandaż;bandage;8;11. Zdrowie
+krwawienie, krwotok;bleeding;8;11. Zdrowie
+syrop na kaszel;cough syrup;8;11. Zdrowie
+krem;cream;8;11. Zdrowie
+skaleczyć się;cut yourself;8;11. Zdrowie
+apteczka;first aid kit;8;11. Zdrowie
+przestrzegać diety;follow a diet;8;11. Zdrowie
+lekarstwo;medicine;8;11. Zdrowie
+pielęgniarka;nurse;8;11. Zdrowie
+tabletka;pill;8;11. Zdrowie
+plaster;plaster;8;11. Zdrowie
+gips;plaster cast;8;11. Zdrowie
+opłukać coś pod bieżącą wodą;put sth under running water;8;11. Zdrowie
+nie przebywać na słońcu;stay out of the sun;8;11. Zdrowie
+pocić się;sweat;8;11. Zdrowie
+tabletka;tablet;8;11. Zdrowie
+wziąć aspirynę;take an aspirin;8;11. Zdrowie
+termometr;thermometer;8;11. Zdrowie
+leczyć;treat;8;11. Zdrowie
+unikać napojów słodzonych;avoid sugary drinks;8;11. Zdrowie
+być aktywnym fizycznie;be physically active;8;11. Zdrowie
+chodzić spać o stałej porze;go to bed at a regular time;8;11. Zdrowie
+mieć ból pleców;have back pain;8;11. Zdrowie
+członek personelu medycznego;healthcare professional;8;11. Zdrowie
+ograniczać czas gry na komputerze;limit computer game time;8;11. Zdrowie
+opuszczać posiłki;skip meals;8;11. Zdrowie
+złamać kość;break a bone;8;11. Zdrowie
+być leczonym (na, z powodu);get treatment for;8;11. Zdrowie
+zranić się w kolano;hurt your knee;8;11. Zdrowie
+utrzymywać formę;keep fit;8;11. Zdrowie
+uraz nogi;leg injury;8;11. Zdrowie
+bolesny;painful;8;11. Zdrowie
+naciągnąć mięsień;pull a muscle;8;11. Zdrowie
+zachorować na coś;come down with;8;11. Zdrowie
+zwalczać;fight off;8;11. Zdrowie
+dojść do siebie;get over;8;11. Zdrowie
+zajmować się kimś, opiekować się kimś;look after;8;11. Zdrowie
+zemdleć;pass out;8;11. Zdrowie
+zwymiotować;throw up;8;11. Zdrowie
+bez (wcześniejszego) ostrzeżenia, nagle;at short notice;8;11. Zdrowie
+uderzyć się w głowę;bang your head;8;11. Zdrowie
+podbudować, wzmocnić;boost;8;11. Zdrowie
+trener;coach;8;11. Zdrowie
+radzić sobie (z czymś);cope with;8;11. Zdrowie
+rower treningowy;exercise bike;8;11. Zdrowie
+gorączka;fever;8;11. Zdrowie
+trening piłkarski;football practice;8;11. Zdrowie
+płuca;lungs;8;11. Zdrowie
+zdrowieć;mend;8;11. Zdrowie
+okazja;opportunity;8;11. Zdrowie
+paragon;receipt;8;11. Zdrowie
+ulga;relief;8;11. Zdrowie
+lekarstwo, środek zaradczy;remedy;8;11. Zdrowie
+krzyczeć;scream;8;11. Zdrowie
+spinning (ćwiczenia na rowerze stacjonarnym);spin classes;8;11. Zdrowie
+zszywać ranę, zakładać szwy;stitch up the wound;8;11. Zdrowie
+rozciagać się;stretch;8;11. Zdrowie
+brać kąpiel/prysznic;take a bath | take a shower;8;11. Zdrowie
+stacjonarna bieżnia;treadmill;8;11. Zdrowie
+osa;wasp;8;11. Zdrowie
+ćwiczenia siłowe;weight training;8;11. Zdrowie
+Bluetooth (technologia bezprzewodowego transferu danych na krótki zasięg);Bluetooth;8;12. Nauka i technika
+przeglądarka internetowa;browser;8;12. Nauka i technika
+kamera wideo;camera | video camera;8;12. Nauka i technika
+ładować telefon/baterię;charge a phone | charge a battery;8;12. Nauka i technika
+klikać;click;8;12. Nauka i technika
+łączyć się (z Internetem/z głośnikami);connect to the Internet | connect to speakers;8;12. Nauka i technika
+kontaktować się;contact;8;12. Nauka i technika
+zawiesić się (o komputerze);crash;8;12. Nauka i technika
+kursor;cursor;8;12. Nauka i technika
+aparat cyfrowy;digital camera;8;12. Nauka i technika
+ściągać (pliki);download;8;12. Nauka i technika
+płyta DVD;DVD;8;12. Nauka i technika
+słuchawki douszne;earphones;8;12. Nauka i technika
+folder;folder;8;12. Nauka i technika
+konsola gier;games console;8;12. Nauka i technika
+kontroler do gier;handset;8;12. Nauka i technika
+sprzęt komputerowy;hardware;8;12. Nauka i technika
+słuchawki nauszne;headphones;8;12. Nauka i technika
+instalować;install;8;12. Nauka i technika
+klawiatura;keyboard;8;12. Nauka i technika
+słuchać muzyki/podcastu;listen to music | listen to a podcast;8;12. Nauka i technika
+pamięć;memory;8;12. Nauka i technika
+przenośna pamięć USB;memory stick | USB stick | flash drive;8;12. Nauka i technika
+mikrofon;microphone;8;12. Nauka i technika
+monitor;monitor | screen;8;12. Nauka i technika
+obudowa na telefon;phone case;8;12. Nauka i technika
+ładowarka do telefonu;phone charger;8;12. Nauka i technika
+wyskakujące okienko w przeglądarce;pop-up;8;12. Nauka i technika
+zamieszczać post (np. na stronie www);post;8;12. Nauka i technika
+drukować dokument;print a document | print out a document;8;12. Nauka i technika
+drukarka;printer;8;12. Nauka i technika
+chronić;protect;8;12. Nauka i technika
+pilot;remote control;8;12. Nauka i technika
+router;router;8;12. Nauka i technika
+skaner;scanner;8;12. Nauka i technika
+kijek do selfie;selfie stick;8;12. Nauka i technika
+sygnał/zasięg;signal;8;12. Nauka i technika
+SMS, wiadomość tekstowa;SMS;8;12. Nauka i technika
+oprogramowanie;software;8;12. Nauka i technika
+głośnik;speaker;8;12. Nauka i technika
+tablet;tablet;8;12. Nauka i technika
+zrobić selfie;take a selfie;8;12. Nauka i technika
+pisać (na komputerze);type;8;12. Nauka i technika
+wirus;virus;8;12. Nauka i technika
+głośność;volume;8;12. Nauka i technika
+Wi-Fi;Wi-Fi;8;12. Nauka i technika
+bloger;blogger;8;12. Nauka i technika
+haker;hacker;8;12. Nauka i technika
+moderator;moderator;8;12. Nauka i technika
+programista;programmer;8;12. Nauka i technika
+troll (osoba umieszczająca złośliwe i niestosowne komentarze w sieci);troll;8;12. Nauka i technika
+projektant stron internetowych;web designer;8;12. Nauka i technika
+prowadzić badania/ eksperyment;carry out research | carry out an experiment;8;12. Nauka i technika
+wymyślić coś, znaleźć rozwiązanie;come up with;8;12. Nauka i technika
+odkrywać, odnaleźć;discover;8;12. Nauka i technika
+prowadzić badania/ eksperyment;do research | do an experiment;8;12. Nauka i technika
+dowiedzieć się, odkryć coś;find out;8;12. Nauka i technika
+wynaleźć;invent;8;12. Nauka i technika
+prasa drukarska;printing press;8;12. Nauka i technika
+koło;wheel;8;12. Nauka i technika
+radzić sobie (z czymś);cope with;8;12. Nauka i technika
+kostka, sześcian;cube;8;12. Nauka i technika
+hit, przebój;hit;8;12. Nauka i technika
+w przeciwieństwie do czegoś;in contrast with;8;12. Nauka i technika
+krytyk, recenzent;reviewer;8;12. Nauka i technika
+przeżyć, przetrwać;survive;8;12. Nauka i technika
+temat, motyw przewodni;theme;8;12. Nauka i technika
+niezwykły;amazing;8;12. Nauka i technika
+okropny;awful;8;12. Nauka i technika
+nadzieja;hope;8;12. Nauka i technika
+obrzydliwy, potworny;horrible | terrible;8;12. Nauka i technika
+niesamowity, nieprawdopodobny;incredible;8;12. Nauka i technika
+radość;joy;8;12. Nauka i technika
+piękny, śliczny, czarujący;lovely;8;12. Nauka i technika
+bałagan;mess;8;12. Nauka i technika
+nie dość dobry;not good enough;8;12. Nauka i technika
+szkoda;pity;8;12. Nauka i technika
+bzdury;rubbish;8;12. Nauka i technika
+wstyd;shame;8;12. Nauka i technika
+strata czasu/pieniędzy;waste of time | waste of money;8;12. Nauka i technika
+uzależniający, prowadzący do uzależnienia;addictive;8;12. Nauka i technika
+ogłaszać, zapowiadać;announce;8;12. Nauka i technika
+irytujący;annoying;8;12. Nauka i technika
+program antywirusowy;anti-virus software;8;12. Nauka i technika
+nastawienie, stosunek;attitude;8;12. Nauka i technika
+cywilizacja;civilisation;8;12. Nauka i technika
+niespełniający oczekiwań/rozczarowujący;disappointing;8;12. Nauka i technika
+elektryczność;electricity;8;12. Nauka i technika
+zachęta, wsparcie, poparcie;encouragement;8;12. Nauka i technika
+ucieczka;escape;8;12. Nauka i technika
+ewolucja;evolution;8;12. Nauka i technika
+badać wszechświat;explore the universe;8;12. Nauka i technika
+grawitacja;gravity;8;12. Nauka i technika
+głód;hunger;8;12. Nauka i technika
+wpływ;influence;8;12. Nauka i technika
+obrażać;insult;8;12. Nauka i technika
+postęp medyczny;medical advances;8;12. Nauka i technika
+źródło/pochodzenie;origins;8;12. Nauka i technika
+odbiorca;recipient;8;12. Nauka i technika
+rewolucjonizować;revolutionise;8;12. Nauka i technika
+kamery bezpieczeństwa;security cameras;8;12. Nauka i technika
+układ słoneczny;solar system;8;12. Nauka i technika
+podróż kosmiczna;space travel;8;12. Nauka i technika
+pozostawać/być w kontakcie;stay in touch;8;12. Nauka i technika
+teoria względności;theory of relativity;8;12. Nauka i technika
+rada, wskazówka;tip;8;12. Nauka i technika
+światła uliczne;traffic lights;8;12. Nauka i technika
+odkurzacz;vacuum cleaner;8;12. Nauka i technika
+przemoc;violence;8;12. Nauka i technika
+zachcianka, kaprys;whim;8;12. Nauka i technika
+chmura;cloud;8;13. Świat przyrody
+pochmurny;cloudy;8;13. Świat przyrody
+chłodny;cool;8;13. Świat przyrody
+zimny;cold;8;13. Świat przyrody
+suchy;dry;8;13. Świat przyrody
+mgła;fog;8;13. Świat przyrody
+mglisty;foggy;8;13. Świat przyrody
+mróz;frost;8;13. Świat przyrody
+mroźny;frosty;8;13. Świat przyrody
+upał;heat;8;13. Świat przyrody
+gorący;hot;8;13. Świat przyrody
+lód;ice;8;13. Świat przyrody
+oblodzony;icy;8;13. Świat przyrody
+błyskawica;lightning;8;13. Świat przyrody
+deszcz;rain;8;13. Świat przyrody
+deszczowy;rainy;8;13. Świat przyrody
+tęcza;rainbow;8;13. Świat przyrody
+świecić;shine;8;13. Świat przyrody
+przelotny deszcz;shower;8;13. Świat przyrody
+opady śniegu;snowfall;8;13. Świat przyrody
+śnieg;snow;8;13. Świat przyrody
+śnieżny;snowy;8;13. Świat przyrody
+burza;storm;8;13. Świat przyrody
+burzowy;stormy;8;13. Świat przyrody
+słońce;sun;8;13. Świat przyrody
+słoneczny;sunny;8;13. Świat przyrody
+światło słoneczne;sunshine;8;13. Świat przyrody
+grzmot;thunder;8;13. Świat przyrody
+wiatr;wind;8;13. Świat przyrody
+wietrzny;windy;8;13. Świat przyrody
+jesień;autumn;8;13. Świat przyrody
+wiosna;spring;8;13. Świat przyrody
+lato;summer;8;13. Świat przyrody
+zima;winter;8;13. Świat przyrody
+kwiat;flower;8;13. Świat przyrody
+liść/liście;leaf | leaves;8;13. Świat przyrody
+korzeń;root;8;13. Świat przyrody
+ziarno;seed;8;13. Świat przyrody
+gleba, ziemia;soil;8;13. Świat przyrody
+łodyga;stem;8;13. Świat przyrody
+mrówka;ant;8;13. Świat przyrody
+dziób;beak;8;13. Świat przyrody
+niedźwiedź;bear;8;13. Świat przyrody
+pszczoła;bee;8;13. Świat przyrody
+motyl;butterfly;8;13. Świat przyrody
+pazur;claw;8;13. Świat przyrody
+krowa;cow;8;13. Świat przyrody
+krokodyl;crocodile;8;13. Świat przyrody
+delfin;dolphin;8;13. Świat przyrody
+osioł;donkey;8;13. Świat przyrody
+kaczka;duck;8;13. Świat przyrody
+słoń;elephant;8;13. Świat przyrody
+pióro;feather;8;13. Świat przyrody
+lis;fox;8;13. Świat przyrody
+futro;fur;8;13. Świat przyrody
+żyrafa;giraffe;8;13. Świat przyrody
+koza;goat;8;13. Świat przyrody
+goryl;gorilla;8;13. Świat przyrody
+chomik;hamster;8;13. Świat przyrody
+hipopotam;hippo;8;13. Świat przyrody
+koń;horse;8;13. Świat przyrody
+kangur;kangaroo;8;13. Świat przyrody
+lew;lion;8;13. Świat przyrody
+jaszczurka;lizard;8;13. Świat przyrody
+małpa;monkey;8;13. Świat przyrody
+komar;mosquito;8;13. Świat przyrody
+mysz;mouse;8;13. Świat przyrody
+papuga;parrot;8;13. Świat przyrody
+łapa;paw;8;13. Świat przyrody
+pingwin;penguin;8;13. Świat przyrody
+świnia;pig;8;13. Świat przyrody
+królik;rabbit;8;13. Świat przyrody
+nosorożec;rhino;8;13. Świat przyrody
+rekin;shark;8;13. Świat przyrody
+owca;sheep;8;13. Świat przyrody
+wąż;snake;8;13. Świat przyrody
+pająk;spider;8;13. Świat przyrody
+ogon;tail;8;13. Świat przyrody
+tygrys;tiger;8;13. Świat przyrody
+wieloryb;whale;8;13. Świat przyrody
+wąs (u zwierząt);whisker;8;13. Świat przyrody
+skrzydło;wing;8;13. Świat przyrody
+plaża;beach;8;13. Świat przyrody
+jaskinia;cave;8;13. Świat przyrody
+wybrzeże;coast;8;13. Świat przyrody
+pustynia;desert;8;13. Świat przyrody
+pole;field;8;13. Świat przyrody
+las;forest;8;13. Świat przyrody
+wzgórze;hill;8;13. Świat przyrody
+góra;mountain;8;13. Świat przyrody
+park;park;8;13. Świat przyrody
+ścieżka;path;8;13. Świat przyrody
+las deszczowy;rainforest;8;13. Świat przyrody
+rzeka;river;8;13. Świat przyrody
+morze;sea;8;13. Świat przyrody
+wschód słońca;sunrise;8;13. Świat przyrody
+zachód słońca;sunset;8;13. Świat przyrody
+dolina;valley;8;13. Świat przyrody
+wodospad;waterfall;8;13. Świat przyrody
+zanieczyszczenie powietrza;air pollution;8;13. Świat przyrody
+pojemnik na szkło;bottle bank;8;13. Świat przyrody
+zmiana klimatu;climate change;8;13. Świat przyrody
+śmiecić;drop litter;8;13. Świat przyrody
+środowisko (naturalne);environment;8;13. Świat przyrody
+przyjazny dla środowiska;environmentally friendly;8;13. Świat przyrody
+paliwo kopalne;fossil fuel;8;13. Świat przyrody
+globalne ocieplenie;global warming;8;13. Świat przyrody
+wysypisko śmieci;landfill;8;13. Świat przyrody
+zanieczyszczać;pollute;8;13. Świat przyrody
+chronić;protect;8;13. Świat przyrody
+transport publiczny;public transport;8;13. Świat przyrody
+przetwarzać (np. odpady);recycle;8;13. Świat przyrody
+kosz do segregacji odpadów;recycling bin;8;13. Świat przyrody
+kosz na śmieci;rubbish bin;8;13. Świat przyrody
+oszczędzać;save;8;13. Świat przyrody
+poziom morza;sea level;8;13. Świat przyrody
+energia słoneczna;solar energy | solar power;8;13. Świat przyrody
+toksyczne odpady;toxic waste;8;13. Świat przyrody
+korek uliczny;traffic jam;8;13. Świat przyrody
+marnować;waste;8;13. Świat przyrody
+kanion;canyon;8;13. Świat przyrody
+klif, urwisko;cliff;8;13. Świat przyrody
+jezioro;lake;8;13. Świat przyrody
+ocean;ocean;8;13. Świat przyrody
+wstecz, do tyłu;backwards;8;13. Świat przyrody
+gepart;cheetah;8;13. Świat przyrody
+dane;data;8;13. Świat przyrody
+przeszkadzać;disturb;8;13. Świat przyrody
+schronisko dla psów;dog shelter;8;13. Świat przyrody
+orzeł;eagle;8;13. Świat przyrody
+fabryka;factory;8;13. Świat przyrody
+opłata;fee;8;13. Świat przyrody
+karmić;feed;8;13. Świat przyrody
+do przodu;forward;8;13. Świat przyrody
+wycieczka piesza, wędrówka;hike;8;13. Świat przyrody
+mieszkaniec;inhabitant;8;13. Świat przyrody
+klon;maple;8;13. Świat przyrody
+mierzyć, dokonywać pomiaru;measure;8;13. Świat przyrody
+roztapiać się, topić;melt;8;13. Świat przyrody
+cecha (krajobrazu);natural feature;8;13. Świat przyrody
+zaległy, spóźniony;overdue;8;13. Świat przyrody
+benzyna;petrol;8;13. Świat przyrody
+sadzić;plant;8;13. Świat przyrody
+wlewać;pour;8;13. Świat przyrody
+zasilać energią;power;8;13. Świat przyrody
+łańcuch górski;range;8;13. Świat przyrody
+notować, rejestrować;record;8;13. Świat przyrody
+skała;rock;8;13. Świat przyrody
+droga, trasa;route;8;13. Świat przyrody
+sceneria, krajobraz;scenery;8;13. Świat przyrody
+wybrzeże, tereny nadmorskie;seaside;8;13. Świat przyrody
+dzięki (komuś/czemuś);thanks to;8;13. Świat przyrody
+ruch uliczny;traffic;8;13. Świat przyrody
+zmieniać się (w coś);turn into;8;13. Świat przyrody
+podlewać;water;8;13. Świat przyrody
+fala;wave;8;13. Świat przyrody
+pszenica;wheat;8;13. Świat przyrody
+być miłym, uprzejmym (dla);be kind | be kind to;8;14. Życie społeczne
+być dumnym (z);be proud of;8;14. Życie społeczne
+zachowywać się (dobrze);behave | behave well;8;14. Życie społeczne
+granica;border;8;14. Życie społeczne
+łamać prawo;break the law;8;14. Życie społeczne
+waluta;currency;8;14. Życie społeczne
+wybory;election;8;14. Życie społeczne
+flaga;flag;8;14. Życie społeczne
+mieć obowiązek (zrobienia czegoś);have a duty to do;8;14. Życie społeczne
+głowa państwa;head of state;8;14. Życie społeczne
+członek społeczności;member of a community;8;14. Życie społeczne
+przestrzegać/nie przestrzegać zasady;obey a rule | disobey a rule;8;14. Życie społeczne
+płacić podatki;pay tax;8;14. Życie społeczne
+partia polityczna;political party;8;14. Życie społeczne
+populacja, liczba ludności;population;8;14. Życie społeczne
+religia;religion;8;14. Życie społeczne
+respektować prawa innych;respect the rights of others;8;14. Życie społeczne
+odpowiedzialny;responsible;8;14. Życie społeczne
+prawa;rights;8;14. Życie społeczne
+społeczeństwo;society;8;14. Życie społeczne
+głosować;vote;8;14. Życie społeczne
+pomoc;aid;8;14. Życie społeczne
+dobroczynność, organizacja charytatywna;charity;8;14. Życie społeczne
+zbierać pieniądze (od drzwi do drzwi);collect money | collect money door-to-door;8;14. Życie społeczne
+kryzys;crisis;8;14. Życie społeczne
+ofiarować (datek);donate;8;14. Życie społeczne
+pomagać osobom starszym/bezdomnym;help the elderly | help the homeless;8;14. Życie społeczne
+telefon zaufania;helpline;8;14. Życie społeczne
+mentoring (pomoc słabszemu lub młodszemu uczniowi);mentoring;8;14. Życie społeczne
+sprzątanie parku;park clean-up;8;14. Życie społeczne
+organizacja humanitarna;relief organisation;8;14. Życie społeczne
+dający satysfakcję;rewarding;8;14. Życie społeczne
+rozwiązywać problem;solve a problem;8;14. Życie społeczne
+sadzenie drzew;tree planting;8;14. Życie społeczne
+ochotnik, zgłaszać się na ochotnika;volunteer;8;14. Życie społeczne
+zajmować się (czymś);work on;8;14. Życie społeczne
+aresztować;arrest;8;14. Życie społeczne
+włamać się;break into;8;14. Życie społeczne
+włamywacz;burglar;8;14. Życie społeczne
+włamanie;burglary;8;14. Życie społeczne
+włamywać się;burgle;8;14. Życie społeczne
+popełnić przestępstwo;commit a crime;8;14. Życie społeczne
+przestępstwo;crime;8;14. Życie społeczne
+przestępca;criminal;8;14. Życie społeczne
+sąd;court;8;14. Życie społeczne
+bronić;defend;8;14. Życie społeczne
+dowód;evidence;8;14. Życie społeczne
+grzywna, mandat;fine;8;14. Życie społeczne
+winny;guilty;8;14. Życie społeczne
+sędzia;judge;8;14. Życie społeczne
+prawnik;lawyer;8;14. Życie społeczne
+legalny/ nielegalny;legal | illegal;8;14. Życie społeczne
+zamordować (kogoś), morderstwo;murder;8;14. Życie społeczne
+morderca;murderer;8;14. Życie społeczne
+policjant;police officer;8;14. Życie społeczne
+więzienie;prison;8;14. Życie społeczne
+więzień;prisoner;8;14. Życie społeczne
+kara;punishment;8;14. Życie społeczne
+rabować, okradać;rob;8;14. Życie społeczne
+złodziej, rabuś (np. napadający na bank);robber;8;14. Życie społeczne
+rabunek, kradzież, napad (np. na bank);robbery;8;14. Życie społeczne
+kraść w sklepie;shoplift;8;14. Życie społeczne
+złodziej sklepowy;shoplifter;8;14. Życie społeczne
+kradzież w sklepie;shoplifting;8;14. Życie społeczne
+kraść;steal;8;14. Życie społeczne
+terroryzować;terrorise;8;14. Życie społeczne
+terroryzm;terrorism;8;14. Życie społeczne
+terrorysta;terrorist;8;14. Życie społeczne
+kradzież;theft;8;14. Życie społeczne
+złodziej;thief;8;14. Życie społeczne
+policjant drogówki;traffic warden;8;14. Życie społeczne
+proces;trial;8;14. Życie społeczne
+wandal;vandal;8;14. Życie społeczne
+dewastować, demolować, niszczyć;vandalise;8;14. Życie społeczne
+wandalizm;vandalism;8;14. Życie społeczne
+ofiara;victim;8;14. Życie społeczne
+świadek;witness;8;14. Życie społeczne
+znęcanie się, dręczenie;bullying;8;14. Życie społeczne
+dyskryminacja;discrimination;8;14. Życie społeczne
+zażywanie narkotyków;drug use;8;14. Życie społeczne
+bezdomność;homelessness;8;14. Życie społeczne
+bieda;poverty;8;14. Życie społeczne
+rasizm;racism;8;14. Życie społeczne
+bezrobocie;unemployment;8;14. Życie społeczne
+treści lub odnośniki w Internecie, których celem jest skłonienie internauty do wejścia na konkretną stronę;clickbait;8;14. Życie społeczne
+forma finansowania różnego rodzaju projektów przez internautów, finansowanie społecznościowe;crowdfunding;8;14. Życie społeczne
+fałszywe wiadomości;fake news;8;14. Życie społeczne
+sztuczny tłum ludzi gromadzących się niespodziewanie w miejscu publicznym w celu przeprowadzenia krótkotrwałego zdarzenia, zazwyczaj zaskakującego dla przypadkowych świadków (dosł. błyskawiczny tłum);flash mob;8;14. Życie społeczne
+(nowy) trend;trend | new trend;8;14. Życie społeczne
+zjawisko społeczne (l.mn. social phenomena);social phenomenon;8;14. Życie społeczne
+dorosły;adult;8;14. Życie społeczne
+kariera;career;8;14. Życie społeczne
+licencja/pozwolenie;licence;8;14. Życie społeczne
+minimalny;minimum;8;14. Życie społeczne
+z drugiej ręki, używany;second-hand;8;14. Życie społeczne
+sprawiać problem;cause trouble;8;14. Życie społeczne
+spokojny;peaceful;8;14. Życie społeczne
+uprzejmy;polite;8;14. Życie społeczne
+czekać na swoją kolej;wait your turn;8;14. Życie społeczne
+pech;bad luck;8;14. Życie społeczne
+uzależnić się;become addicted;8;14. Życie społeczne
+być uważanym za;be considered;8;14. Życie społeczne
+obywatel;citizen;8;14. Życie społeczne
+zdrowy rozsądek;common sense;8;14. Życie społeczne
+potwierdzić;confirm;8;14. Życie społeczne
+okrutny;cruel;8;14. Życie społeczne
+opóźnienie;delay;8;14. Życie społeczne
+instruktor jazdy;driving instructor;8;14. Życie społeczne
+obowiązek;duty;8;14. Życie społeczne
+chociaż;even though;8;14. Życie społeczne
+targ;fair;8;14. Życie społeczne
+zrobić sobie tatuaż;get a tattoo;8;14. Życie społeczne
+ukrywać, chować;hide;8;14. Życie społeczne
+natychmiast;immediately;8;14. Życie społeczne
+wstąpić do wojska;join the army;8;14. Życie społeczne
+wpychać się bez kolejki;jump the queue;8;14. Życie społeczne
+niegrzeczny, nieprzyjemny;nasty;8;14. Życie społeczne
+porządek;order;8;14. Życie społeczne
+przyjmować, uchwalać ustawę / wniosek itp.;pass a law;8;14. Życie społeczne
+zbierać pieniądze;raise money;8;14. Życie społeczne
+jeździć na motorze;ride a motorbike;8;14. Życie społeczne
+pluć;spit;8;14. Życie społeczne
+rozprzestrzeniać się;spread;8;14. Życie społeczne
+brać udział (w czymś);take part | take part in;8;14. Życie społeczne
+odbywać się;take place;8;14. Życie społeczne
+Cześć, jestem… / Cześć, mam na imię…;Hi, I'm | Hello, my name is;8;99. Bank zwrotów (Functions Bank)
+Miło mi cię poznać.;Pleased to meet you | Pleased to meet you. | Nice to meet you | Nice to meet you.;8;99. Bank zwrotów (Functions Bank)
+Poznaj mojego przyjaciela, Nicka.;I'd like you to meet my friend, Nick | I'd like you to meet my friend, Nick.;8;99. Bank zwrotów (Functions Bank)
+Jak się masz?;How have you been | How have you been?;8;99. Bank zwrotów (Functions Bank)
+Co u ciebie?;What have you been up to lately | What have you been up to lately?;8;99. Bank zwrotów (Functions Bank)
+Co masz/miałeś na myśli, mówiąc…?;What do you mean by | What did you mean by;8;99. Bank zwrotów (Functions Bank)
+Obawiam się, że nie rozumiem.;I'm afraid I don't understand | I'm afraid I don't understand.;8;99. Bank zwrotów (Functions Bank)
+Mógłbyś powtórzyć?;Could you repeat that | Could you repeat that? | Could you say that again | Could you say that again?;8;99. Bank zwrotów (Functions Bank)
+Słucham?;Sorry | Sorry?;8;99. Bank zwrotów (Functions Bank)
+Miło było z tobą porozmawiać.;It was nice talking to you | It was nice talking to you.;8;99. Bank zwrotów (Functions Bank)
+Niestety, muszę już iść.;I'm afraid I have to go now | I'm afraid I have to go now.;8;99. Bank zwrotów (Functions Bank)
+Trzymaj się.;Take care | Take care.;8;99. Bank zwrotów (Functions Bank)
+Na razie.;Bye for now | Bye for now.;8;99. Bank zwrotów (Functions Bank)
+Czy w pobliżu jest jakiś park?;Is there a park near here | Is there a park near here?;8;99. Bank zwrotów (Functions Bank)
+Jak dotrzeć stąd do kina?;How do you get to the cinema from here | How do you get to the cinema from here?;8;99. Bank zwrotów (Functions Bank)
+Jakiego koloru jest twoja kołdra?;What colour is your duvet | What colour is your duvet?;8;99. Bank zwrotów (Functions Bank)
+Dlaczego wybrałeś ten plakat?;Why did you choose that poster | Why did you choose that poster?;8;99. Bank zwrotów (Functions Bank)
+Który pokój jest twój?;Which room is yours | Which room is yours?;8;99. Bank zwrotów (Functions Bank)
+Ile masz książek?;How many books have you got | How many books have you got?;8;99. Bank zwrotów (Functions Bank)
+Idź prosto ulicą i skręć w prawo.;Go down the street and turn right | Go down the street and turn right.;8;99. Bank zwrotów (Functions Bank)
+Ten obok łazienki.;The one next to the bathroom | The one next to the bathroom.;8;99. Bank zwrotów (Functions Bank)
+Jest zielono-czerwona.;It's green and red | It's green and red.;8;99. Bank zwrotów (Functions Bank)
+Ponad czterdzieści.;More than forty | More than forty.;8;99. Bank zwrotów (Functions Bank)
+Bo uwielbiam psy.;Because I love dogs | Because I love dogs.;8;99. Bank zwrotów (Functions Bank)
+Tak, bardzo blisko.;Yes, it's very close | Yes, it's very close.;8;99. Bank zwrotów (Functions Bank)
+Niestety, nie zgadzam się. / Niestety, nie mogę się zgodzić.;I'm afraid I disagree | I'm afraid I disagree. | I'm afraid I (have to) disagree | I'm afraid I (have to) disagree.;8;99. Bank zwrotów (Functions Bank)
+Przykro mi, że się z tobą nie zgadzam, ale…;I'm sorry to disagree with you, but;8;99. Bank zwrotów (Functions Bank)
+Nie jestem tego taki pewien.;I'm not so sure about that | I'm not so sure about that.;8;99. Bank zwrotów (Functions Bank)
+Jak myślisz?;What do you think | What do you think?;8;99. Bank zwrotów (Functions Bank)
+Co myślisz o…?;What do you think about … | What do you think about …?;8;99. Bank zwrotów (Functions Bank)
+Jakie są twoje odczucia na temat…?;How do you feel about … | How do you feel about …?;8;99. Bank zwrotów (Functions Bank)
+Moim zdaniem…;In my opinion,;8;99. Bank zwrotów (Functions Bank)
+Osobiście uważam, że…;Personally, I think | Personally, I think (that);8;99. Bank zwrotów (Functions Bank)
+Wydaje mi się, że…;I believe | I believe (that);8;99. Bank zwrotów (Functions Bank)
+Z mojego punktu widzenia…;From my point of view;8;99. Bank zwrotów (Functions Bank)
+Masz całkowitą rację.;You're absolutely right | You're absolutely right.;8;99. Bank zwrotów (Functions Bank)
+Całkowicie się z tobą zgadzam.;I totally agree with you | I totally agree with you.;8;99. Bank zwrotów (Functions Bank)
+Też tak myślę.;I think so too | I think so too.;8;99. Bank zwrotów (Functions Bank)
+Czy zamierzasz (pójść, pojechać)…?;Are you planning to … | Are you planning to …? | Are you planning to (go) … | Are you planning to (go) …?;8;99. Bank zwrotów (Functions Bank)
+Co planujesz (zrobić)…?;What are you planning to … | What are you planning to …? | What are you planning to (do) … | What are you planning to (do) …?;8;99. Bank zwrotów (Functions Bank)
+Czy zastanawiasz się nad (zrobieniem)…?;Are you thinking of doing | Are you thinking about doing;8;99. Bank zwrotów (Functions Bank)
+Wolisz X czy Y…?;Do you prefer X or Y … | Do you prefer X or Y …?;8;99. Bank zwrotów (Functions Bank)
+Wolisz (iść/zrobić/itp.) czy (iść/zrobić/itp.)…?;Do you prefer;8;99. Bank zwrotów (Functions Bank)
+Zamierzam (pójść/ pojechać)…;I plan to go | I'm planning to go;8;99. Bank zwrotów (Functions Bank)
+Chcę (pójść/pojechać)…;I want to | I want to (go);8;99. Bank zwrotów (Functions Bank)
+Chciałbym (zrobić)…;I'd like to | I'd like to (do);8;99. Bank zwrotów (Functions Bank)
+Zastanawiam się nad (pójściem)…;I'm thinking of going | I'm thinking about going;8;99. Bank zwrotów (Functions Bank)
+Lubię… / Chciałbym… bardziej niż…;I like | I would like;8;99. Bank zwrotów (Functions Bank)
+Wolę matematykę niż języki.;I prefer maths to languages | I prefer maths to languages.;8;99. Bank zwrotów (Functions Bank)
+Wolałbym nie (robić)…;I prefer not to | I prefer not to (do);8;99. Bank zwrotów (Functions Bank)
+Dobra robota! / Gratulacje!;Well done | Well done! | Congratulations | Congratulations!;8;99. Bank zwrotów (Functions Bank)
+Gratuluję zdania egzaminów! / wyników egzaminu!;Congratulations on passing your exams | Congratulations on passing your exams! | Congratulations on your exam results | Congratulations on your exam results!;8;99. Bank zwrotów (Functions Bank)
+Zdrowiej szybko. / Kuruj się.;Get well soon | Get well soon.;8;99. Bank zwrotów (Functions Bank)
+Mam nadzieję, że wkrótce poczujesz się lepiej.;I hope you feel better soon | I hope you feel better soon.;8;99. Bank zwrotów (Functions Bank)
+Powodzenia!;Good luck | Good luck!;8;99. Bank zwrotów (Functions Bank)
+Życzę szczęścia!;I wish you the best of luck | I wish you the best of luck!;8;99. Bank zwrotów (Functions Bank)
+Życzę wam obojgu dużo szczęścia!;I wish you both much happiness | I wish you both much happiness!;8;99. Bank zwrotów (Functions Bank)
+Jestem pewien, że będziecie razem bardzo szczęśliwi!;I'm sure you'll be very happy together | I'm sure you'll be very happy together!;8;99. Bank zwrotów (Functions Bank)
+Dziękuję za twoją życzliwość/miłe słowa/ życzenia.;Thank you for your kindness | Thank you for your kindness. | Thank you for your kind words | Thank you for your kind words. | Thank you for your good wishes | Thank you for your good wishes.;8;99. Bank zwrotów (Functions Bank)
+To bardzo miło z twojej strony.;That's very nice of you | That's very nice of you.;8;99. Bank zwrotów (Functions Bank)
+To była kwestia szczęścia.;It was just luck | It was just luck.;8;99. Bank zwrotów (Functions Bank)
+Miałem dużo pomocy.;I had a lot of help | I had a lot of help.;8;99. Bank zwrotów (Functions Bank)
+Chciałbyś iść/pojechać…?;Would you like to go … | Would you like to go …?;8;99. Bank zwrotów (Functions Bank)
+Może by tak pójść/pojechać…?;How about going … | How about going …?;8;99. Bank zwrotów (Functions Bank)
+Chcesz iść/jechać…?;Do you want to go … | Do you want to go …?;8;99. Bank zwrotów (Functions Bank)
+Pewnie, z chęcią!;Sure, I'd love to | Sure, I'd love to!;8;99. Bank zwrotów (Functions Bank)
+Brzmi fajnie/świetnie/…;That sounds nice | That sounds nice. | That sounds great | That sounds great.;8;99. Bank zwrotów (Functions Bank)
+Świetny pomysł!;What a great idea | What a great idea!;8;99. Bank zwrotów (Functions Bank)
+Muszę to przemyśleć.;Let me think about it | Let me think about it.;8;99. Bank zwrotów (Functions Bank)
+Nie jestem pewien, czy mogę.;I'm not sure I can | I'm not sure I can.;8;99. Bank zwrotów (Functions Bank)
+Dam ci znać później.;I'll let you know later | I'll let you know later.;8;99. Bank zwrotów (Functions Bank)
+Niestety, nie mogę.;I'm sorry, but I can't | I'm sorry, but I can't.;8;99. Bank zwrotów (Functions Bank)
+Raczej nie dam rady.;I don't think I can make it | I don't think I can make it.;8;99. Bank zwrotów (Functions Bank)
+Mam inne plany.;I've got other plans | I've got other plans.;8;99. Bank zwrotów (Functions Bank)
+Nie, dziękuję.;No, thanks | No, thanks. | No, thank you | No, thank you.;8;99. Bank zwrotów (Functions Bank)
+Nie trzeba, dziękuję.;I'm fine, thanks | I'm fine, thanks. | I'm OK, thanks | I'm OK, thanks.;8;99. Bank zwrotów (Functions Bank)
+Przepraszam, nie mogę.;I'm sorry. I can't | I'm sorry. I can't.;8;99. Bank zwrotów (Functions Bank)
+Czy chciałbyś, żebym…?;Would you like … | Would you like …? | Would you like (me) (to) … | Would you like (me) (to) …?;8;99. Bank zwrotów (Functions Bank)
+Może bym…?;Can I | Shall I;8;99. Bank zwrotów (Functions Bank)
+Mogę…, jeśli chcesz.;I'll | if you like | if you want;8;99. Bank zwrotów (Functions Bank)
+A może by tak…?;How about | What about;8;99. Bank zwrotów (Functions Bank)
+Nie martw się – ja to zrobię!;Don't worry – I'll do it | Don't worry – I'll do it!;8;99. Bank zwrotów (Functions Bank)
+Tak, poproszę.;Yes, please | Yes, please.;8;99. Bank zwrotów (Functions Bank)
+Dzięki, to bardzo miłe z twojej strony.;Thanks – that's very kind of you | Thanks – that's very kind of you.;8;99. Bank zwrotów (Functions Bank)
+Byłoby świetnie/ miło/wspaniale.;That would be great | That would be great. | That would be nice | That would be nice. | That would be lovely | That would be lovely.;8;99. Bank zwrotów (Functions Bank)
+Świetny pomysł!;Great idea | Great idea!;8;99. Bank zwrotów (Functions Bank)
+Myślisz, że powinienem…?;Do you think I should … | Do you think I should …?;8;99. Bank zwrotów (Functions Bank)
+Co sugerujesz, żebym zrobił w sprawie…?;What do you suggest I should do about … | What do you suggest I should do about …?;8;99. Bank zwrotów (Functions Bank)
+Co powinienem zrobić w sprawie…?;What should I do about … | What should I do about …?;8;99. Bank zwrotów (Functions Bank)
+Co mi radzisz?;What's your advice | What's your advice?;8;99. Bank zwrotów (Functions Bank)
+Myślę, że powinieneś…;I think you should;8;99. Bank zwrotów (Functions Bank)
+Może powinieneś…;Perhaps you should;8;99. Bank zwrotów (Functions Bank)
+Na twoim miejscu bym…;If I were you, I would;8;99. Bank zwrotów (Functions Bank)
+Może dobrym pomysłem byłoby…;It might be a good idea to;8;99. Bank zwrotów (Functions Bank)
+Może byś…?;Why don't you … | Why don't you … ?;8;99. Bank zwrotów (Functions Bank)
+Tak, oczywiście.;Yes, of course | Yes, of course.;8;99. Bank zwrotów (Functions Bank)
+Śmiało.;Go right ahead | Go right ahead.;8;99. Bank zwrotów (Functions Bank)
+Tak, żaden problem.;Yes, no problem | Yes, no problem.;8;99. Bank zwrotów (Functions Bank)
+Oczywiście, nie mam nic przeciwko.;Of course I don't mind | Of course I don't mind.;8;99. Bank zwrotów (Functions Bank)
+Nie, przykro mi.;No, I'm sorry | No, I'm sorry.;8;99. Bank zwrotów (Functions Bank)
+Niestety, obawiam się, że nie możesz.;No, I'm afraid you can't | No, I'm afraid you can't.;8;99. Bank zwrotów (Functions Bank)
+Przykro mi, to niemożliwe.;Sorry, that's not possible | Sorry, that's not possible.;8;99. Bank zwrotów (Functions Bank)
+Czy mogę wyjść?;May I leave the room | May I leave the room?;8;99. Bank zwrotów (Functions Bank)
+Czy mogę zaprosić znajomego do nas na obiad?;Could I invite a friend over for lunch | Could I invite a friend over for lunch?;8;99. Bank zwrotów (Functions Bank)
+Mogę pożyczyć na chwilę twój telefon?;Can I borrow your phone for a second | Can I borrow your phone for a second?;8;99. Bank zwrotów (Functions Bank)
+Mogę tu usiąść?;Do you mind if I sit here | Do you mind if I sit here?;8;99. Bank zwrotów (Functions Bank)
+Natychmiast posprzątaj swój pokój!;Tidy your room now | Tidy your room now!;8;99. Bank zwrotów (Functions Bank)
+Nigdy więcej tego nie rób!;Don't do that again | Don't do that again! | Don't (ever) do that again | Don't (ever) do that again!;8;99. Bank zwrotów (Functions Bank)
+Rób, co mówię!;Do what I tell you | Do what I tell you!;8;99. Bank zwrotów (Functions Bank)
+Najpierw/W drugiej kolejności/Potem…;First | Firstly | Second | Secondly | Then;8;99. Bank zwrotów (Functions Bank)
+Upewnij się, że…;Make sure you;8;99. Bank zwrotów (Functions Bank)
+Nie zapomnij o…;Don't forget to;8;99. Bank zwrotów (Functions Bank)
+Bądź ostrożny!;Be careful | Be careful!;8;99. Bank zwrotów (Functions Bank)
+Uważaj!;Watch out | Watch out! | Look out | Look out! | Mind out | Mind out!;8;99. Bank zwrotów (Functions Bank)
+Nie dotykaj piłki!;Don't touch the ball | Don't touch the ball!;8;99. Bank zwrotów (Functions Bank)
+Nie wolno dotykać piłki.;You mustn't touch the ball | You mustn't touch the ball. | You must not touch the ball | You must not touch the ball.;8;99. Bank zwrotów (Functions Bank)
+… nie jest dozwolone / jest zabronione.;is not allowed | isn't allowed | is forbidden;8;99. Bank zwrotów (Functions Bank)
+… jest sprzeczne z prawem/zasadami.;is against the law | is against the rules;8;99. Bank zwrotów (Functions Bank)
+Czy możesz mi z/w tym pomóc?;Can you help me with this | Can you help me with this?;8;99. Bank zwrotów (Functions Bank)
+Czy mogę porozmawiać z lekarzem?;Could I speak to a doctor | Could I speak to a doctor?;8;99. Bank zwrotów (Functions Bank)
+Chciałbym umówić się na wizytę.;I'd like to make an appointment | I'd like to make an appointment.;8;99. Bank zwrotów (Functions Bank)
+Czy mogę dziś zostać w domu?;Would it be OK if I stayed at home today | Would it be OK if I stayed at home today?;8;99. Bank zwrotów (Functions Bank)
+Tak, oczywiście, mogę/możesz.;Yes, of course | Yes, of course.;8;99. Bank zwrotów (Functions Bank)
+Jasne!/Pewnie!;Sure | Sure!;8;99. Bank zwrotów (Functions Bank)
+Żaden problem.;No problem | No problem.;8;99. Bank zwrotów (Functions Bank)
+Obawiam się, że nie mogę.;I'm afraid I can't | I'm afraid I can't.;8;99. Bank zwrotów (Functions Bank)
+Obawiam się, że nie.;I'm afraid not | I'm afraid not.;8;99. Bank zwrotów (Functions Bank)
+Przykro mi, nie możesz.;I'm sorry, you can't | I'm sorry, you can't.;8;99. Bank zwrotów (Functions Bank)
+To nie jest możliwe.;That's not possible | That's not possible.;8;99. Bank zwrotów (Functions Bank)
+O nie! / Ojej!;Oh no | Oh no! | Oh dear | Oh dear!;8;99. Bank zwrotów (Functions Bank)
+To okropne!;This is awful | This is awful! | That is awful | That is awful! | This was awful | This was awful! | That was awful | That was awful!;8;99. Bank zwrotów (Functions Bank)
+Co za bałagan / strata czasu/pieniędzy!;What a mess | What a mess! | What a waste of time | What a waste of time! | What a waste of money | What a waste of money!;8;99. Bank zwrotów (Functions Bank)
+Jaka szkoda!;What a pity | What a pity. | What a shame | What a shame.;8;99. Bank zwrotów (Functions Bank)
+O! No, no!;Wow | Wow!;8;99. Bank zwrotów (Functions Bank)
+Jak wspaniale!;How lovely | How lovely!;8;99. Bank zwrotów (Functions Bank)
+Ależ wspaniały/fantastyczny/itp. telefon!;What a great phone | What a great phone! | What a fantastic phone | What a fantastic phone!;8;99. Bank zwrotów (Functions Bank)
+To fantastycznie/ wspaniale!;That's incredible | That's incredible! | That's amazing | That's amazing!;8;99. Bank zwrotów (Functions Bank)
+Co za miła/itp. niespodzianka!;What a nice surprise | What a nice surprise!;8;99. Bank zwrotów (Functions Bank)
+Mam/Miejmy nadzieję.;I hope so | I hope so. | Let's hope so | Let's hope so.;8;99. Bank zwrotów (Functions Bank)
+Jeśli szczęście dopisze, …;With any luck,;8;99. Bank zwrotów (Functions Bank)
+Miejmy nadzieję, że…;Let's hope that;8;99. Bank zwrotów (Functions Bank)
+Tak trzymaj!;Keep going | Keep going!;8;99. Bank zwrotów (Functions Bank)
+Dobra robota!;Well done | Well done!;8;99. Bank zwrotów (Functions Bank)
+Dasz radę!;You can do it | You can do it!;8;99. Bank zwrotów (Functions Bank)
+Świetnie ci idzie!;You're doing great | You're doing great! | You're doing well | You're doing well!;8;99. Bank zwrotów (Functions Bank)
+Być może wymyślą coś, co zastąpi Internet.;They may invent something to replace the Internet | They may invent something to replace the Internet.;8;99. Bank zwrotów (Functions Bank)
+Twój computer może (nie) mieć wirusa.;Your computer might have a virus | Your computer might have a virus. | Your computer might (not) have a virus | Your computer might (not) have a virus.;8;99. Bank zwrotów (Functions Bank)
+Paul może być teraz online.;Paul could be online now | Paul could be online now.;8;99. Bank zwrotów (Functions Bank)
+Jill nie odbiera telefonu. Musi być zajęta.;Jilly's not answering her phone. She must be busy | Jilly's not answering her phone. She must be busy.;8;99. Bank zwrotów (Functions Bank)
+To nie mogą być słuchawki Dave’a. Jego słuchawki są niebieskie.;These can't be Dave's headphones. His are blue | These can't be Dave's headphones. His are blue.;8;99. Bank zwrotów (Functions Bank)

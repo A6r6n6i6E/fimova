@@ -1,572 +1,1115 @@
-# FiMova, klasa 7 - Word List + Irregular Verbs, #English 2 (Jenny Dooley)
-# Polskie znaczenia czasownikow nieregularnych opracowano na potrzeby FiMova.
-
-pracownia plastyczna;art room;7;M1 | 01. School areas
-sala lekcyjna;classroom;7;M1 | 01. School areas
-pracownia komputerowa;computer lab;7;M1 | 01. School areas
-sala gimnastyczna;gym;7;M1 | 01. School areas
-gabinet dyrektora szkoły;headteacher's office;7;M1 | 01. School areas
-biblioteka;library;7;M1 | 01. School areas
-sala muzyczna;music room;7;M1 | 01. School areas
-gabinet pielęgniarki;nurse's office;7;M1 | 01. School areas
-plac zabaw;playground;7;M1 | 01. School areas
-korytarz szkolny;school corridor;7;M1 | 01. School areas
-pracownia przyrodnicza;science lab;7;M1 | 01. School areas
-pokój nauczycielski;staff room;7;M1 | 01. School areas
-zgadywać;guess;7;M1 | 01. School areas
-opuszczać, wychodzić;leave;7;M1 | 01. School areas
-zdejmować;take off;7;M1 | 01. School areas
-sprzątać, porządkować;tidy up;7;M1 | 01. School areas
-niezdrowy;unhealthy;7;M1 | 01. School areas
-sprzątać ze stołu;clear the table;7;M1 | 02. Chores
-kosić trawę;cut the grass;7;M1 | 02. Chores
-zmywać naczynia;do the washing-up;7;M1 | 02. Chores
-ścierać kurze z mebli;dust the furniture;7;M1 | 02. Chores
-prasować ubrania;iron the clothes;7;M1 | 02. Chores
-wkładać pranie do pralki;load the washing machine;7;M1 | 02. Chores
-ścielić łóżko;make my bed;7;M1 | 02. Chores
-myć podłogę mopem;mop the floor;7;M1 | 02. Chores
-nakrywać do stołu;set the table;7;M1 | 02. Chores
-sprzątać swój pokój;tidy my room;7;M1 | 02. Chores
-odkurzać dywany;vacuum the carpets;7;M1 | 02. Chores
-podlewać rośliny;water the plants;7;M1 | 02. Chores
-trudny;difficult;7;M1 | 02. Chores
-hałas;noise;7;M1 | 02. Chores
-po drodze;on the way;7;M1 | 02. Chores
-podnosić;pick up;7;M1 | 02. Chores
-cichy;quiet;7;M1 | 02. Chores
-broda;beard;7;M1 | 03. Appearance
-blond, jasnowłosy;blonde;7;M1 | 03. Appearance
-kręcony;curly;7;M1 | 03. Appearance
-jasny (np. o włosach);fair;7;M1 | 03. Appearance
-okulary;glasses;7;M1 | 03. Appearance
-długi;long;7;M1 | 03. Appearance
-wąsy;moustache;7;M1 | 03. Appearance
-krótki;short;7;M1 | 03. Appearance
-szczupły;slim;7;M1 | 03. Appearance
-prosty;straight;7;M1 | 03. Appearance
-wysoki;tall;7;M1 | 03. Appearance
-szczupły, chudy;thin;7;M1 | 03. Appearance
-falowany;wavy;7;M1 | 03. Appearance
-dobrze zbudowany;well-built;7;M1 | 03. Appearance
-nosić;carry;7;M1 | 03. Appearance
-każdy;each;7;M1 | 03. Appearance
-gen;gene;7;M1 | 03. Appearance
-informacja;information;7;M1 | 03. Appearance
-skóra;skin;7;M1 | 03. Appearance
-badminton;badminton;7;M1 | 04. Sports
-krykiet;cricket;7;M1 | 04. Sports
-golf;golf;7;M1 | 04. Sports
-hokej na lodzie;ice hockey;7;M1 | 04. Sports
-narciarstwo;skiing;7;M1 | 04. Sports
-pływanie;swimming;7;M1 | 04. Sports
-piłka;ball;7;M1 | 04. Sports
-kij sportowy (np. do krykieta);bat;7;M1 | 04. Sports
-kij golfowy;club;7;M1 | 04. Sports
-rękawice;gloves;7;M1 | 04. Sports
-gogle;goggles;7;M1 | 04. Sports
-kask;helmet;7;M1 | 04. Sports
-ochraniacz;pad;7;M1 | 04. Sports
-kijek narciarski;pole;7;M1 | 04. Sports
-krążek hokejowy;puck;7;M1 | 04. Sports
-rakieta (sportowa);racquet;7;M1 | 04. Sports
-lotka (do badmintona);shuttlecock;7;M1 | 04. Sports
-narta;ski;7;M1 | 04. Sports
-kij (np. hokejowy);stick;7;M1 | 04. Sports
-czepek pływacki;swimming cap;7;M1 | 04. Sports
-strój kąpielowy;swimsuit;7;M1 | 04. Sports
-zbierać;collect;7;M1 | 04. Sports
-ciemność;dark;7;M1 | 04. Sports
-trawa;grass;7;M1 | 04. Sports
-ziemia, grunt;ground;7;M1 | 04. Sports
-wzgórze;hill;7;M1 | 04. Sports
-sportowcy;sportspeople;7;M1 | 04. Sports
-wieś;village;7;M1 | 04. Sports
-odważny;brave;7;M1 | 05. Character
-ostrożny;careful;7;M1 | 05. Character
-miły, życzliwy;kind;7;M1 | 05. Character
-leniwy;lazy;7;M1 | 05. Character
-nieporządny;messy;7;M1 | 05. Character
-hałaśliwy;noisy;7;M1 | 05. Character
-cierpliwy;patient;7;M1 | 05. Character
-cichy, spokojny;quiet;7;M1 | 05. Character
-poważny;serious;7;M1 | 05. Character
-zgadzać się;agree;7;M1 | 05. Character
-znakomicie, świetnie;brilliantly;7;M1 | 05. Character
-działalność charytatywna;charity;7;M1 | 05. Character
-zbierać;collect;7;M1 | 05. Character
-głodny;hungry;7;M1 | 05. Character
-powód;reason;7;M1 | 05. Character
-kupować pamiątki;buy souvenirs;7;M2 | 06. Holiday activities I
-jeździć na rowerze;go cycling;7;M2 | 06. Holiday activities I
-wybrać się na wycieczkę łodzią;go on a boat trip;7;M2 | 06. Holiday activities I
-wybrać się na zwiedzanie;go on a tour;7;M2 | 06. Holiday activities I
-zwiedzać;go sightseeing;7;M2 | 06. Holiday activities I
-nurkować z rurką;go snorkelling;7;M2 | 06. Holiday activities I
-uprawiać windsurfing;go windsurfing;7;M2 | 06. Holiday activities I
-próbować lokalnych potraw;try local dishes;7;M2 | 06. Holiday activities I
-No dalej!, Daj spokój!;Oh, come on;7;M2 | 06. Holiday activities I
-dobrze się bawić;have a good time;7;M2 | 06. Holiday activities I
-tęsknić (za kimś), brakować;miss;7;M2 | 06. Holiday activities I
-część;part;7;M2 | 06. Holiday activities I
-właściwy, prawidłowy;right;7;M2 | 06. Holiday activities I
-wysyłać;send;7;M2 | 06. Holiday activities I
-budować zamek z piasku;build a sandcastle;7;M2 | 07. Holiday activities II
-puszczać latawiec;fly a kite;7;M2 | 07. Holiday activities II
-jeździć na łyżwach;go ice skating;7;M2 | 07. Holiday activities II
-pływać kajakiem;go kayaking;7;M2 | 07. Holiday activities II
-wybrać się w podróż samochodem;go on a road trip;7;M2 | 07. Holiday activities II
-jeździć na rolkach;go rollerblading;7;M2 | 07. Holiday activities II
-jeździć na snowboardzie;go snowboarding;7;M2 | 07. Holiday activities II
-jeździć na osiołku;ride a donkey;7;M2 | 07. Holiday activities II
-sam, samotny;alone;7;M2 | 07. Holiday activities II
-wierzyć w siebie;believe in myself;7;M2 | 07. Holiday activities II
-poddawać się;give up;7;M2 | 07. Holiday activities II
-przyroda;nature;7;M2 | 07. Holiday activities II
-szanować;respect;7;M2 | 07. Holiday activities II
-gwiazda;star;7;M2 | 07. Holiday activities II
-burza;storm;7;M2 | 07. Holiday activities II
-apteczka pierwszej pomocy;first aid kit;7;M2 | 08. Holiday equipment
-nóż;knife;7;M2 | 08. Holiday equipment
-zapalniczka;lighter;7;M2 | 08. Holiday equipment
-mapa;map;7;M2 | 08. Holiday equipment
-zapałka;match;7;M2 | 08. Holiday equipment
-lina;rope;7;M2 | 08. Holiday equipment
-latarka;torch;7;M2 | 08. Holiday equipment
-gwizdek;whistle;7;M2 | 08. Holiday equipment
-jagoda, owoc jagodowy;berry;7;M2 | 08. Holiday equipment
-ptak;bird;7;M2 | 08. Holiday equipment
-most;bridge;7;M2 | 08. Holiday equipment
-odkrywać, badać;explore;7;M2 | 08. Holiday equipment
-szukać;look for;7;M2 | 08. Holiday equipment
-zaginiony, brakujący;missing;7;M2 | 08. Holiday equipment
-uważać, zwracać uwagę;pay attention;7;M2 | 08. Holiday equipment
-uświadamiać sobie;realise;7;M2 | 08. Holiday equipment
-świecić;shine;7;M2 | 08. Holiday equipment
-prowadzić (pojazd);drive;7;M2 | 09. Transport verbs
-latać;fly;7;M2 | 09. Transport verbs
-wysiadać (z pojazdu);get off;7;M2 | 09. Transport verbs
-wsiadać (do pojazdu);get on;7;M2 | 09. Transport verbs
-wynajmować;hire;7;M2 | 09. Transport verbs
-lądować;land;7;M2 | 09. Transport verbs
-spóźnić się na (środek transportu);miss;7;M2 | 09. Transport verbs
-jeździć (np. na rowerze);ride;7;M2 | 09. Transport verbs
-wiosłować;row;7;M2 | 09. Transport verbs
-żeglować;sail;7;M2 | 09. Transport verbs
-jechać (pociągiem, taksówką itp.);take a train | take a taxi | take (a train/taxi, etc);7;M2 | 09. Transport verbs
-startować (o samolocie);take off;7;M2 | 09. Transport verbs
-rozbić się, zderzyć się;crash;7;M2 | 09. Transport verbs
-tworzyć;create;7;M2 | 09. Transport verbs
-poddawać się;give up;7;M2 | 09. Transport verbs
-wynaleźć;invent;7;M2 | 09. Transport verbs
-prowadzić firmę;run a business;7;M2 | 09. Transport verbs
-odnieść sukces;succeed;7;M2 | 09. Transport verbs
-zdezorientowany;confused;7;M2 | 10. Feelings
-przestraszony;frightened;7;M2 | 10. Feelings
-zadowolony;glad;7;M2 | 10. Feelings
-zazdrosny;jealous;7;M2 | 10. Feelings
-zadowolony, usatysfakcjonowany;pleased;7;M2 | 10. Feelings
-dumny;proud;7;M2 | 10. Feelings
-zrelaksowany;relaxed;7;M2 | 10. Feelings
-zdenerwowany, przygnębiony;upset;7;M2 | 10. Feelings
-złapać;catch;7;M2 | 10. Feelings
-błąd;mistake;7;M2 | 10. Feelings
-przeziębienie;a cold;7;M3 | 11. Illnesses
-kaszel;a cough;7;M3 | 11. Illnesses
-ból głowy;a headache;7;M3 | 11. Illnesses
-katar;a runny nose;7;M3 | 11. Illnesses
-ból gardła;a sore throat;7;M3 | 11. Illnesses
-ból brzucha;a stomach ache;7;M3 | 11. Illnesses
-gorączka;a temperature | fever | a fever;7;M3 | 11. Illnesses
-ból ucha;an earache;7;M3 | 11. Illnesses
-ból zęba;toothache;7;M3 | 11. Illnesses
-chory;ill;7;M3 | 11. Illnesses
-lekarstwo;medicine;7;M3 | 11. Illnesses
-poważny;serious;7;M3 | 11. Illnesses
-chory;sick;7;M3 | 11. Illnesses
-trzymać się z daleka;stay away;7;M3 | 11. Illnesses
-objawy;symptoms;7;M3 | 11. Illnesses
-uderzyć;bang;7;M3 | 12. Injuries
-złamać;break;7;M3 | 12. Injuries
-oparzyć;burn;7;M3 | 12. Injuries
-skaleczyć;cut;7;M3 | 12. Injuries
-skręcić (np. kostkę);sprain;7;M3 | 12. Injuries
-skręcić, wykręcić;twist;7;M3 | 12. Injuries
-kostka (u nogi);ankle;7;M3 | 12. Injuries
-palec (u ręki);finger;7;M3 | 12. Injuries
-dłoń;hand;7;M3 | 12. Injuries
-noga;leg;7;M3 | 12. Injuries
-nadgarstek;wrist;7;M3 | 12. Injuries
-wypadek;accident;7;M3 | 12. Injuries
-bandaż;bandage;7;M3 | 12. Injuries
-koncentrować się;concentrate;7;M3 | 12. Injuries
-dekoracje, ozdoby;decorations;7;M3 | 12. Injuries
-klej;glue;7;M3 | 12. Injuries
-wieszać;hang up;7;M3 | 12. Injuries
-głupi, niemądry;silly;7;M3 | 12. Injuries
-drabina rozstawna;stepladder;7;M3 | 12. Injuries
-zdejmować;take off;7;M3 | 12. Injuries
-myć zęby;brush your teeth;7;M3 | 13. Personal hygiene
-zakrywać usta;cover your mouth;7;M3 | 13. Personal hygiene
-wycierać ręce;dry your hands;7;M3 | 13. Personal hygiene
-utrzymywać skaleczenia w czystości;keep cuts clean;7;M3 | 13. Personal hygiene
-dzielić się rzeczami;share things;7;M3 | 13. Personal hygiene
-zostawać w domu;stay home;7;M3 | 13. Personal hygiene
-brać prysznic;take a shower;7;M3 | 13. Personal hygiene
-dotykać twarzy;touch your face;7;M3 | 13. Personal hygiene
-myć ręce;wash your hands;7;M3 | 13. Personal hygiene
-nosić czyste ubrania;wear clean clothes;7;M3 | 13. Personal hygiene
-bakterie;bacteria;7;M3 | 13. Personal hygiene
-szmatka, ściereczka;cloth;7;M3 | 13. Personal hygiene
-klamka;door handle;7;M3 | 13. Personal hygiene
-zarazek;germ;7;M3 | 13. Personal hygiene
-włącznik światła;light switch;7;M3 | 13. Personal hygiene
-przekazywać coś sobie nawzajem;pass (sth) around | pass something around;7;M3 | 13. Personal hygiene
-podnosić;pick up;7;M3 | 13. Personal hygiene
-malutki;tiny;7;M3 | 13. Personal hygiene
-wózek;trolley;7;M3 | 13. Personal hygiene
-wycierać;wipe;7;M3 | 13. Personal hygiene
-awokado;avocado;7;M3 | 14. Food
-borówki;blueberries;7;M3 | 14. Food
-brokuły;broccoli;7;M3 | 14. Food
-ugotowany;cooked;7;M3 | 14. Food
-świeży;fresh;7;M3 | 14. Food
-czosnek;garlic;7;M3 | 14. Food
-winogrona;grapes;7;M3 | 14. Food
-zielony groszek;green peas;7;M3 | 14. Food
-grillowany;grilled;7;M3 | 14. Food
-ananas;pineapple;7;M3 | 14. Food
-rodzynka;raisin;7;M3 | 14. Food
-surowy;raw;7;M3 | 14. Food
-łosoś;salmon;7;M3 | 14. Food
-krewetka;shrimp;7;M3 | 14. Food
-tuńczyk;tuna;7;M3 | 14. Food
-indyk;turkey;7;M3 | 14. Food
-arbuz;watermelon;7;M3 | 14. Food
-kąpiel;bath;7;M3 | 14. Food
-produkty mleczne;dairy products;7;M3 | 14. Food
-uszkadzać;damage;7;M3 | 14. Food
-ćwiczenia, aktywność fizyczna;exercise;7;M3 | 14. Food
-futro, sierść;fur;7;M3 | 14. Food
-paznokieć;nail;7;M3 | 14. Food
-wybielacz;bleach;7;M3 | 15. Accidents at home
-upuścić;drop;7;M3 | 15. Accidents at home
-spaść ze schodów;fall down (stairs) | fall down stairs;7;M3 | 15. Accidents at home
-spaść z drabiny;fall off (ladder) | fall off a ladder;7;M3 | 15. Accidents at home
-opuszczać, wychodzić;leave;7;M3 | 15. Accidents at home
-poślizgnąć się;slip;7;M3 | 15. Accidents at home
-wzniecić ogień;start a fire;7;M3 | 15. Accidents at home
-potknąć się o coś;trip over sth;7;M3 | 15. Accidents at home
-mokry;wet;7;M3 | 15. Accidents at home
-w zasięgu dziecka;within child's reach;7;M3 | 15. Accidents at home
-frytki;chips;7;M3 | 15. Accidents at home
-koc gaśniczy;fire blanket;7;M3 | 15. Accidents at home
-zgasnąć (o ogniu);go out (of fire) | go out;7;M3 | 15. Accidents at home
-chwycić;grab;7;M3 | 15. Accidents at home
-patelnia;pan;7;M3 | 15. Accidents at home
-bawełna;cotton;7;M4 | 16. Materials
-dżins, materiał dżinsowy;denim;7;M4 | 16. Materials
-skóra;leather;7;M4 | 16. Materials
-len;linen;7;M4 | 16. Materials
-nylon;nylon;7;M4 | 16. Materials
-plastik, tworzywo sztuczne;plastic;7;M4 | 16. Materials
-guma;rubber;7;M4 | 16. Materials
-jedwab;silk;7;M4 | 16. Materials
-aksamit;velvet;7;M4 | 16. Materials
-wełniany;woollen;7;M4 | 16. Materials
-pasek;belt;7;M4 | 16. Materials
-kurtka;jacket;7;M4 | 16. Materials
-krawat;tie;7;M4 | 16. Materials
-kalosze;wellies;7;M4 | 16. Materials
-sklep charytatywny;charity shop;7;M4 | 16. Materials
-działalność charytatywna;charity;7;M4 | 16. Materials
-przekazywać na cele charytatywne;donate;7;M4 | 16. Materials
-oddawać (za darmo);give away;7;M4 | 16. Materials
-używany, z drugiej ręki;second-hand;7;M4 | 16. Materials
-sprzedawać;sell;7;M4 | 16. Materials
-brzydki;ugly;7;M4 | 16. Materials
-zbudować kompostownik;build a compost bin;7;M4 | 17. Green activities
-wspólnie dojeżdżać samochodem;carpool;7;M4 | 17. Green activities
-przekazywać na cele charytatywne;donate;7;M4 | 17. Green activities
-zbierać śmieci;pick up (litter) | pick up litter;7;M4 | 17. Green activities
-poddawać recyklingowi;recycle;7;M4 | 17. Green activities
-wyłączać (światła, komputery itp.);switch off (lights/computers, etc) | switch off the lights;7;M4 | 17. Green activities
-używać własnych toreb na zakupy;use your own shopping bags;7;M4 | 17. Green activities
-jeździć na rowerze;cycle;7;M4 | 17. Green activities
-styl życia;lifestyle;7;M4 | 17. Green activities
-podnosić;lift;7;M4 | 17. Green activities
-północ;midnight;7;M4 | 17. Green activities
-obietnica;promise;7;M4 | 17. Green activities
-transport publiczny;public transport;7;M4 | 17. Green activities
-oszczędzać, ratować;save;7;M4 | 17. Green activities
-nakrętka od butelki;bottle top;7;M4 | 18. Recycling materials
-kartonowe pudełko;cardboard box;7;M4 | 18. Recycling materials
-pudełko po płatkach śniadaniowych;cereal box;7;M4 | 18. Recycling materials
-tacka na jedzenie;food tray;7;M4 | 18. Recycling materials
-szkło;glass;7;M4 | 18. Recycling materials
-słoik po dżemie;jam jar;7;M4 | 18. Recycling materials
-czasopismo;magazine;7;M4 | 18. Recycling materials
-metal;metal;7;M4 | 18. Recycling materials
-gazeta;newspaper;7;M4 | 18. Recycling materials
-puszka po farbie;paint tin;7;M4 | 18. Recycling materials
-papier;paper;7;M4 | 18. Recycling materials
-plastik;plastic;7;M4 | 18. Recycling materials
-puszka po napoju gazowanym;soda can;7;M4 | 18. Recycling materials
-wazon;vase;7;M4 | 18. Recycling materials
-kubeczek po jogurcie;yoghurt pot;7;M4 | 18. Recycling materials
-przeciętny;average;7;M4 | 18. Recycling materials
-kosz (na śmieci);bin;7;M4 | 18. Recycling materials
-ziemia, grunt;ground;7;M4 | 18. Recycling materials
-zanieczyszczenie;pollution;7;M4 | 18. Recycling materials
-produkt;product;7;M4 | 18. Recycling materials
-śmieci;rubbish;7;M4 | 18. Recycling materials
-rozkładać coś na części;take (sth) apart | take something apart;7;M4 | 18. Recycling materials
-wyrzucać;throw away;7;M4 | 18. Recycling materials
-zamieniać w;turn into;7;M4 | 18. Recycling materials
-goryl;gorilla;7;M4 | 19. Endangered animals
-łuskowiec;pangolin;7;M4 | 19. Endangered animals
-papuga żako;African grey parrot;7;M4 | 19. Endangered animals
-nosorożec;rhino;7;M4 | 19. Endangered animals
-żółw morski;sea turtle;7;M4 | 19. Endangered animals
-słoń afrykański;African elephant;7;M4 | 19. Endangered animals
-dziób;beak;7;M4 | 19. Endangered animals
-pazur;claw;7;M4 | 19. Endangered animals
-pióro;feather;7;M4 | 19. Endangered animals
-futro, sierść;fur;7;M4 | 19. Endangered animals
-kopyto;hoof;7;M4 | 19. Endangered animals
-róg;horn;7;M4 | 19. Endangered animals
-łapa;paw;7;M4 | 19. Endangered animals
-łuski;scales;7;M4 | 19. Endangered animals
-skorupa;shell;7;M4 | 19. Endangered animals
-trąba (słonia);trunk;7;M4 | 19. Endangered animals
-kieł;tusk;7;M4 | 19. Endangered animals
-wąsy (zwierzęcia);whiskers;7;M4 | 19. Endangered animals
-zagrożony wyginięciem;endangered;7;M4 | 19. Endangered animals
-samica, żeński;female;7;M4 | 19. Endangered animals
-sieć rybacka;fishing net;7;M4 | 19. Endangered animals
-polować;hunt;7;M4 | 19. Endangered animals
-myśliwy;hunter;7;M4 | 19. Endangered animals
-na wolności;in the wild;7;M4 | 19. Endangered animals
-kość słoniowa;ivory;7;M4 | 19. Endangered animals
-meduza;jellyfish;7;M4 | 19. Endangered animals
-biżuteria;jewellery;7;M4 | 19. Endangered animals
-zabijać;kill;7;M4 | 19. Endangered animals
-składać jaja;lay eggs;7;M4 | 19. Endangered animals
-dywanik;rug;7;M4 | 19. Endangered animals
-pułapka;trap;7;M4 | 19. Endangered animals
-szukać gniazd;look for nests;7;M4 | 20. Eco-friendly activities
-brać udział w sprzątaniu plaż;participate in beach clean-ups;7;M4 | 20. Eco-friendly activities
-patrolować plaże;patrol beaches;7;M4 | 20. Eco-friendly activities
-sadzić drzewa;plant trees;7;M4 | 20. Eco-friendly activities
-ratować zwierzęta;rescue animals;7;M4 | 20. Eco-friendly activities
-pracować na gospodarstwie ekologicznym;work on an organic farm;7;M4 | 20. Eco-friendly activities
-bambus;bamboo;7;M4 | 20. Eco-friendly activities
-rezerwować;book;7;M4 | 20. Eco-friendly activities
-chronić, oszczędzać;conserve;7;M4 | 20. Eco-friendly activities
-przyjazny środowisku;eco-friendly;7;M4 | 20. Eco-friendly activities
-blender;blender;7;M5 | 21. Appliances
-kuchenka;cooker;7;M5 | 21. Appliances
-zmywarka;dishwasher;7;M5 | 21. Appliances
-lodówka;fridge;7;M5 | 21. Appliances
-żelazko;iron;7;M5 | 21. Appliances
-czajnik;kettle;7;M5 | 21. Appliances
-kuchenka mikrofalowa;microwave;7;M5 | 21. Appliances
-mikser;mixer;7;M5 | 21. Appliances
-piekarnik;oven;7;M5 | 21. Appliances
-toster;toaster;7;M5 | 21. Appliances
-odkurzacz;vacuum cleaner;7;M5 | 21. Appliances
-pralka;washing machine;7;M5 | 21. Appliances
-piec;bake;7;M5 | 21. Appliances
-gotować (we wrzątku);boil;7;M5 | 21. Appliances
-gotować;cook;7;M5 | 21. Appliances
-podgrzewać;heat up;7;M5 | 21. Appliances
-prasować;iron;7;M5 | 21. Appliances
-utrzymywać jedzenie w chłodzie;keep (food cool) | keep food cool;7;M5 | 21. Appliances
-mieszać;mix;7;M5 | 21. Appliances
-opiekać chleb;toast (bread) | toast bread;7;M5 | 21. Appliances
-odkurzać;vacuum;7;M5 | 21. Appliances
-myć, prać;wash;7;M5 | 21. Appliances
-aplikacja;app;7;M5 | 21. Appliances
-kontrolować;control;7;M5 | 21. Appliances
-czekać, zaczekać;hold on;7;M5 | 21. Appliances
-włącznik światła;light switch;7;M5 | 21. Appliances
-punktualnie;on time;7;M5 | 21. Appliances
-włączać;switch on;7;M5 | 21. Appliances
-włączać;turn on;7;M5 | 21. Appliances
-budzik;alarm clock;7;M5 | 22. Gadgets
-aparat cyfrowy;digital camera;7;M5 | 22. Gadgets
-szczoteczka elektryczna;electric toothbrush;7;M5 | 22. Gadgets
-konsola do gier;games console;7;M5 | 22. Gadgets
-suszarka do włosów;hairdryer;7;M5 | 22. Gadgets
-odtwarzacz MP3;MP3 player;7;M5 | 22. Gadgets
-ładowarka do telefonu;phone charger;7;M5 | 22. Gadgets
-pilot (do urządzenia);remote control;7;M5 | 22. Gadgets
-wentylator kolumnowy;tower fan;7;M5 | 22. Gadgets
-kamera wideo;video camera;7;M5 | 22. Gadgets
-eksperyment;experiment;7;M5 | 22. Gadgets
-ucichnąć, zamilknąć;go silent;7;M5 | 22. Gadgets
-góra lodowa;iceberg;7;M5 | 22. Gadgets
-wynalazca;inventor;7;M5 | 22. Gadgets
-rozświetlić, zapalić się;light up;7;M5 | 22. Gadgets
-na pokładzie;on board;7;M5 | 22. Gadgets
-operator;operator;7;M5 | 22. Gadgets
-fala radiowa;radio wave;7;M5 | 22. Gadgets
-ratować;rescue;7;M5 | 22. Gadgets
-badania naukowe;research;7;M5 | 22. Gadgets
-szacunek;respect;7;M5 | 22. Gadgets
-sygnał;signal;7;M5 | 22. Gadgets
-tonąć;sink;7;M5 | 22. Gadgets
-dostarczać, zaopatrywać;supply;7;M5 | 22. Gadgets
-zewnętrzny dysk twardy;external hard drive;7;M5 | 23. Computer parts
-klawiatura;keyboard;7;M5 | 23. Computer parts
-mysz (komputerowa);mouse;7;M5 | 23. Computer parts
-drukarka;printer;7;M5 | 23. Computer parts
-router;router;7;M5 | 23. Computer parts
-ekran;screen;7;M5 | 23. Computer parts
-głośniki;speakers;7;M5 | 23. Computer parts
-obudowa komputera (wieża);tower;7;M5 | 23. Computer parts
-pamięć USB, pendrive;USB stick;7;M5 | 23. Computer parts
-kamerka internetowa;webcam;7;M5 | 23. Computer parts
-klikać na;click on;7;M5 | 23. Computer parts
-łączyć, podłączać;connect;7;M5 | 23. Computer parts
-trzymać;hold;7;M5 | 23. Computer parts
-drukować;print;7;M5 | 23. Computer parts
-zapisywać;save;7;M5 | 23. Computer parts
-pisać na klawiaturze;type;7;M5 | 23. Computer parts
-mózg;brain;7;M5 | 23. Computer parts
-ukazać się, wyjść;come out;7;M5 | 23. Computer parts
-oprócz, z wyjątkiem;except;7;M5 | 23. Computer parts
-dane wejściowe;input;7;M5 | 23. Computer parts
-pamięć;memory;7;M5 | 23. Computer parts
-dane wyjściowe;output;7;M5 | 23. Computer parts
-naciskać;press;7;M5 | 23. Computer parts
-przetwarzać;process;7;M5 | 23. Computer parts
-programista;programmer;7;M5 | 23. Computer parts
-przechowywać;store;7;M5 | 23. Computer parts
-drukarka 3D;3D printer;7;M5 | 24. Hi-tech gadgets in classrooms
-słuchawki;headphones;7;M5 | 24. Hi-tech gadgets in classrooms
-tablica interaktywna;IWB;7;M5 | 24. Hi-tech gadgets in classrooms
-kserokopiarka;photocopier;7;M5 | 24. Hi-tech gadgets in classrooms
-projektor;projector;7;M5 | 24. Hi-tech gadgets in classrooms
-skaner;scanner;7;M5 | 24. Hi-tech gadgets in classrooms
-tablet;tablet;7;M5 | 24. Hi-tech gadgets in classrooms
-gogle do rzeczywistości wirtualnej;virtual reality headset;7;M5 | 24. Hi-tech gadgets in classrooms
-ocena szkolna;grade;7;M5 | 24. Hi-tech gadgets in classrooms
-przygotowywać;prepare;7;M5 | 24. Hi-tech gadgets in classrooms
-pchać, naciskać;push;7;M5 | 24. Hi-tech gadgets in classrooms
-rysik;stylus;7;M5 | 24. Hi-tech gadgets in classrooms
-wózek;trolley;7;M5 | 24. Hi-tech gadgets in classrooms
-astronauta;astronaut;7;M5 | 25. Jobs
-budowniczy, pracownik budowlany;builder;7;M5 | 25. Jobs
-biznesmen / bizneswoman;businessman | businesswoman;7;M5 | 25. Jobs
-programista komputerowy;computer programmer;7;M5 | 25. Jobs
-strażak;firefighter;7;M5 | 25. Jobs
-dziennikarz;journalist;7;M5 | 25. Jobs
-hydraulik;plumber;7;M5 | 25. Jobs
-sekretarz, sekretarka;secretary;7;M5 | 25. Jobs
-kelner / kelnerka;waiter | waitress;7;M5 | 25. Jobs
-youtuber, twórca internetowy;YouTuber;7;M5 | 25. Jobs
-odbierać telefon;answer (phone) | answer the phone;7;M5 | 25. Jobs
-budować;build;7;M5 | 25. Jobs
-tworzyć;create;7;M5 | 25. Jobs
-dowiadywać się, odkrywać;find out;7;M5 | 25. Jobs
-naprawiać;fix;7;M5 | 25. Jobs
-gasić (ogień);put out;7;M5 | 25. Jobs
-prowadzić firmę;run (a company) | run a company;7;M5 | 25. Jobs
-obsługiwać, podawać;serve;7;M5 | 25. Jobs
-przesyłać do internetu;upload;7;M5 | 25. Jobs
-pracować;work;7;M5 | 25. Jobs
-pisać;write;7;M5 | 25. Jobs
-gra przygodowa;adventure game;7;M5 | 25. Jobs
-uroczy;cute;7;M5 | 25. Jobs
-szminka;lipstick;7;M5 | 25. Jobs
-główny bohater;main character;7;M5 | 25. Jobs
-pilot;pilot;7;M5 | 25. Jobs
-umiejętność;skill;7;M5 | 25. Jobs
-uczestniczyć w koncercie;attend a concert;7;M6 | 26. Festival activities
-tańczyć do muzyki tradycyjnej;dance to traditional music;7;M6 | 26. Festival activities
-malować sobie twarz;paint your face;7;M6 | 26. Festival activities
-występować na scenie;perform on stage;7;M6 | 26. Festival activities
-odpalać fajerwerki;let off fireworks;7;M6 | 26. Festival activities
-brać udział w konkursach;take part in competitions;7;M6 | 26. Festival activities
-oglądać paradę uliczną;watch a street parade;7;M6 | 26. Festival activities
-nosić tradycyjne stroje;wear traditional costumes;7;M6 | 26. Festival activities
-zakwaterowanie;accommodation;7;M6 | 26. Festival activities
-sztuki piękne;arts;7;M6 | 26. Festival activities
-zespół muzyczny;band;7;M6 | 26. Festival activities
-rezerwować;book;7;M6 | 26. Festival activities
-kultura;culture;7;M6 | 26. Festival activities
-daleko;far away;7;M6 | 26. Festival activities
-w internecie;online;7;M6 | 26. Festival activities
-organizować;organise;7;M6 | 26. Festival activities
-występować;perform;7;M6 | 26. Festival activities
-odbywać się;take place;7;M6 | 26. Festival activities
-namiot;tent;7;M6 | 26. Festival activities
-bilet;ticket;7;M6 | 26. Festival activities
-film akcji;action film;7;M6 | 27. Types of films
-film przygodowy;adventure film;7;M6 | 27. Types of films
-film animowany;animated film;7;M6 | 27. Types of films
-komedia;comedy;7;M6 | 27. Types of films
-film fantasy;fantasy film;7;M6 | 27. Types of films
-horror;horror film;7;M6 | 27. Types of films
-film science fiction;science-fiction film;7;M6 | 27. Types of films
-thriller;thriller;7;M6 | 27. Types of films
-western;western;7;M6 | 27. Types of films
-reżyserować;direct;7;M6 | 27. Types of films
-zakończenie;ending;7;M6 | 27. Types of films
-olbrzym;giant;7;M6 | 27. Types of films
-polecać;recommend;7;M6 | 27. Types of films
-całkowita kontrola;total control;7;M6 | 27. Types of films
-wiolonczela;cello;7;M6 | 28. Musical instruments
-instrument dęty blaszany;brass instrument;7;M6 | 28. Musical instruments
-perkusja;drums;7;M6 | 28. Musical instruments
-gitara elektryczna;electric guitar;7;M6 | 28. Musical instruments
-flet;flute;7;M6 | 28. Musical instruments
-pianino, fortepian;piano;7;M6 | 28. Musical instruments
-instrument perkusyjny;percussion instrument;7;M6 | 28. Musical instruments
-saksofon;saxophone;7;M6 | 28. Musical instruments
-instrument strunowy;string instrument;7;M6 | 28. Musical instruments
-trąbka;trumpet;7;M6 | 28. Musical instruments
-skrzypce;violin;7;M6 | 28. Musical instruments
-instrument dęty drewniany;woodwind instrument;7;M6 | 28. Musical instruments
-tło;background;7;M6 | 28. Musical instruments
-przerażający, upiorny;creepy;7;M6 | 28. Musical instruments
-być pełnym (czegoś);be full of;7;M6 | 28. Musical instruments
-scena (w filmie);scene;7;M6 | 28. Musical instruments
-styl;style;7;M6 | 28. Musical instruments
-melodia;tune;7;M6 | 28. Musical instruments
-włamanie;burglary;7;M6 | 29. Minor crimes
-kradzież samochodu;car theft;7;M6 | 29. Minor crimes
-przejeżdżanie na czerwonym świetle;going through a red light;7;M6 | 29. Minor crimes
-rabunek;robbery;7;M6 | 29. Minor crimes
-kradzież sklepowa;shoplifting;7;M6 | 29. Minor crimes
-przekraczanie dozwolonej prędkości;speeding;7;M6 | 29. Minor crimes
-wskazówka, poszlaka;clue;7;M6 | 29. Minor crimes
-przestępstwo;crime;7;M6 | 29. Minor crimes
-dekorować;decorate;7;M6 | 29. Minor crimes
-gwiazda filmowa;film star;7;M6 | 29. Minor crimes
-zgadywać;guess;7;M6 | 29. Minor crimes
-zaproszenie;invitation;7;M6 | 29. Minor crimes
-Oscar (nagroda filmowa);Oscar;7;M6 | 29. Minor crimes
-nagroda;prize;7;M6 | 29. Minor crimes
-rozwiązywać;solve;7;M6 | 29. Minor crimes
-kraść;steal;7;M6 | 29. Minor crimes
-temat, motyw przewodni;theme;7;M6 | 29. Minor crimes
-kreskówka, film animowany;cartoon;7;M6 | 30. TV Shows
-program kulinarny;cookery show;7;M6 | 30. TV Shows
-film dokumentalny;documentary;7;M6 | 30. TV Shows
-teleturniej;quiz show;7;M6 | 30. TV Shows
-program typu reality show;reality show;7;M6 | 30. TV Shows
-serial komediowy;sitcom;7;M6 | 30. TV Shows
-program sportowy;sports programme;7;M6 | 30. TV Shows
-wiadomości;the news;7;M6 | 30. TV Shows
-grać (rolę), występować;act;7;M6 | 30. TV Shows
-być opartym na;be based on;7;M6 | 30. TV Shows
-ścigać;chase;7;M6 | 30. TV Shows
-okropny;horrible;7;M6 | 30. TV Shows
-królestwo;kingdom;7;M6 | 30. TV Shows
-książę;prince;7;M6 | 30. TV Shows
-opowieść, bajka;tale;7;M6 | 30. TV Shows
-nastolatek w wieku około 10–12 lat;tween;7;M6 | 30. TV Shows
-nieszczęśliwy, pechowy;unfortunate;7;M6 | 30. TV Shows
-rozwiązać, rozpracować;work out;7;M6 | 30. TV Shows
+# FiMova 1.5 - KLASA 7 - Repetytorium Osmoklasisty, czesc 1
+# Zrodlo: Repetytorium_Osmoklasisty_cz1_Wordlists_functions_bank.pdf
+# Zestaw: Unit 1-8 + FUNCTIONS BANK (odrebny ostatni rozdzial).
+# Zawartosc: caly Word List i 150 zwrotow z Functions Bank; bez stron z poradami do pisania i tabelami gramatycznymi.
+# Polskie tlumaczenia ze zrodla. W odpowiedziach slow z ukośnikami rozpisano naturalne warianty pisowni.
+# Format: polski;angielski | wariant;klasa;rozdzial
+# Kodowanie: UTF-8. 4 pola oddzielone srednikiem.
+panna młoda;bride;7;01. Człowiek
+zaręczyć się/pobrać się;get engaged | get married;7;01. Człowiek
+iść na bal maturalny;go to your school prom;7;01. Człowiek
+pan młody;groom;7;01. Człowiek
+parapetówka;housewarming party;7;01. Człowiek
+prezent pożegnalny;leaving present;7;01. Człowiek
+przeprowadzać się;move house;7;01. Człowiek
+wprowadzać się/wyprowadzać się;move in | move out;7;01. Człowiek
+zdać/oblać egzamin na prawo jazdy;pass a driving test | fail a driving test;7;01. Człowiek
+przyjęcie;reception;7;01. Człowiek
+przejść na emeryturę;retire;7;01. Człowiek
+założyć rodzinę;start a family;7;01. Człowiek
+zacząć nową pracę/szkołę;start a new job | start a new school;7;01. Człowiek
+podejść do egzaminu na prawo jazdy;take a driving test;7;01. Człowiek
+rozpakować;unpack;7;01. Człowiek
+nosić sukienkę/garnitur;wear a dress | wear a suit;7;01. Człowiek
+ślub;wedding;7;01. Człowiek
+Gratuluję zdobycia prawa jazdy!;Congratulations on getting your licence | Congratulations on getting your licence!;7;01. Człowiek
+Bawcie się dobrze!;Enjoy yourselves | Enjoy yourselves!;7;01. Człowiek
+Trzymam kciuki!;Fingers crossed | Fingers crossed!;7;01. Człowiek
+Powodzenia w nowej pracy!;Good luck in your new career | Good luck in your new career!;7;01. Człowiek
+Mam nadzieję, że będziecie bardzo szczęśliwi.;I hope you'll both be very happy | I hope you'll both be very happy.;7;01. Człowiek
+Wkrótce zdobędziesz nowych przyjaciół.;You'll make new friends soon | You'll make new friends soon.;7;01. Człowiek
+naszywka;badge | sew-on badge;7;01. Człowiek
+kolorowa chusta;bandana;7;01. Człowiek
+pasek;belt;7;01. Człowiek
+marynarka;blazer;7;01. Człowiek
+bluzka;blouse;7;01. Człowiek
+płaszcz;coat;7;01. Człowiek
+sukienka;dress;7;01. Człowiek
+kolczyki;earrings;7;01. Człowiek
+okulary;glasses;7;01. Człowiek
+torebka;handbag;7;01. Człowiek
+kapelusz;hat;7;01. Człowiek
+bluza z kapturem;hoodie;7;01. Człowiek
+kurtka (skórzana);jacket | leather jacket;7;01. Człowiek
+sweter;jumper | pullover | sweater;7;01. Człowiek
+gumka do włosów;ponytail holder;7;01. Człowiek
+krótkie spodenki;shorts;7;01. Człowiek
+koszula (w kratę);shirt | checked shirt;7;01. Człowiek
+spódnica;skirt;7;01. Człowiek
+(długie) rękawy;sleeves | long sleeves;7;01. Człowiek
+garnitur;suit;7;01. Człowiek
+bluza;sweatshirt;7;01. Człowiek
+strój kąpielowy;swimsuit;7;01. Człowiek
+krawat;tie;7;01. Człowiek
+rajstopy;tights;7;01. Człowiek
+dres;tracksuit;7;01. Człowiek
+mundur, mundurek szkolny;uniform;7;01. Człowiek
+data urodzenia;date of birth | DOB;7;01. Człowiek
+nazwisko;family name | surname;7;01. Człowiek
+pierwsze imię;first name;7;01. Człowiek
+drugie imię;middle name;7;01. Człowiek
+narodowość;nationality;7;01. Człowiek
+pseudonim, imię używane;nickname | preferred name;7;01. Człowiek
+miejsce urodzenia;place of birth;7;01. Człowiek
+plecak;backpack;7;01. Człowiek
+bransoletka;bracelet;7;01. Człowiek
+dziennik, pamiętnik;diary | journal;7;01. Człowiek
+słuchawki;headphones;7;01. Człowiek
+naszyjnik;necklace;7;01. Człowiek
+pierścionek;ring;7;01. Człowiek
+portfel;wallet;7;01. Człowiek
+zegarek;watch;7;01. Człowiek
+bransoletka silikonowa;wristband;7;01. Człowiek
+broda;beard;7;01. Człowiek
+cera, karnacja;complexion;7;01. Człowiek
+kręcone (włosy);curly;7;01. Człowiek
+ciemny;dark;7;01. Człowiek
+jasny;fair;7;01. Człowiek
+piegi;freckles;7;01. Człowiek
+grzywka;fringe;7;01. Człowiek
+rudy;ginger;7;01. Człowiek
+atrakcyjny, przystojny;good-looking;7;01. Człowiek
+przystojny;handsome;7;01. Człowiek
+wzrost;height;7;01. Człowiek
+wąsy;moustache;7;01. Człowiek
+kucyk;ponytail;7;01. Człowiek
+ładny;pretty;7;01. Człowiek
+skóra;skin;7;01. Człowiek
+szczupły;slim;7;01. Człowiek
+wysoki;tall;7;01. Człowiek
+zmarszczki;wrinkles;7;01. Człowiek
+apodyktyczny, władczy;bossy;7;01. Człowiek
+odważny;brave;7;01. Człowiek
+radosny;cheerful;7;01. Człowiek
+bystry, zdolny;clever;7;01. Człowiek
+pewny siebie;confident;7;01. Człowiek
+przyjacielski;friendly;7;01. Człowiek
+hojny, szczodry;generous;7;01. Człowiek
+łagodny;gentle;7;01. Człowiek
+miły, uprzejmy;kind;7;01. Człowiek
+leniwy;lazy;7;01. Człowiek
+uroczy, czarujący;lovely;7;01. Człowiek
+cierpliwy;patient;7;01. Człowiek
+punktualny;punctual;7;01. Człowiek
+cichy, spokojny;quiet;7;01. Człowiek
+rzetelny;reliable;7;01. Człowiek
+poważny;serious;7;01. Człowiek
+słodki;sweet;7;01. Człowiek
+zaniepokojony;anxious;7;01. Człowiek
+zawstydzony;ashamed;7;01. Człowiek
+zmartwiony;concerned;7;01. Człowiek
+ciekawski;curious;7;01. Człowiek
+zachwycony;delighted;7;01. Człowiek
+rozczarowany;disappointed;7;01. Człowiek
+zadowolony;glad;7;01. Człowiek
+winny;guilty;7;01. Człowiek
+nerwowy;nervous;7;01. Człowiek
+zadowolony, usatysfakcjonowany;satisfied;7;01. Człowiek
+fobia społeczna;social anxiety;7;01. Człowiek
+zmęczony;tired;7;01. Człowiek
+nieswój;uncomfortable;7;01. Człowiek
+zbierać pocztówki;collect postcards;7;01. Człowiek
+rysować;draw;7;01. Człowiek
+robić filmy wideo;make videos;7;01. Człowiek
+grać w szachy/w gry komputerowe;play chess | play computer games;7;01. Człowiek
+grać na instrumencie;play a musical instrument;7;01. Człowiek
+robić zdjęcia;take photos;7;01. Człowiek
+korzystać z serwisów społecznościowych;use social networks;7;01. Człowiek
+wyjazd językowy;exchange trip;7;01. Człowiek
+kwestowanie, zbieranie funduszy;fundraising;7;01. Człowiek
+oprogramowanie;software;7;01. Człowiek
+stołówka dla bezdomnych;soup kitchen;7;01. Człowiek
+ochotnik;volunteer;7;01. Człowiek
+warsztaty;workshop;7;01. Człowiek
+zakłopotany, zażenowany;embarrassed;7;01. Człowiek
+podekscytowany;excited;7;01. Człowiek
+przestraszony;frightened;7;01. Człowiek
+zazdrosny;jealous;7;01. Człowiek
+dumny;proud;7;01. Człowiek
+zrelaksowany;relaxed;7;01. Człowiek
+pokłócić się (z kimś);fall out | fall out with;7;01. Człowiek
+być (z kimś) w dobrych/złych stosunkach;get on well with | get on badly with;7;01. Człowiek
+spotykać się (z kimś), iść na randkę;go out | go out with;7;01. Człowiek
+spędzać czas, przebywać;hang out;7;01. Człowiek
+pogodzić się;make up;7;01. Człowiek
+spotykać się (z kimś);meet up | meet up with;7;01. Człowiek
+rozstać się, zerwać;split up;7;01. Człowiek
+mieszkanie;apartment;7;02. Miejsce zamieszkania
+dom parterowy;bungalow;7;02. Miejsce zamieszkania
+przyczepa kempingowa;caravan;7;02. Miejsce zamieszkania
+uroczy/urokliwy;charming;7;02. Miejsce zamieszkania
+domek wiejski;cottage;7;02. Miejsce zamieszkania
+ciemny;dark;7;02. Miejsce zamieszkania
+dom wolnostojący;detached house;7;02. Miejsce zamieszkania
+drogi, kosztowny;expensive;7;02. Miejsce zamieszkania
+mieszkanie;flat;7;02. Miejsce zamieszkania
+ogromny;huge;7;02. Miejsce zamieszkania
+dom mobilny dom na kółkach, stawiany często na działkach czy kempingach;mobile home;7;02. Miejsce zamieszkania
+nowoczesny;modern;7;02. Miejsce zamieszkania
+dom szeregowy, segment;terraced house;7;02. Miejsce zamieszkania
+mały, malutki;tiny;7;02. Miejsce zamieszkania
+brzydki;ugly;7;02. Miejsce zamieszkania
+w:;in;7;02. Miejsce zamieszkania
+starym/ nowym/dużym bloku;an old block of flats | a new block of flats | a big block of flats;7;02. Miejsce zamieszkania
+ładnej dzielnicy miasta;a nice part of town;7;02. Miejsce zamieszkania
+centrum miasta;the centre of the town | the centre of the city;7;02. Miejsce zamieszkania
+na wsi;the country | the countryside;7;02. Miejsce zamieszkania
+górach/lesie;the mountains | the woods;7;02. Miejsce zamieszkania
+daleko od/blisko:;far from | near;7;02. Miejsce zamieszkania
+parku/lasu;a park | a forest;7;02. Miejsce zamieszkania
+morza/rzeki;the sea | a river;7;02. Miejsce zamieszkania
+sklepów/szkoły;the shops | my school;7;02. Miejsce zamieszkania
+na:;on;7;02. Miejsce zamieszkania
+wyspie;an island;7;02. Miejsce zamieszkania
+obrzeżach, skraju miasta;the edge of town;7;02. Miejsce zamieszkania
+parterze/ najwyższym piętrze/pierwszym piętrze;the ground floor | the top floor | the first floor;7;02. Miejsce zamieszkania
+w otoczeniu:;surrounded by;7;02. Miejsce zamieszkania
+pól/domów/drzew;fields | houses | trees;7;02. Miejsce zamieszkania
+z;with;7;02. Miejsce zamieszkania
+dużym/małym/ ogromnym ogrodem;a big garden | a small garden | a huge garden;7;02. Miejsce zamieszkania
+wspaniałym widokiem;a great view;7;02. Miejsce zamieszkania
+wieloma pokojami;loads of rooms;7;02. Miejsce zamieszkania
+wieloma sąsiadami;lots of neighbours;7;02. Miejsce zamieszkania
+dużą ilością miejsca w środku/na zewnątrz;plenty of space inside | plenty of space outside;7;02. Miejsce zamieszkania
+grill;barbecue;7;02. Miejsce zamieszkania
+kawiarnia;café;7;02. Miejsce zamieszkania
+pojemnik na śmieci;dustbin;7;02. Miejsce zamieszkania
+garaż;garage;7;02. Miejsce zamieszkania
+ogród;garden;7;02. Miejsce zamieszkania
+żywopłot;hedge;7;02. Miejsce zamieszkania
+trawnik;lawn;7;02. Miejsce zamieszkania
+roślina;plant;7;02. Miejsce zamieszkania
+plac zabaw;playground;7;02. Miejsce zamieszkania
+basen;swimming pool;7;02. Miejsce zamieszkania
+fotel;armchair;7;02. Miejsce zamieszkania
+balkon;balcony;7;02. Miejsce zamieszkania
+piwnica;basement;7;02. Miejsce zamieszkania
+umywalka;basin;7;02. Miejsce zamieszkania
+wanna;bath;7;02. Miejsce zamieszkania
+łazienka;bathroom;7;02. Miejsce zamieszkania
+sypialnia;bedroom;7;02. Miejsce zamieszkania
+koc;blanket;7;02. Miejsce zamieszkania
+regał na książki;bookcase;7;02. Miejsce zamieszkania
+łóżko piętrowe;bunk bed;7;02. Miejsce zamieszkania
+sufit;ceiling;7;02. Miejsce zamieszkania
+piwnica pomieszczenie do przechowywania;cellar;7;02. Miejsce zamieszkania
+krzesło;chair;7;02. Miejsce zamieszkania
+komoda;chest of drawers;7;02. Miejsce zamieszkania
+garderoba, szatnia;cloakroom;7;02. Miejsce zamieszkania
+stolik kawowy;coffee table;7;02. Miejsce zamieszkania
+korytarz;corridor;7;02. Miejsce zamieszkania
+szafka kuchenna;cupboard;7;02. Miejsce zamieszkania
+zasłony;curtains;7;02. Miejsce zamieszkania
+poduszki ozdobne;cushions;7;02. Miejsce zamieszkania
+krzesło z jadalni;dining chair;7;02. Miejsce zamieszkania
+jadalnia;dining room;7;02. Miejsce zamieszkania
+stół w jadalni;dining table;7;02. Miejsce zamieszkania
+hol wejściowy, przedpokój;entrance hall;7;02. Miejsce zamieszkania
+kominek;fireplace;7;02. Miejsce zamieszkania
+parter;ground floor;7;02. Miejsce zamieszkania
+kuchnia;kitchen;7;02. Miejsce zamieszkania
+salon;living room | lounge;7;02. Miejsce zamieszkania
+lustro;mirror;7;02. Miejsce zamieszkania
+gabinet, biuro;office;7;02. Miejsce zamieszkania
+poduszka;pillow;7;02. Miejsce zamieszkania
+plakat;poster;7;02. Miejsce zamieszkania
+półka;shelf;7;02. Miejsce zamieszkania
+prysznic;shower;7;02. Miejsce zamieszkania
+kredens;sideboard;7;02. Miejsce zamieszkania
+zlew;sink;7;02. Miejsce zamieszkania
+sofa, kanapa;sofa;7;02. Miejsce zamieszkania
+dodatkowa sypialnia, pokój dla gości;spare bedroom;7;02. Miejsce zamieszkania
+stołek;stool;7;02. Miejsce zamieszkania
+toaleta;toilet;7;02. Miejsce zamieszkania
+szafa;wardrobe;7;02. Miejsce zamieszkania
+budzik;alarm clock;7;02. Miejsce zamieszkania
+centralne ogrzewanie;central heating;7;02. Miejsce zamieszkania
+kuchenka;cooker;7;02. Miejsce zamieszkania
+odtwarzacz DVD;DVD player;7;02. Miejsce zamieszkania
+zamrażarka;freezer;7;02. Miejsce zamieszkania
+lodówka;fridge;7;02. Miejsce zamieszkania
+grzejnik;heater;7;02. Miejsce zamieszkania
+suszarka do włosów;hairdryer;7;02. Miejsce zamieszkania
+żelazko;iron;7;02. Miejsce zamieszkania
+czajnik;kettle;7;02. Miejsce zamieszkania
+kino domowe;home cinema;7;02. Miejsce zamieszkania
+kuchenka mikrofalowa;microwave;7;02. Miejsce zamieszkania
+piekarnik;oven;7;02. Miejsce zamieszkania
+nagłośnienie;sound system;7;02. Miejsce zamieszkania
+pralka;washing machine;7;02. Miejsce zamieszkania
+sprzątać łazienkę;clean the bathroom;7;02. Miejsce zamieszkania
+posiłek;cook a meal;7;02. Miejsce zamieszkania
+wykonywać prace w ogrodzie;do the gardening;7;02. Miejsce zamieszkania
+prasować;do the ironing;7;02. Miejsce zamieszkania
+prać, robić pranie;do the laundry | do the washing;7;02. Miejsce zamieszkania
+zmywać naczynia;do the washing up;7;02. Miejsce zamieszkania
+pomagać przygotowywać posiłek;help prepare a meal;7;02. Miejsce zamieszkania
+nakrywać do stołu;lay the table | set the table;7;02. Miejsce zamieszkania
+załadować zmywarkę;load the dishwasher;7;02. Miejsce zamieszkania
+słać łóżko;make your bed;7;02. Miejsce zamieszkania
+wynosić śmieci;take the rubbish out;7;02. Miejsce zamieszkania
+sprzątać pokój;tidy your room;7;02. Miejsce zamieszkania
+zmywać naczynia;wash the dishes;7;02. Miejsce zamieszkania
+podlewać rośliny;water the plants;7;02. Miejsce zamieszkania
+meblować;furnish;7;02. Miejsce zamieszkania
+zmienić wystrój;redecorate;7;02. Miejsce zamieszkania
+odnowić, remontować;renovate;7;02. Miejsce zamieszkania
+wynajmować;rent;7;02. Miejsce zamieszkania
+sprzedać;sell;7;02. Miejsce zamieszkania
+dzielić pokój z;share a room with;7;02. Miejsce zamieszkania
+wygodne zakwaterowanie;comfortable accommodation;7;02. Miejsce zamieszkania
+bajka;fairy tale;7;02. Miejsce zamieszkania
+sklep meblowy;furniture shop;7;02. Miejsce zamieszkania
+butla gazowa;gas bottle;7;02. Miejsce zamieszkania
+wielki obszar powierzchnia;huge area;7;02. Miejsce zamieszkania
+sygnał telefonu;phone signal;7;02. Miejsce zamieszkania
+spać w namiocie;sleep in a tent;7;02. Miejsce zamieszkania
+lampy solarne;solar lights;7;02. Miejsce zamieszkania
+zatrzymać się w hotelu;stay in a hotel;7;02. Miejsce zamieszkania
+drzwi do sypialni;bedroom door;7;02. Miejsce zamieszkania
+zapięcie rowerowe;bike lock;7;02. Miejsce zamieszkania
+klucze do samochodu;car keys;7;02. Miejsce zamieszkania
+włącznik światła;light switch;7;02. Miejsce zamieszkania
+ramka obrazu;picture frame;7;02. Miejsce zamieszkania
+kosz na śmieci;rubbish bin;7;02. Miejsce zamieszkania
+pudło na zabawki;toy box;7;02. Miejsce zamieszkania
+kalkulator;calculator;7;03. Edukacja
+gumka;eraser | rubber;7;03. Edukacja
+flamaster;felt-tip pen;7;03. Edukacja
+teczka;folder;7;03. Edukacja
+długopis żelowy;gel pen;7;03. Edukacja
+klej;glue;7;03. Edukacja
+zakreślacz;highlighter;7;03. Edukacja
+spinacz;paper clip;7;03. Edukacja
+piórnik;pencil case;7;03. Edukacja
+temperówka;pencil sharpener;7;03. Edukacja
+linijka;ruler;7;03. Edukacja
+nożyczki;scissors | a pair of scissors;7;03. Edukacja
+zszywacz;stapler;7;03. Edukacja
+taśma klejąca;tape;7;03. Edukacja
+stołówka;cafeteria | canteen;7;03. Edukacja
+korytarz;corridor;7;03. Edukacja
+siłownia;gym;7;03. Edukacja
+biblioteka;library;7;03. Edukacja
+plac zabaw;playground;7;03. Edukacja
+laboratorium;science lab;7;03. Edukacja
+plastyka;art;7;03. Edukacja
+biologia;biology;7;03. Edukacja
+chemia;chemistry;7;03. Edukacja
+wiedza o społeczeństwie, edukacja obywatelska (przedmiot przygotowujący uczniów do aktywnej roli obywatela w społeczeństwie, obejmuje zagadnienia m.in. z zakresu prawa, ekonomii, praw człowieka, systemów politycznych);citizenship;7;03. Edukacja
+informatyka;computing;7;03. Edukacja
+technika (przedmiot dotyczący projektowania i tworzenia różnych produktów);design and technology;7;03. Edukacja
+zajęcia teatralne;drama;7;03. Edukacja
+język angielski;English;7;03. Edukacja
+język francuski;French;7;03. Edukacja
+geografia;geography;7;03. Edukacja
+historia;history;7;03. Edukacja
+literatura;literature;7;03. Edukacja
+matematyka;maths;7;03. Edukacja
+języki obce nowożytne;modern foreign languages | MFL;7;03. Edukacja
+muzyka;music;7;03. Edukacja
+wychowanie fizyczne;physical education | PE;7;03. Edukacja
+fizyka;physics;7;03. Edukacja
+przyroda, przedmioty ścisłe;science;7;03. Edukacja
+plan lekcji;timetable;7;03. Edukacja
+przerwa;break;7;03. Edukacja
+świadectwo ukończenia kursu lub zdania egzaminu;certificate;7;03. Edukacja
+kolega z klasy;classmate;7;03. Edukacja
+kurs;course;7;03. Edukacja
+odrabiać pracę domową;do homework;7;03. Edukacja
+kształcić uczniów;educate students;7;03. Edukacja
+pisanie wypracowań;essay writing;7;03. Edukacja
+nie zdać, oblać (np. egzamin);fail;7;03. Edukacja
+godzina wychowawcza;form time;7;03. Edukacja
+wychowawca;form tutor;7;03. Edukacja
+charakter pisma;handwriting;7;03. Edukacja
+zadania domowe;homework assignments;7;03. Edukacja
+uczyć się języka angielskiego/ niemieckiego;learn English | learn German;7;03. Edukacja
+lekcja;lesson;7;03. Edukacja
+ocena;mark;7;03. Edukacja
+robienie notatek;note taking;7;03. Edukacja
+poszukiwanie informacji w Internecie;online research;7;03. Edukacja
+zdać;pass;7;03. Edukacja
+projekt;project;7;03. Edukacja
+praca nad projektem;project work;7;03. Edukacja
+uczeń;pupil;7;03. Edukacja
+czytać;read;7;03. Edukacja
+powtarzać do egzaminu;revise for an exam;7;03. Edukacja
+rozmawiać, dyskutować w klasie;speak in class;7;03. Edukacja
+uczyć się o II wojnie światowej;study the Second World War;7;03. Edukacja
+osiągnąć sukces;succeed;7;03. Edukacja
+podejść do testów/egzaminów;take tests | take exams;7;03. Edukacja
+uczyć;teach;7;03. Edukacja
+semestr;term;7;03. Edukacja
+test, sprawdzian;test;7;03. Edukacja
+trenować;train;7;03. Edukacja
+trener;trainer;7;03. Edukacja
+korzystać ze słownika (lub innych źródeł);using a dictionary | using other reference books;7;03. Edukacja
+w klasie VIII;in Year 8;7;03. Edukacja
+dogonić, nadrobić;catch up with;7;03. Edukacja
+odstawać, zostawać w tyle;fall behind;7;03. Edukacja
+dowiedzieć się;find out;7;03. Edukacja
+oddać (coś), wręczyć;hand in;7;03. Edukacja
+zanotować;note down;7;03. Edukacja
+zadanie;assignment;7;03. Edukacja
+zajęcia pozalekcyjne;extra-curricular activities;7;03. Edukacja
+odpoczynek, czas wolny;leisure;7;03. Edukacja
+rekreacja, odpoczynek;recreation;7;03. Edukacja
+relaks;relax;7;03. Edukacja
+zadanie;task;7;03. Edukacja
+zajęcia plastyczne;arts and crafts;7;03. Edukacja
+szachy;chess club;7;03. Edukacja
+gry komputerowe;computer games;7;03. Edukacja
+gotowanie;cookery;7;03. Edukacja
+taniec;dance class;7;03. Edukacja
+piłka nożna;football;7;03. Edukacja
+grafika komputerowa;graphic design;7;03. Edukacja
+wspinaczka na ściance;indoor wall climbing;7;03. Edukacja
+klub pływacki;swim club;7;03. Edukacja
+klarnet;clarinet;7;03. Edukacja
+perkusja;drums;7;03. Edukacja
+flet;flute;7;03. Edukacja
+gitara;guitar;7;03. Edukacja
+pianino;piano;7;03. Edukacja
+skrzypce;violin;7;03. Edukacja
+szykować się, przygotowywać się;get ready;7;03. Edukacja
+wyglądać brzydko;look ugly;7;03. Edukacja
+zarabiać pieniądze;make money;7;03. Edukacja
+podejmować decyzję;make a decision | take a decision;7;03. Edukacja
+wydawać pieniądze;spend money;7;03. Edukacja
+zainteresować się (czymś);take an interest;7;03. Edukacja
+nosić mundurek szkolny;wear a school uniform;7;03. Edukacja
+być gotowym (na coś);be ready for;7;03. Edukacja
+być zmartwionym czymś;be upset about;7;03. Edukacja
+być znudzonym czymś;be bored with | get bored with;7;03. Edukacja
+należeć do;belong to;7;03. Edukacja
+pożyczać od;borrow from;7;03. Edukacja
+nie zgadzać się z;disagree with;7;03. Edukacja
+przygotowywać się do;prepare for;7;03. Edukacja
+powtarzać do (np. egzaminu);revise for;7;03. Edukacja
+księgowy/księgowa;accountant;7;04. Praca
+aktor/ aktorka;actor | actress;7;04. Praca
+kierowca karetki;ambulance driver;7;04. Praca
+pracownik banku;bank clerk;7;04. Praca
+kierowca autobusu;bus driver;7;04. Praca
+operator filmowy;cameraman | camerawoman;7;04. Praca
+szef kuchni;chef;7;04. Praca
+programista;computer programmer;7;04. Praca
+kucharz;cook;7;04. Praca
+tancerz;dancer;7;04. Praca
+dentysta;dentist;7;04. Praca
+lekarz;doctor;7;04. Praca
+instruktor jazdy/narciarski;driving instructor | skiing instructor;7;04. Praca
+służby ratownicze;emergency services;7;04. Praca
+inżynier;engineer;7;04. Praca
+rozrywka i media;entertainment & media;7;04. Praca
+pracownik fabryki;factory worker;7;04. Praca
+strażak;fireman | firefighter;7;04. Praca
+steward/ stewardesa;flight attendant;7;04. Praca
+sektor hotelarski i gastronomiczny;food & hospitality;7;04. Praca
+fryzjer;hairdresser;7;04. Praca
+dziennikarz;journalist;7;04. Praca
+sędzia;judge;7;04. Praca
+prawo;law;7;04. Praca
+prawnik;lawyer;7;04. Praca
+kierowca ciężarówki;lorry driver;7;04. Praca
+menadżer;manager;7;04. Praca
+mechanik;mechanic;7;04. Praca
+model;model;7;04. Praca
+pielęgniarz;nurse;7;04. Praca
+ratownik medyczny;paramedic;7;04. Praca
+policjant;police officer;7;04. Praca
+profesor;professor;7;04. Praca
+przedstawiciel handlowy;sales rep | sales representative;7;04. Praca
+naukowiec;scientist;7;04. Praca
+sekretarz;secretary;7;04. Praca
+sprzedawca w sklepie;shop assistant;7;04. Praca
+projektant oprogramowania;software designer;7;04. Praca
+taksówkarz;taxi driver;7;04. Praca
+nauczyciel;teacher;7;04. Praca
+technik;technician;7;04. Praca
+sektor usług;service sector | the service sector;7;04. Praca
+agent biura podróży;travel agent;7;04. Praca
+prezenter telewizyjny;TV presenter;7;04. Praca
+kelner/ kelnerka;waiter | waitress;7;04. Praca
+rachunek bankowy;bank account;7;04. Praca
+nudny;boring;7;04. Praca
+stanowiący wyzwanie, wymagający;challenging;7;04. Praca
+niebezpieczny;dangerous;7;04. Praca
+ekscytujący;exciting;7;04. Praca
+mieć dużą odpowiedzialność;have a lot of responsibility;7;04. Praca
+opiekować się kimś;look after sb;7;04. Praca
+ryzykowny;risky;7;04. Praca
+satysfakcjonujący;satisfying;7;04. Praca
+obsługiwać klientów;serve customers;7;04. Praca
+stymulujący, motywujący;stimulating;7;04. Praca
+dobrze płatny/źle płatny;well-paid | poorly-paid;7;04. Praca
+pracować w pomieszczeniu/na zewnątrz;work indoors | work outdoors;7;04. Praca
+ubiegać się o pracę;apply for a job;7;04. Praca
+być bezrobotnym;be unemployed;7;04. Praca
+być dobrze opłacanym;be well paid;7;04. Praca
+awansować;be promoted | get promoted;7;04. Praca
+koledzy z pracy, współpracownicy;colleagues;7;04. Praca
+(dobre) umiejętności komunikacyjne;communication skills | good communication skills;7;04. Praca
+dojeżdżać do pracy;commute;7;04. Praca
+zarabiać pieniądze/otrzymywać pensję;earn money | earn a salary;7;04. Praca
+znaleźć pracę;find work;7;04. Praca
+lider, przywódca;leader;7;04. Praca
+cechy osobiste;personal qualities;7;04. Praca
+niezawodny, solidny;reliable;7;04. Praca
+mocne strony;strengths;7;04. Praca
+stresujący;stressful;7;04. Praca
+pracować za granicą;work abroad;7;04. Praca
+doświadczenie zawodowe;work experience;7;04. Praca
+pracować w pełnym wymiarze/w niepełnym wymiarze;work full-time | work part-time;7;04. Praca
+pracować w nadgodzinach/po godzinach;work overtime;7;04. Praca
+godziny pracy;working hours;7;04. Praca
+opieka nad dzieckiem;babysitting;7;04. Praca
+mycie samochodu;car washing;7;04. Praca
+wyprowadzanie psa;dog walking;7;04. Praca
+pakowanie prezentów;gift wrapping;7;04. Praca
+pakowanie zakupów przy kasie;grocery bagging;7;04. Praca
+rozdawać ulotki;hand out leaflets;7;04. Praca
+roznoszenie prasy;newspapers delivery;7;04. Praca
+czesanie zwierzęcia;pet grooming;7;04. Praca
+opiekowanie się zwierzęciem w czasie nieobecności właściciela;pet sitting;7;04. Praca
+umieć gospodarować pieniędzmi;be responsible with money;7;04. Praca
+spędzać czas z (kimś);hang out with;7;04. Praca
+mieć zdecydowane poglądy (na temat);have strong views | have strong views on;7;04. Praca
+organizować swój czas;organise your time;7;04. Praca
+wykonywać pracę;do a job;7;04. Praca
+mieć/otrzymać szansę zrobienia (czegoś);have the chance | get the chance | have the chance to do | get the chance to do;7;04. Praca
+tajemniczy klient (osoba podszywająca się pod klienta w celu sprawdzenia, jak zachowują się sprzedawcy);mystery shopper;7;04. Praca
+zdumiony/zdumiewający;amazed | amazing;7;04. Praca
+znudzony/ nudny;bored | boring;7;04. Praca
+w obliczu wyzwania/stanowiący wyzwanie;challenged | challenging;7;04. Praca
+rozczarowany/rozczarowujący;disappointed | disappointing;7;04. Praca
+podekscytowny/ekscytujący;excited | exciting;7;04. Praca
+wyczerpany/wyczerpujący;exhausted | exhausting;7;04. Praca
+zadowolony/przyjemny;pleased | pleasing;7;04. Praca
+zmęczony/ męczący;tired | tiring;7;04. Praca
+brat;brother;7;05. Życie prywatne
+szwagier;brother-in-law;7;05. Życie prywatne
+kuzyn;cousin;7;05. Życie prywatne
+córka;daughter;7;05. Życie prywatne
+ojciec, tata;father;7;05. Życie prywatne
+teść;father-in-law;7;05. Życie prywatne
+wnuki;grandchildren;7;05. Życie prywatne
+wnuczka;granddaughter;7;05. Życie prywatne
+dziadek;grandfather;7;05. Życie prywatne
+babcia;grandmother;7;05. Życie prywatne
+dziadkowie (babcia i dziadek);grandparents;7;05. Życie prywatne
+wnuk;grandson;7;05. Życie prywatne
+pradziadek;great-grandfather;7;05. Życie prywatne
+prababcia;great-grandmother;7;05. Życie prywatne
+siostra przyrodnia/brat przyrodni (rodzeństwo, które ma wspólnego tylko jednego rodzica;half-sister | half-brother;7;05. Życie prywatne
+mąż;husband;7;05. Życie prywatne
+matka, mama;mother;7;05. Życie prywatne
+teściowa;mother-in-law;7;05. Życie prywatne
+bratanek, siostrzeniec;nephew;7;05. Życie prywatne
+bratanica, siostrzenica;niece;7;05. Życie prywatne
+rodzice;parents;7;05. Życie prywatne
+siostra;sister;7;05. Życie prywatne
+szwagierka, bratowa;sister-in-law;7;05. Życie prywatne
+syn;son;7;05. Życie prywatne
+macocha/ojczym;step-mother | step-father;7;05. Życie prywatne
+siostra przyrodnia/brat przyrodni (dzieci macochy lub ojczyma);step-sister | step-brother;7;05. Życie prywatne
+żona;wife;7;05. Życie prywatne
+adoptowany;adopted;7;05. Życie prywatne
+rozwiedziony;divorced;7;05. Życie prywatne
+małżeństwo;marriage;7;05. Życie prywatne
+ślub;wedding;7;05. Życie prywatne
+znajomy;acquaintance;7;05. Życie prywatne
+najlepszy przyjaciel/kolega, kumpel;best friend | mate;7;05. Życie prywatne
+chłopak (z którym jest się w związku)/ dziewczyna (z którą jest się w związku);boyfriend | girlfriend;7;05. Życie prywatne
+kolega z klasy;classmate;7;05. Życie prywatne
+kolega z pracy, współpracownik;colleague;7;05. Życie prywatne
+narzeczony/ narzeczona;fiancé | fiancée;7;05. Życie prywatne
+współlokator;flatmate | housemate;7;05. Życie prywatne
+sąsiad;neighbour;7;05. Życie prywatne
+przepraszać;apologise;7;05. Życie prywatne
+wybaczać;forgive;7;05. Życie prywatne
+zdarzyć się;happen;7;05. Życie prywatne
+ranić czyjeś uczucia;hurt someone's feelings;7;05. Życie prywatne
+wynagrodzić coś komuś;make it up to someone;7;05. Życie prywatne
+nie przejmować się (czymś);not mind;7;05. Życie prywatne
+nie zamierzać (czegoś), nie mieć czegoś na myśli;not mean it;7;05. Życie prywatne
+problem, kłopot;problem;7;05. Życie prywatne
+szczotkować włosy/myć zęby;brush hair | brush teeth;7;05. Życie prywatne
+złapać, zdążyć na autobus;catch the bus;7;05. Życie prywatne
+karmić psa;feed the dog;7;05. Życie prywatne
+ubierać się;get dressed;7;05. Życie prywatne
+iść do pracy;go to work;7;05. Życie prywatne
+jeść śniadanie;have breakfast;7;05. Życie prywatne
+brać/wziąć prysznic;have a shower | take a shower;7;05. Życie prywatne
+wyjść z domu;leave the house;7;05. Życie prywatne
+dzwonić;ring;7;05. Życie prywatne
+zabrać psa na spacer;take the dog for a walk;7;05. Życie prywatne
+pojechać autobusem;take a bus;7;05. Życie prywatne
+obudzić się;wake up;7;05. Życie prywatne
+myć ręce/twarz;wash your hands | wash your face;7;05. Życie prywatne
+korzystać z mediów społecznościowych;check social media;7;05. Życie prywatne
+słuchać muzyki;listen to music;7;05. Życie prywatne
+grać w gry wideo;play video games;7;05. Życie prywatne
+czytać;read;7;05. Życie prywatne
+jazda na deskorolce;skateboarding;7;05. Życie prywatne
+oglądać telewizję;watch TV;7;05. Życie prywatne
+Lubię/Uwielbiam…;I enjoy | I like | I love;7;05. Życie prywatne
+Jestem wielkim fanem/ wielką fanką…;I'm a big fan of;7;05. Życie prywatne
+Interesuję się…;I'm interested in;7;05. Życie prywatne
+Pasjonuję się…;I'm into;7;05. Życie prywatne
+Uwielbiam…;I'm keen on;7;05. Życie prywatne
+Moim ulubionym zajęciem jest…;My favourite thing is;7;05. Życie prywatne
+Moje hobby to…;My hobbies are;7;05. Życie prywatne
+drugi dzień świąt Bożego Narodzenia, nazwa tego dnia wiąże się z rozdawaniem prezentów zapakowanych w pudełka (ang. box).;Boxing Day;7;05. Życie prywatne
+karnawał;Carnival;7;05. Życie prywatne
+Święto Konstytucji;Constitution Day;7;05. Życie prywatne
+Wielki Piątek;Good Friday;7;05. Życie prywatne
+Halloween;Halloween;7;05. Życie prywatne
+Dzień Matki;Mother's Day;7;05. Życie prywatne
+Walentynki, Dzień Świętego Walentego;Valentine's Day | Saint Valentine's Day;7;05. Życie prywatne
+obchodzić;celebrate;7;05. Życie prywatne
+przebierać się;dress up;7;05. Życie prywatne
+jeść ciasto/specjalne dania;eat cake | eat special dishes;7;05. Życie prywatne
+wygłosić przemowę;give a speech;7;05. Życie prywatne
+dawać karty/prezenty;give cards | give presents;7;05. Życie prywatne
+iść do kościoła;go to church;7;05. Życie prywatne
+jeść obiad z rodziną;have a family dinner;7;05. Życie prywatne
+uczestniczyć w paradzie;have a parade;7;05. Życie prywatne
+nosić przebrania/maski;wear costumes | wear masks;7;05. Życie prywatne
+Która jest godzina?;What time is it | What time is it?;7;05. Życie prywatne
+Która godzina?;What's the time | What's the time?;7;05. Życie prywatne
+Czy masz zegarek?/ Czy wiesz, która godzina?;Do you have the time | Do you have the time?;7;05. Życie prywatne
+Czy masz zegarek?/ Czy wiesz, która godzina?;Have you got the time | Have you got the time?;7;05. Życie prywatne
+Jest dokładnie…;It's exactly;7;05. Życie prywatne
+Jest pięć po/ dwadzieścia po siódmej/wpół do ósmej.;It's five past seven | It's five past seven. | It's twenty past seven | It's twenty past seven. | It's half past seven | It's half past seven.;7;05. Życie prywatne
+Jest za dziesięć/kwadrans/dwadzieścia pięć trzecia.;It's ten to three | It's ten to three. | It's quarter to three | It's quarter to three. | It's twenty-five to three | It's twenty-five to three.;7;05. Życie prywatne
+Jest godzina 17:15/10:30/11:00.;It's five fifteen | It's five fifteen. | It's ten thirty | It's ten thirty. | It's eleven o'clock | It's eleven o'clock.;7;05. Życie prywatne
+Jest pierwsza w nocy/ trzecia po południu.;It's one am | It's one am. | It's three pm | It's three pm.;7;05. Życie prywatne
+Jest północ.;It's midnight | It's midnight.;7;05. Życie prywatne
+Jest południe.;It's noon | It's noon. | It's midday | It's midday.;7;05. Życie prywatne
+Jest trzecia rano/po południu/w nocy.;It's three in the morning | It's three in the morning. | It's three in the afternoon | It's three in the afternoon. | It's three in the evening | It's three in the evening.;7;05. Życie prywatne
+Jest prawie…;It's almost | It's nearly | It's about;7;05. Życie prywatne
+coroczny;annual;7;05. Życie prywatne
+szwedzki stół (bufet, przyjęcie na stojąco);buffet;7;05. Życie prywatne
+spotkać się;get together;7;05. Życie prywatne
+wyprzedaż;sale;7;05. Życie prywatne
+stylowy;stylish;7;05. Życie prywatne
+rezerwować;book;7;05. Życie prywatne
+chłodny;chilly;7;05. Życie prywatne
+przygotowywać się;get ready;7;05. Życie prywatne
+zgadywać;guess;7;05. Życie prywatne
+odebrać kogoś;pick someone up;7;05. Życie prywatne
+wołowina;beef;7;06. Żywienie
+herbatniki, kruche ciastka;biscuits;7;06. Żywienie
+chleb;bread;7;06. Żywienie
+brokuł, brokuły;broccoli;7;06. Żywienie
+kapusta;cabbage;7;06. Żywienie
+ciastka;cakes;7;06. Żywienie
+ser;cheese;7;06. Żywienie
+kurczak;chicken;7;06. Żywienie
+tabliczka czekolady;chocolate bar;7;06. Żywienie
+kawa;coffee;7;06. Żywienie
+cola;cola;7;06. Żywienie
+chipsy;crisps;7;06. Żywienie
+ogórek;cucumber;7;06. Żywienie
+nabiał;dairy products;7;06. Żywienie
+napoje;drinks;7;06. Żywienie
+ryba;fish;7;06. Żywienie
+owoc;fruit;7;06. Żywienie
+winogrona;grapes;7;06. Żywienie
+zielona / czerwona papryka;green pepper | red pepper;7;06. Żywienie
+szynka;ham;7;06. Żywienie
+sok;juice;7;06. Żywienie
+sałata;lettuce;7;06. Żywienie
+mleko;milk;7;06. Żywienie
+grzyby;mushrooms;7;06. Żywienie
+orzechy;nuts;7;06. Żywienie
+olej/oliwa;oil;7;06. Żywienie
+cebula;onion;7;06. Żywienie
+makaron;pasta;7;06. Żywienie
+wieprzowina;pork;7;06. Żywienie
+ziemniak;potato;7;06. Żywienie
+ryż;rice;7;06. Żywienie
+bułka;roll;7;06. Żywienie
+łosoś;salmon;7;06. Żywienie
+sól;salt;7;06. Żywienie
+kanapka;sandwich;7;06. Żywienie
+kiełbaska;sausage;7;06. Żywienie
+owoce morza;seafood;7;06. Żywienie
+przekąski;snacks;7;06. Żywienie
+przyprawy;spices;7;06. Żywienie
+szpinak;spinach;7;06. Żywienie
+truskawka;strawberry;7;06. Żywienie
+słodycze;sweets;7;06. Żywienie
+herbata;tea;7;06. Żywienie
+pomidor;tomato;7;06. Żywienie
+tuńczyk;tuna;7;06. Żywienie
+indyk;turkey;7;06. Żywienie
+warzywo;vegetable;7;06. Żywienie
+jogurt;yoghurt;7;06. Żywienie
+deska do krojenia;board | chopping board;7;06. Żywienie
+miska, salaterka;bowl;7;06. Żywienie
+puszka;can;7;06. Żywienie
+filiżanka;cup;7;06. Żywienie
+widelec;fork;7;06. Żywienie
+patelnia;frying pan;7;06. Żywienie
+nóż;knife;7;06. Żywienie
+garnek/rondel;pan | pot;7;06. Żywienie
+talerz;plate;7;06. Żywienie
+otwieracz do konserw;tin opener;7;06. Żywienie
+dodawać;add;7;06. Żywienie
+kroić;cut;7;06. Żywienie
+smażyć;fry;7;06. Żywienie
+grillować;grill;7;06. Żywienie
+podgrzewać;heat up;7;06. Żywienie
+obierać;peel;7;06. Żywienie
+przepis;recipe;7;06. Żywienie
+ciąć na plastry;slice;7;06. Żywienie
+smarować;spread;7;06. Żywienie
+gorzki;bitter;7;06. Żywienie
+słony;salty;7;06. Żywienie
+słony (wytrawny);savoury;7;06. Żywienie
+kwaśny;sour;7;06. Żywienie
+pikantny;spicy;7;06. Żywienie
+słodki;sweet;7;06. Żywienie
+być gotowym do złożenia zamówienia;be ready to order;7;06. Żywienie
+rezerwować stolik;book a table;7;06. Żywienie
+(szkolna) stołówka;canteen | school canteen;7;06. Żywienie
+szef kuchni;chef;7;06. Żywienie
+klient;customer;7;06. Żywienie
+smacznego;enjoy the meal;7;06. Żywienie
+wejść do restauracji i usiąść;enter the restaurant and sit down;7;06. Żywienie
+zostawić napiwek;leave a tip;7;06. Żywienie
+przeglądąć menu;look at the menu;7;06. Żywienie
+menadżer;manager;7;06. Żywienie
+zamówić posiłek;order a meal;7;06. Żywienie
+zamówić deser;order dessert;7;06. Żywienie
+zapłacić rachunek;pay the bill;7;06. Żywienie
+przeczytać recenzję restauracji;read a restaurant review;7;06. Żywienie
+bar kanapkowy;sandwich bar;7;06. Żywienie
+specjalności kuchni;special | specials;7;06. Żywienie
+stolik dla dwóch osób;table for two;7;06. Żywienie
+wegański;vegan;7;06. Żywienie
+wegetariański;vegetarian;7;06. Żywienie
+kelner/ kelnerka;waiter | waitress;7;06. Żywienie
+bankiet, przyjęcie;banquet;7;06. Żywienie
+grill, przyjęcie w ogrodzie;barbecue;7;06. Żywienie
+jeść poza domem;eat out;7;06. Żywienie
+podejmować, przyjmować gości;entertain guests;7;06. Żywienie
+piknik;picnic;7;06. Żywienie
+jeść pomiędzy posiłkami, przekąsić;snack | snack between meals;7;06. Żywienie
+za granicą;abroad;7;06. Żywienie
+pomocnik szefa kuchni;assistant chef;7;06. Żywienie
+technika gotowania;cooking technique;7;06. Żywienie
+nagroda kulinarna;culinary award;7;06. Żywienie
+wspaniały, zachwycający;delightful;7;06. Żywienie
+zmywarka;dishwasher;7;06. Żywienie
+przekazywać (komuś młodszemu);hand down;7;06. Żywienie
+właściciel;owner;7;06. Żywienie
+opłacać się;pay off;7;06. Żywienie
+być gotowym do jedzenia;be ready to eat;7;06. Żywienie
+napełnić koszyk;fill your basket;7;06. Żywienie
+wyjść zjeść coś poza domem;go out to eat;7;06. Żywienie
+urządzić piknik;have a picnic;7;06. Żywienie
+zjeść tost;have toast;7;06. Żywienie
+siedzieć na zewnątrz;sit outside;7;06. Żywienie
+przestrzegać diety;stick to a diet;7;06. Żywienie
+kipieć, wykipieć;boil over;7;06. Żywienie
+siekać, krajać, szatkować;chop up;7;06. Żywienie
+ograniczać (coś);cut down | cut down on;7;06. Żywienie
+zjadać wszystko;eat up;7;06. Żywienie
+podgrzewać;warm up;7;06. Żywienie
+piekarnia;bakery;7;06. Żywienie
+być na ścisłej diecie;be on a strict diet;7;06. Żywienie
+weglowodany;carbohydrates;7;06. Żywienie
+cienki naleśnik (francuski);crepe;7;06. Żywienie
+dieta niskowęglowodanowa;low-carb diet;7;06. Żywienie
+majonez;mayonnaise;7;06. Żywienie
+pomyłka;mix-up;7;06. Żywienie
+białko, proteina;protein;7;06. Żywienie
+piekarnia;baker's;7;07. Zakupy i usługi
+księgarnia;bookshop;7;07. Zakupy i usługi
+sklep mięsny;butcher's;7;07. Zakupy i usługi
+apteka, drogeria;chemist's;7;07. Zakupy i usługi
+sklep odzieżowy;clothes shop;7;07. Zakupy i usługi
+sklep komputerowy/z grami;computer store | gaming store;7;07. Zakupy i usługi
+dom towarowy;department store;7;07. Zakupy i usługi
+sklep elektroniczny;electronics store;7;07. Zakupy i usługi
+sklep owocowo-warzywny, warzywniak;greengrocer's;7;07. Zakupy i usługi
+kiosk;newsagent's;7;07. Zakupy i usługi
+sklep zoologiczny;pet shop;7;07. Zakupy i usługi
+sklep obuwniczy;shoe shop;7;07. Zakupy i usługi
+sklep sportowy;sports shop;7;07. Zakupy i usługi
+bazarek;street market;7;07. Zakupy i usługi
+supermarket;supermarket;7;07. Zakupy i usługi
+okazja;bargain;7;07. Zakupy i usługi
+kupować coś używanego;buy sth second-hand;7;07. Zakupy i usługi
+prezent;gift;7;07. Zakupy i usługi
+artykuł, sztuka;item | item of clothing;7;07. Zakupy i usługi
+zbyt drogi;overpriced;7;07. Zakupy i usługi
+kieszonkowe;pocket money;7;07. Zakupy i usługi
+oszczędzać pieniądze;save money;7;07. Zakupy i usługi
+rozglądać się;shop around;7;07. Zakupy i usługi
+wydawać pieniądze na coś;spend money | spend money on;7;07. Zakupy i usługi
+oglądanie wystaw sklepowych;window-shopping;7;07. Zakupy i usługi
+pozwalać (sobie na coś);afford;7;07. Zakupy i usługi
+konto bankowe;bank account;7;07. Zakupy i usługi
+rachunek;bill;7;07. Zakupy i usługi
+rezerwować taksówkę/stolik;book a taxi | book a table;7;07. Zakupy i usługi
+reszta;change;7;07. Zakupy i usługi
+przymierzalnia;changing room;7;07. Zakupy i usługi
+karta kredytowa;credit card;7;07. Zakupy i usługi
+dostarczać;deliver;7;07. Zakupy i usługi
+żądać;demand;7;07. Zakupy i usługi
+rabat;discount;7;07. Zakupy i usługi
+dystrybucja;distribution;7;07. Zakupy i usługi
+zrzucić;drop;7;07. Zakupy i usługi
+za pół ceny;half price;7;07. Zakupy i usługi
+w gotówce;in cash;7;07. Zakupy i usługi
+w sprzedaży, w magazynie;in stock;7;07. Zakupy i usługi
+numer;number;7;07. Zakupy i usługi
+przy odbiorze;on delivery;7;07. Zakupy i usługi
+zamawiać;order;7;07. Zakupy i usługi
+kolejka;queue;7;07. Zakupy i usługi
+paragon;receipt;7;07. Zakupy i usługi
+rząd;row;7;07. Zakupy i usługi
+związać;tie;7;07. Zakupy i usługi
+zapakować, zawinąć;wrap;7;07. Zakupy i usługi
+zniszczony, uszkodzony;damaged;7;07. Zakupy i usługi
+wymiana;exchange;7;07. Zakupy i usługi
+pasować;fit;7;07. Zakupy i usługi
+wadliwy;faulty;7;07. Zakupy i usługi
+zwrot pieniędzy;refund;7;07. Zakupy i usługi
+naprawa, serwis;repair service;7;07. Zakupy i usługi
+zwrot;return;7;07. Zakupy i usługi
+elektryk;electrician;7;07. Zakupy i usługi
+fryzjer;hairdresser;7;07. Zakupy i usługi
+prawnik;lawyer;7;07. Zakupy i usługi
+mechanik;mechanic;7;07. Zakupy i usługi
+optyk;optician;7;07. Zakupy i usługi
+hydraulik;plumber;7;07. Zakupy i usługi
+weterynarz;vet;7;07. Zakupy i usługi
+rower BMX;BMX;7;07. Zakupy i usługi
+rower miejski;city bike;7;07. Zakupy i usługi
+rower górski;mountain bike;7;07. Zakupy i usługi
+rower szosowy;road bike;7;07. Zakupy i usługi
+tandem (rower dwuosobowy);tandem;7;07. Zakupy i usługi
+akcesoria;accessories;7;07. Zakupy i usługi
+przekonywać, namawiać;persuade;7;07. Zakupy i usługi
+śmieszny, niedorzeczny;ridiculous;7;07. Zakupy i usługi
+nieuprzejmy;rude;7;07. Zakupy i usługi
+monitor komputerowy;computer monitor;7;07. Zakupy i usługi
+pobliski sklepik;corner shop;7;07. Zakupy i usługi
+karta debetowa;debit card;7;07. Zakupy i usługi
+pralnia chemiczna;dry cleaner's;7;07. Zakupy i usługi
+centrum handlowe / galeria handlowa;shopping centre | shopping mall;7;07. Zakupy i usługi
+papier do pakowania;wrapping paper;7;07. Zakupy i usługi
+dostępny;available;7;07. Zakupy i usługi
+cel charytatywny;charity;7;07. Zakupy i usługi
+obroża, kołnierz;collar;7;07. Zakupy i usługi
+dział reklamacji;complaints department;7;07. Zakupy i usługi
+odzież z logo projektanta, ubrania znanych marek;designer label;7;07. Zakupy i usługi
+zniesmaczony;disgusted;7;07. Zakupy i usługi
+naprawiać;fix;7;07. Zakupy i usługi
+darmowy;free;7;07. Zakupy i usługi
+gwarancja;guarantee;7;07. Zakupy i usługi
+umawiać spotkanie, wizytę;make an appointment;7;07. Zakupy i usługi
+opakowanie;packaging;7;07. Zakupy i usługi
+odebrać;pick sth up;7;07. Zakupy i usługi
+zbierać pieniądze;raise money;7;07. Zakupy i usługi
+wyprzedaż;sale;7;07. Zakupy i usługi
+rozmiar;size;7;07. Zakupy i usługi
+stragan;stall;7;07. Zakupy i usługi
+bluza sportowa;sweatshirt;7;07. Zakupy i usługi
+zwrócić coś do sklepu;take sth back to the shop;7;07. Zakupy i usługi
+przymierzać coś;try sth on;7;07. Zakupy i usługi
+różnorodność;variety;7;07. Zakupy i usługi
+wyprzedaż rzeczy używanych (na posesji właściciela);yard sale;7;07. Zakupy i usługi
+lotnisko;airport;7;08. Podróżowanie i turystyka
+karta pokładowa;boarding pass;7;08. Podróżowanie i turystyka
+nudny;boring;7;08. Podróżowanie i turystyka
+przystanek autobusowy;bus stop;7;08. Podróżowanie i turystyka
+personel pokładowy;cabin crew;7;08. Podróżowanie i turystyka
+tani;cheap;7;08. Podróżowanie i turystyka
+czysty;clean;7;08. Podróżowanie i turystyka
+(nie)wygodny;comfortable | uncomfortable;7;08. Podróżowanie i turystyka
+niebezpieczny;dangerous;7;08. Podróżowanie i turystyka
+opóźnienie;delay;7;08. Podróżowanie i turystyka
+brudny;dirty;7;08. Podróżowanie i turystyka
+prowadzić samochód, kierować pojazdem;drive;7;08. Podróżowanie i turystyka
+kierowca;driver;7;08. Podróżowanie i turystyka
+ekscytujący;exciting;7;08. Podróżowanie i turystyka
+drogi, kosztowny;expensive;7;08. Podróżowanie i turystyka
+szybki;fast;7;08. Podróżowanie i turystyka
+lecieć;fly;7;08. Podróżowanie i turystyka
+zabawny;fun;7;08. Podróżowanie i turystyka
+garaż;garage;7;08. Podróżowanie i turystyka
+strażnik;guard;7;08. Podróżowanie i turystyka
+bagaż;luggage;7;08. Podróżowanie i turystyka
+pasażer;passenger;7;08. Podróżowanie i turystyka
+paszport;passport;7;08. Podróżowanie i turystyka
+stacja benzynowa;petrol station;7;08. Podróżowanie i turystyka
+pilot;pilot;7;08. Podróżowanie i turystyka
+peron;platform;7;08. Podróżowanie i turystyka
+(nie)solidny;reliable | unreliable;7;08. Podróżowanie i turystyka
+jeździć (na rowerze, motorze);ride;7;08. Podróżowanie i turystyka
+bezpieczny;safe;7;08. Podróżowanie i turystyka
+pas bezpieczeństwa;seatbelt;7;08. Podróżowanie i turystyka
+wolny;slow;7;08. Podróżowanie i turystyka
+dworzec kolejowy;station | railway station;7;08. Podróżowanie i turystyka
+bilet;ticket;7;08. Podróżowanie i turystyka
+kontroler biletów;ticket inspector;7;08. Podróżowanie i turystyka
+korek uliczny;traffic jam;7;08. Podróżowanie i turystyka
+kontenerowiec;container ship;7;08. Podróżowanie i turystyka
+statek rejsowy;cruise ship;7;08. Podróżowanie i turystyka
+balon napełniony ciepłym powietrzem;balloon | hot-air balloon;7;08. Podróżowanie i turystyka
+rower;bicycle | bike;7;08. Podróżowanie i turystyka
+łódź;boat;7;08. Podróżowanie i turystyka
+autobus;bus;7;08. Podróżowanie i turystyka
+samochód;car;7;08. Podróżowanie i turystyka
+autokar;coach;7;08. Podróżowanie i turystyka
+prom;ferry;7;08. Podróżowanie i turystyka
+helikopter;helicopter;7;08. Podróżowanie i turystyka
+ciężarówka;lorry;7;08. Podróżowanie i turystyka
+motocykl;motorbike;7;08. Podróżowanie i turystyka
+samolot;plane;7;08. Podróżowanie i turystyka
+deskorolka;skateboard;7;08. Podróżowanie i turystyka
+statek kosmiczny;spaceship;7;08. Podróżowanie i turystyka
+łódź podwodna;submarine;7;08. Podróżowanie i turystyka
+pociąg;train;7;08. Podróżowanie i turystyka
+tramwaj;tram;7;08. Podróżowanie i turystyka
+ciężarówka;truck;7;08. Podróżowanie i turystyka
+furgonetka, samochód dostawczy;van;7;08. Podróżowanie i turystyka
+przejść przez;cross | cross over;7;08. Podróżowanie i turystyka
+dotrzeć (do);get to;7;08. Podróżowanie i turystyka
+minąć;go past;7;08. Podróżowanie i turystyka
+iść prosto;go straight on;7;08. Podróżowanie i turystyka
+po sąsiedzku;next door;7;08. Podróżowanie i turystyka
+naprzeciwko;opposite;7;08. Podróżowanie i turystyka
+tuż za rogiem;round the corner | just round the corner;7;08. Podróżowanie i turystyka
+skręcić w pierwszą/drugą w lewo/prawo;take the first left | take the first right | take the second left | take the second right;7;08. Podróżowanie i turystyka
+najlepsza droga do;the way to | the best way to;7;08. Podróżowanie i turystyka
+skręcić w prawo/w lewo;turn right | turn left;7;08. Podróżowanie i turystyka
+wakacje dla amatorów aktywnego wypoczynku;adventure holiday | activity holiday;7;08. Podróżowanie i turystyka
+plecak;backpack;7;08. Podróżowanie i turystyka
+wakacje na plaży;beach holiday;7;08. Podróżowanie i turystyka
+rezerwacja;booking;7;08. Podróżowanie i turystyka
+broszura, prospekt;brochure;7;08. Podróżowanie i turystyka
+pociągiem;by train;7;08. Podróżowanie i turystyka
+wakacje pod namiotem;camping holiday;7;08. Podróżowanie i turystyka
+kemping;campsite;7;08. Podróżowanie i turystyka
+pływanie kajakiem;canoeing;7;08. Podróżowanie i turystyka
+pokład;deck;7;08. Podróżowanie i turystyka
+wycieczka;excursion;7;08. Podróżowanie i turystyka
+opłata;fare;7;08. Podróżowanie i turystyka
+lot;flight;7;08. Podróżowanie i turystyka
+galeria;gallery;7;08. Podróżowanie i turystyka
+zgubić się;get lost;7;08. Podróżowanie i turystyka
+iść pieszo;go on foot;7;08. Podróżowanie i turystyka
+pensjonat;guest house;7;08. Podróżowanie i turystyka
+torebka damska;handbag;7;08. Podróżowanie i turystyka
+piesza wycieczka (zwykle w górach);hiking;7;08. Podróżowanie i turystyka
+wakacje;holiday;7;08. Podróżowanie i turystyka
+hotel;hotel;7;08. Podróżowanie i turystyka
+podróż;journey;7;08. Podróżowanie i turystyka
+pływanie kajakiem;kayaking;7;08. Podróżowanie i turystyka
+spóźnić się na pociąg, samolot itp.;miss a train | miss a plane;7;08. Podróżowanie i turystyka
+muzeum;museum;7;08. Podróżowanie i turystyka
+autobus z odkytym dachem;open-top bus;7;08. Podróżowanie i turystyka
+wakacje zorganizowane (biuro podróży zapewnia noclegi i transport, czasami także posiłki i dodatkowe atrakcje);package holiday;7;08. Podróżowanie i turystyka
+miejsce parkingowe;parking space;7;08. Podróżowanie i turystyka
+recepcja;reception;7;08. Podróżowanie i turystyka
+rezerwacja;reservation;7;08. Podróżowanie i turystyka
+pas startowy;runway;7;08. Podróżowanie i turystyka
+wycieczka szkolna;school trip;7;08. Podróżowanie i turystyka
+zwiedzanie;sightseeing;7;08. Podróżowanie i turystyka
+pokój jednoosobowy/dwuosobowy;single room | double room;7;08. Podróżowanie i turystyka
+sklep z pamiątkami;souvenir shop;7;08. Podróżowanie i turystyka
+walizka;suitcase;7;08. Podróżowanie i turystyka
+opalanie się;sunbathing;7;08. Podróżowanie i turystyka
+postój taksówek;taxi rank;7;08. Podróżowanie i turystyka
+namiot;tent;7;08. Podróżowanie i turystyka
+podróż, podróżować;travel;7;08. Podróżowanie i turystyka
+wycieczka, krótka podróż, wyprawa;trip;7;08. Podróżowanie i turystyka
+narciarstwo wodne;water-skiing;7;08. Podróżowanie i turystyka
+sporty wodne;water sports;7;08. Podróżowanie i turystyka
+unikać;avoid;7;08. Podróżowanie i turystyka
+podróżować;get around;7;08. Podróżowanie i turystyka
+środki transportu;means of transport;7;08. Podróżowanie i turystyka
+planować trasę;plan a route;7;08. Podróżowanie i turystyka
+ubierać się modnie;dress fashionably;7;08. Podróżowanie i turystyka
+pieszo;on foot;7;08. Podróżowanie i turystyka
+zwiedzać atrakcje turystyczne;visit sights;7;08. Podróżowanie i turystyka
+gościnny, serdeczny;welcoming;7;08. Podróżowanie i turystyka
+chętny, gotów (coś zrobić);willing to do sth;7;08. Podróżowanie i turystyka
+meldować się (w hotelu), odprawiać się (na lotnisku);check in;7;08. Podróżowanie i turystyka
+wsiadać (do samochodu, taksówki);get in;7;08. Podróżowanie i turystyka
+wysiadać (z pociągu, autobusu itd.);get off;7;08. Podróżowanie i turystyka
+wsiadać (do pociągu, autobusu itd.);get on;7;08. Podróżowanie i turystyka
+wysiadać (z samochodu, taksówki);get out | get out of;7;08. Podróżowanie i turystyka
+startować (o samolocie);take off;7;08. Podróżowanie i turystyka
+latanie na spadochronie wyniesionym w powietrze przez samochód lub motorówkę;parascending;7;08. Podróżowanie i turystyka
+zanieczyszczenie;pollution;7;08. Podróżowanie i turystyka
+ˈpʌblɪk trænspɔː(r)t publiczne środki transportu;public transport;7;08. Podróżowanie i turystyka
+metro (londyńskie);tube;7;08. Podróżowanie i turystyka
+Cześć, jestem… / Cześć, mam na imię…;Hi, I'm | Hello, my name is;7;99. Bank zwrotów (Functions Bank)
+Miło mi cię poznać.;Pleased to meet you | Pleased to meet you. | Nice to meet you | Nice to meet you.;7;99. Bank zwrotów (Functions Bank)
+Poznaj mojego przyjaciela, Nicka.;I'd like you to meet my friend, Nick | I'd like you to meet my friend, Nick.;7;99. Bank zwrotów (Functions Bank)
+Jak się masz?;How have you been | How have you been?;7;99. Bank zwrotów (Functions Bank)
+Co u ciebie?;What have you been up to lately | What have you been up to lately?;7;99. Bank zwrotów (Functions Bank)
+Co masz/miałeś na myśli, mówiąc…?;What do you mean by | What did you mean by;7;99. Bank zwrotów (Functions Bank)
+Obawiam się, że nie rozumiem.;I'm afraid I don't understand | I'm afraid I don't understand.;7;99. Bank zwrotów (Functions Bank)
+Mógłbyś powtórzyć?;Could you repeat that | Could you repeat that? | Could you say that again | Could you say that again?;7;99. Bank zwrotów (Functions Bank)
+Słucham?;Sorry | Sorry?;7;99. Bank zwrotów (Functions Bank)
+Miło było z tobą porozmawiać.;It was nice talking to you | It was nice talking to you.;7;99. Bank zwrotów (Functions Bank)
+Niestety, muszę już iść.;I'm afraid I have to go now | I'm afraid I have to go now.;7;99. Bank zwrotów (Functions Bank)
+Trzymaj się.;Take care | Take care.;7;99. Bank zwrotów (Functions Bank)
+Na razie.;Bye for now | Bye for now.;7;99. Bank zwrotów (Functions Bank)
+Czy w pobliżu jest jakiś park?;Is there a park near here | Is there a park near here?;7;99. Bank zwrotów (Functions Bank)
+Jak dotrzeć stąd do kina?;How do you get to the cinema from here | How do you get to the cinema from here?;7;99. Bank zwrotów (Functions Bank)
+Jakiego koloru jest twoja kołdra?;What colour is your duvet | What colour is your duvet?;7;99. Bank zwrotów (Functions Bank)
+Dlaczego wybrałeś ten plakat?;Why did you choose that poster | Why did you choose that poster?;7;99. Bank zwrotów (Functions Bank)
+Który pokój jest twój?;Which room is yours | Which room is yours?;7;99. Bank zwrotów (Functions Bank)
+Ile masz książek?;How many books have you got | How many books have you got?;7;99. Bank zwrotów (Functions Bank)
+Idź prosto ulicą i skręć w prawo.;Go down the street and turn right | Go down the street and turn right.;7;99. Bank zwrotów (Functions Bank)
+Ten obok łazienki.;The one next to the bathroom | The one next to the bathroom.;7;99. Bank zwrotów (Functions Bank)
+Jest zielono-czerwona.;It's green and red | It's green and red.;7;99. Bank zwrotów (Functions Bank)
+Ponad czterdzieści.;More than forty | More than forty.;7;99. Bank zwrotów (Functions Bank)
+Bo uwielbiam psy.;Because I love dogs | Because I love dogs.;7;99. Bank zwrotów (Functions Bank)
+Tak, bardzo blisko.;Yes, it's very close | Yes, it's very close.;7;99. Bank zwrotów (Functions Bank)
+Niestety, nie zgadzam się. / Niestety, nie mogę się zgodzić.;I'm afraid I disagree | I'm afraid I disagree. | I'm afraid I (have to) disagree | I'm afraid I (have to) disagree.;7;99. Bank zwrotów (Functions Bank)
+Przykro mi, że się z tobą nie zgadzam, ale…;I'm sorry to disagree with you, but;7;99. Bank zwrotów (Functions Bank)
+Nie jestem tego taki pewien.;I'm not so sure about that | I'm not so sure about that.;7;99. Bank zwrotów (Functions Bank)
+Jak myślisz?;What do you think | What do you think?;7;99. Bank zwrotów (Functions Bank)
+Co myślisz o…?;What do you think about … | What do you think about …?;7;99. Bank zwrotów (Functions Bank)
+Jakie są twoje odczucia na temat…?;How do you feel about … | How do you feel about …?;7;99. Bank zwrotów (Functions Bank)
+Moim zdaniem…;In my opinion,;7;99. Bank zwrotów (Functions Bank)
+Osobiście uważam, że…;Personally, I think | Personally, I think (that);7;99. Bank zwrotów (Functions Bank)
+Wydaje mi się, że…;I believe | I believe (that);7;99. Bank zwrotów (Functions Bank)
+Z mojego punktu widzenia…;From my point of view;7;99. Bank zwrotów (Functions Bank)
+Masz całkowitą rację.;You're absolutely right | You're absolutely right.;7;99. Bank zwrotów (Functions Bank)
+Całkowicie się z tobą zgadzam.;I totally agree with you | I totally agree with you.;7;99. Bank zwrotów (Functions Bank)
+Też tak myślę.;I think so too | I think so too.;7;99. Bank zwrotów (Functions Bank)
+Czy zamierzasz (pójść, pojechać)…?;Are you planning to … | Are you planning to …? | Are you planning to (go) … | Are you planning to (go) …?;7;99. Bank zwrotów (Functions Bank)
+Co planujesz (zrobić)…?;What are you planning to … | What are you planning to …? | What are you planning to (do) … | What are you planning to (do) …?;7;99. Bank zwrotów (Functions Bank)
+Czy zastanawiasz się nad (zrobieniem)…?;Are you thinking of doing | Are you thinking about doing;7;99. Bank zwrotów (Functions Bank)
+Wolisz X czy Y…?;Do you prefer X or Y … | Do you prefer X or Y …?;7;99. Bank zwrotów (Functions Bank)
+Wolisz (iść/zrobić/itp.) czy (iść/zrobić/itp.)…?;Do you prefer;7;99. Bank zwrotów (Functions Bank)
+Zamierzam (pójść/ pojechać)…;I plan to go | I'm planning to go;7;99. Bank zwrotów (Functions Bank)
+Chcę (pójść/pojechać)…;I want to | I want to (go);7;99. Bank zwrotów (Functions Bank)
+Chciałbym (zrobić)…;I'd like to | I'd like to (do);7;99. Bank zwrotów (Functions Bank)
+Zastanawiam się nad (pójściem)…;I'm thinking of going | I'm thinking about going;7;99. Bank zwrotów (Functions Bank)
+Lubię… / Chciałbym… bardziej niż…;I like | I would like;7;99. Bank zwrotów (Functions Bank)
+Wolę matematykę niż języki.;I prefer maths to languages | I prefer maths to languages.;7;99. Bank zwrotów (Functions Bank)
+Wolałbym nie (robić)…;I prefer not to | I prefer not to (do);7;99. Bank zwrotów (Functions Bank)
+Dobra robota! / Gratulacje!;Well done | Well done! | Congratulations | Congratulations!;7;99. Bank zwrotów (Functions Bank)
+Gratuluję zdania egzaminów! / wyników egzaminu!;Congratulations on passing your exams | Congratulations on passing your exams! | Congratulations on your exam results | Congratulations on your exam results!;7;99. Bank zwrotów (Functions Bank)
+Zdrowiej szybko. / Kuruj się.;Get well soon | Get well soon.;7;99. Bank zwrotów (Functions Bank)
+Mam nadzieję, że wkrótce poczujesz się lepiej.;I hope you feel better soon | I hope you feel better soon.;7;99. Bank zwrotów (Functions Bank)
+Powodzenia!;Good luck | Good luck!;7;99. Bank zwrotów (Functions Bank)
+Życzę szczęścia!;I wish you the best of luck | I wish you the best of luck!;7;99. Bank zwrotów (Functions Bank)
+Życzę wam obojgu dużo szczęścia!;I wish you both much happiness | I wish you both much happiness!;7;99. Bank zwrotów (Functions Bank)
+Jestem pewien, że będziecie razem bardzo szczęśliwi!;I'm sure you'll be very happy together | I'm sure you'll be very happy together!;7;99. Bank zwrotów (Functions Bank)
+Dziękuję za twoją życzliwość/miłe słowa/ życzenia.;Thank you for your kindness | Thank you for your kindness. | Thank you for your kind words | Thank you for your kind words. | Thank you for your good wishes | Thank you for your good wishes.;7;99. Bank zwrotów (Functions Bank)
+To bardzo miło z twojej strony.;That's very nice of you | That's very nice of you.;7;99. Bank zwrotów (Functions Bank)
+To była kwestia szczęścia.;It was just luck | It was just luck.;7;99. Bank zwrotów (Functions Bank)
+Miałem dużo pomocy.;I had a lot of help | I had a lot of help.;7;99. Bank zwrotów (Functions Bank)
+Chciałbyś iść/pojechać…?;Would you like to go … | Would you like to go …?;7;99. Bank zwrotów (Functions Bank)
+Może by tak pójść/pojechać…?;How about going … | How about going …?;7;99. Bank zwrotów (Functions Bank)
+Chcesz iść/jechać…?;Do you want to go … | Do you want to go …?;7;99. Bank zwrotów (Functions Bank)
+Pewnie, z chęcią!;Sure, I'd love to | Sure, I'd love to!;7;99. Bank zwrotów (Functions Bank)
+Brzmi fajnie/świetnie/…;That sounds nice | That sounds nice. | That sounds great | That sounds great.;7;99. Bank zwrotów (Functions Bank)
+Świetny pomysł!;What a great idea | What a great idea!;7;99. Bank zwrotów (Functions Bank)
+Muszę to przemyśleć.;Let me think about it | Let me think about it.;7;99. Bank zwrotów (Functions Bank)
+Nie jestem pewien, czy mogę.;I'm not sure I can | I'm not sure I can.;7;99. Bank zwrotów (Functions Bank)
+Dam ci znać później.;I'll let you know later | I'll let you know later.;7;99. Bank zwrotów (Functions Bank)
+Niestety, nie mogę.;I'm sorry, but I can't | I'm sorry, but I can't.;7;99. Bank zwrotów (Functions Bank)
+Raczej nie dam rady.;I don't think I can make it | I don't think I can make it.;7;99. Bank zwrotów (Functions Bank)
+Mam inne plany.;I've got other plans | I've got other plans.;7;99. Bank zwrotów (Functions Bank)
+Nie, dziękuję.;No, thanks | No, thanks. | No, thank you | No, thank you.;7;99. Bank zwrotów (Functions Bank)
+Nie trzeba, dziękuję.;I'm fine, thanks | I'm fine, thanks. | I'm OK, thanks | I'm OK, thanks.;7;99. Bank zwrotów (Functions Bank)
+Przepraszam, nie mogę.;I'm sorry. I can't | I'm sorry. I can't.;7;99. Bank zwrotów (Functions Bank)
+Czy chciałbyś, żebym…?;Would you like … | Would you like …? | Would you like (me) (to) … | Would you like (me) (to) …?;7;99. Bank zwrotów (Functions Bank)
+Może bym…?;Can I | Shall I;7;99. Bank zwrotów (Functions Bank)
+Mogę…, jeśli chcesz.;I'll | if you like | if you want;7;99. Bank zwrotów (Functions Bank)
+A może by tak…?;How about | What about;7;99. Bank zwrotów (Functions Bank)
+Nie martw się – ja to zrobię!;Don't worry – I'll do it | Don't worry – I'll do it!;7;99. Bank zwrotów (Functions Bank)
+Tak, poproszę.;Yes, please | Yes, please.;7;99. Bank zwrotów (Functions Bank)
+Dzięki, to bardzo miłe z twojej strony.;Thanks – that's very kind of you | Thanks – that's very kind of you.;7;99. Bank zwrotów (Functions Bank)
+Byłoby świetnie/ miło/wspaniale.;That would be great | That would be great. | That would be nice | That would be nice. | That would be lovely | That would be lovely.;7;99. Bank zwrotów (Functions Bank)
+Świetny pomysł!;Great idea | Great idea!;7;99. Bank zwrotów (Functions Bank)
+Myślisz, że powinienem…?;Do you think I should … | Do you think I should …?;7;99. Bank zwrotów (Functions Bank)
+Co sugerujesz, żebym zrobił w sprawie…?;What do you suggest I should do about … | What do you suggest I should do about …?;7;99. Bank zwrotów (Functions Bank)
+Co powinienem zrobić w sprawie…?;What should I do about … | What should I do about …?;7;99. Bank zwrotów (Functions Bank)
+Co mi radzisz?;What's your advice | What's your advice?;7;99. Bank zwrotów (Functions Bank)
+Myślę, że powinieneś…;I think you should;7;99. Bank zwrotów (Functions Bank)
+Może powinieneś…;Perhaps you should;7;99. Bank zwrotów (Functions Bank)
+Na twoim miejscu bym…;If I were you, I would;7;99. Bank zwrotów (Functions Bank)
+Może dobrym pomysłem byłoby…;It might be a good idea to;7;99. Bank zwrotów (Functions Bank)
+Może byś…?;Why don't you … | Why don't you … ?;7;99. Bank zwrotów (Functions Bank)
+Tak, oczywiście.;Yes, of course | Yes, of course.;7;99. Bank zwrotów (Functions Bank)
+Śmiało.;Go right ahead | Go right ahead.;7;99. Bank zwrotów (Functions Bank)
+Tak, żaden problem.;Yes, no problem | Yes, no problem.;7;99. Bank zwrotów (Functions Bank)
+Oczywiście, nie mam nic przeciwko.;Of course I don't mind | Of course I don't mind.;7;99. Bank zwrotów (Functions Bank)
+Nie, przykro mi.;No, I'm sorry | No, I'm sorry.;7;99. Bank zwrotów (Functions Bank)
+Niestety, obawiam się, że nie możesz.;No, I'm afraid you can't | No, I'm afraid you can't.;7;99. Bank zwrotów (Functions Bank)
+Przykro mi, to niemożliwe.;Sorry, that's not possible | Sorry, that's not possible.;7;99. Bank zwrotów (Functions Bank)
+Czy mogę wyjść?;May I leave the room | May I leave the room?;7;99. Bank zwrotów (Functions Bank)
+Czy mogę zaprosić znajomego do nas na obiad?;Could I invite a friend over for lunch | Could I invite a friend over for lunch?;7;99. Bank zwrotów (Functions Bank)
+Mogę pożyczyć na chwilę twój telefon?;Can I borrow your phone for a second | Can I borrow your phone for a second?;7;99. Bank zwrotów (Functions Bank)
+Mogę tu usiąść?;Do you mind if I sit here | Do you mind if I sit here?;7;99. Bank zwrotów (Functions Bank)
+Natychmiast posprzątaj swój pokój!;Tidy your room now | Tidy your room now!;7;99. Bank zwrotów (Functions Bank)
+Nigdy więcej tego nie rób!;Don't do that again | Don't do that again! | Don't (ever) do that again | Don't (ever) do that again!;7;99. Bank zwrotów (Functions Bank)
+Rób, co mówię!;Do what I tell you | Do what I tell you!;7;99. Bank zwrotów (Functions Bank)
+Najpierw/W drugiej kolejności/Potem…;First | Firstly | Second | Secondly | Then;7;99. Bank zwrotów (Functions Bank)
+Upewnij się, że…;Make sure you;7;99. Bank zwrotów (Functions Bank)
+Nie zapomnij o…;Don't forget to;7;99. Bank zwrotów (Functions Bank)
+Bądź ostrożny!;Be careful | Be careful!;7;99. Bank zwrotów (Functions Bank)
+Uważaj!;Watch out | Watch out! | Look out | Look out! | Mind out | Mind out!;7;99. Bank zwrotów (Functions Bank)
+Nie dotykaj piłki!;Don't touch the ball | Don't touch the ball!;7;99. Bank zwrotów (Functions Bank)
+Nie wolno dotykać piłki.;You mustn't touch the ball | You mustn't touch the ball. | You must not touch the ball | You must not touch the ball.;7;99. Bank zwrotów (Functions Bank)
+… nie jest dozwolone / jest zabronione.;is not allowed | isn't allowed | is forbidden;7;99. Bank zwrotów (Functions Bank)
+… jest sprzeczne z prawem/zasadami.;is against the law | is against the rules;7;99. Bank zwrotów (Functions Bank)
+Czy możesz mi z/w tym pomóc?;Can you help me with this | Can you help me with this?;7;99. Bank zwrotów (Functions Bank)
+Czy mogę porozmawiać z lekarzem?;Could I speak to a doctor | Could I speak to a doctor?;7;99. Bank zwrotów (Functions Bank)
+Chciałbym umówić się na wizytę.;I'd like to make an appointment | I'd like to make an appointment.;7;99. Bank zwrotów (Functions Bank)
+Czy mogę dziś zostać w domu?;Would it be OK if I stayed at home today | Would it be OK if I stayed at home today?;7;99. Bank zwrotów (Functions Bank)
+Tak, oczywiście, mogę/możesz.;Yes, of course | Yes, of course.;7;99. Bank zwrotów (Functions Bank)
+Jasne!/Pewnie!;Sure | Sure!;7;99. Bank zwrotów (Functions Bank)
+Żaden problem.;No problem | No problem.;7;99. Bank zwrotów (Functions Bank)
+Obawiam się, że nie mogę.;I'm afraid I can't | I'm afraid I can't.;7;99. Bank zwrotów (Functions Bank)
+Obawiam się, że nie.;I'm afraid not | I'm afraid not.;7;99. Bank zwrotów (Functions Bank)
+Przykro mi, nie możesz.;I'm sorry, you can't | I'm sorry, you can't.;7;99. Bank zwrotów (Functions Bank)
+To nie jest możliwe.;That's not possible | That's not possible.;7;99. Bank zwrotów (Functions Bank)
+O nie! / Ojej!;Oh no | Oh no! | Oh dear | Oh dear!;7;99. Bank zwrotów (Functions Bank)
+To okropne!;This is awful | This is awful! | That is awful | That is awful! | This was awful | This was awful! | That was awful | That was awful!;7;99. Bank zwrotów (Functions Bank)
+Co za bałagan / strata czasu/pieniędzy!;What a mess | What a mess! | What a waste of time | What a waste of time! | What a waste of money | What a waste of money!;7;99. Bank zwrotów (Functions Bank)
+Jaka szkoda!;What a pity | What a pity. | What a shame | What a shame.;7;99. Bank zwrotów (Functions Bank)
+– O! No, no!;Wow | Wow!;7;99. Bank zwrotów (Functions Bank)
+Jak wspaniale!;How lovely | How lovely!;7;99. Bank zwrotów (Functions Bank)
+Ależ wspaniały/fantastyczny/itp. telefon!;What a great phone | What a great phone! | What a fantastic phone | What a fantastic phone!;7;99. Bank zwrotów (Functions Bank)
+To fantastycznie/ wspaniale!;That's incredible | That's incredible! | That's amazing | That's amazing!;7;99. Bank zwrotów (Functions Bank)
+Co za miła/itp. niespodzianka!;What a nice surprise | What a nice surprise!;7;99. Bank zwrotów (Functions Bank)
+Mam/Miejmy nadzieję.;I hope so | I hope so. | Let's hope so | Let's hope so.;7;99. Bank zwrotów (Functions Bank)
+Jeśli szczęście dopisze,;With any luck,;7;99. Bank zwrotów (Functions Bank)
+Miejmy nadzieję, że…;Let's hope that;7;99. Bank zwrotów (Functions Bank)
+Tak trzymaj!;Keep going | Keep going!;7;99. Bank zwrotów (Functions Bank)
+Dobra robota!;Well done | Well done!;7;99. Bank zwrotów (Functions Bank)
+Dasz radę!;You can do it | You can do it!;7;99. Bank zwrotów (Functions Bank)
+Świetnie ci idzie!;You're doing great | You're doing great! | You're doing well | You're doing well!;7;99. Bank zwrotów (Functions Bank)
+Być może wymyślą coś, co zastąpi Internet.;They may invent something to replace the Internet | They may invent something to replace the Internet.;7;99. Bank zwrotów (Functions Bank)
+Twój computer może (nie) mieć wirusa.;Your computer might have a virus | Your computer might have a virus. | Your computer might (not) have a virus | Your computer might (not) have a virus.;7;99. Bank zwrotów (Functions Bank)
+Paul może być teraz online.;Paul could be online now | Paul could be online now.;7;99. Bank zwrotów (Functions Bank)
+Jill nie odbiera telefonu. Musi być zajęta.;Jilly's not answering her phone. She must be busy | Jilly's not answering her phone. She must be busy.;7;99. Bank zwrotów (Functions Bank)
+To nie mogą być słuchawki Dave’a. Jego słuchawki są niebieskie.;These can't be Dave's headphones. His are blue | These can't be Dave's headphones. His are blue.;7;99. Bank zwrotów (Functions Bank)
